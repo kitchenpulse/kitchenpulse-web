@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { EQUIPMENT_PATHS } from "@/lib/equipment/data";
 import { GUIDES, guidePath } from "@/lib/guides";
 import { listLocationPaths } from "@/lib/locations";
+import { allCategories, allProducts } from "@/lib/shop/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://kitchenpulse.in";
@@ -73,5 +74,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  return [...core, ...equipment, ...locations, ...guides];
+  const shop: MetadataRoute.Sitemap = [
+    { url: `${base}/shop`, lastModified, changeFrequency: "daily" as const, priority: 0.85 },
+    ...allCategories()
+      .filter((c) => c.count > 0)
+      .map((c) => ({
+        url: `${base}/shop/category/${c.slug}`,
+        lastModified,
+        changeFrequency: "weekly" as const,
+        priority: c.parent ? 0.65 : 0.75,
+      })),
+    ...allProducts().map((p) => ({
+      url: `${base}/shop/${p.slug}`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: 0.6,
+    })),
+  ];
+
+  return [...core, ...equipment, ...locations, ...guides, ...shop];
 }

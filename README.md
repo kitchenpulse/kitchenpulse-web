@@ -34,3 +34,16 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Shop (/shop)
+
+- Catalogue data: `data/shop/products.json` and `data/shop/categories.json` (generated; read at runtime by `lib/shop/data.ts`).
+- Prices are Kitchen Pulse prices **excluding GST** (GST rate per product shown separately). Logistics is not charged online.
+- Cart lives in `localStorage` (`kp_cart_v1`). Checkout posts to `/api/orders`, which re-prices items server-side,
+  generates an order ID and emails the order to `info@kitchenpulse.in`.
+- Bank details shown after checkout: `BANK_DETAILS` in `lib/shop/config.ts`.
+- Order email env vars (Vercel → Project → Settings → Environment Variables):
+  - `RESEND_API_KEY` (required for email; free Resend plan is enough)
+  - `ORDER_FROM_EMAIL` (optional, e.g. `Kitchen Pulse Shop <orders@kitchenpulse.in>` once the domain is verified in Resend; also enables the customer copy)
+  - Without the key, orders are still logged in the Vercel function logs (`KP_ORDER`) and the customer gets a WhatsApp button with the full order.
+- Product images are served from the source CDN except cleaned images in `public/shop-img/`.

@@ -11,6 +11,7 @@ const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/shop", label: "Shop" },
   { href: "/guides", label: "Guides" },
   { href: "/testimonials", label: "Testimonials" },
   { href: "/contact", label: "Contact" },

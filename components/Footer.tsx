@@ -110,6 +110,9 @@ const Footer = () => {
               <Link href="/locations" className="no-underline hover:text-orange-500">
                 Locations
               </Link>
+              <Link href="/shop" className="no-underline hover:text-orange-500">
+                Shop
+              </Link>
               <Link href="/catalogue" className="no-underline hover:text-orange-500">
                 Catalogue
               </Link>
