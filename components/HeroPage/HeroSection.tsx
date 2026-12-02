@@ -133,7 +133,7 @@ const HeroSection: React.FC = () => {
             New
           </span>
           <span className="min-w-0">
-            The Pulse Pantry – shop 3,800+ equipment &amp; smallwares
+            The Pulse Pantry – shop 3,300+ equipment &amp; smallwares
             <span aria-hidden="true"> →</span>
           </span>
         </Link>

@@ -15,19 +15,19 @@ const TILES = [
     slug: "cooking-equipments",
     label: "Cooking",
     href: "/shop/category/cooking-equipments",
-    image: "/shop-img/akasa-df-8l-dbl-dual-tank-8l-electric-deep-fryer-3600w-large-capacity-stainless-steel-fryer/0.webp",
+    image: "/shop-img/akasa-gp-2815-electric-griddle-plate-3600w-high-performance-stainless-steel/0.webp",
   },
   {
-    slug: "smallwares",
-    label: "Smallwares",
-    href: "/shop/category/smallwares",
-    image: "/shop-img/avon-24cm-tri-ply-non-stick-saucier-chef-pan-2-7l-capacity/0.webp",
+    slug: "fryers",
+    label: "Fryers",
+    href: "/shop/category/fryers",
+    image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
-    slug: "tableware",
-    label: "Tableware",
-    href: "/shop/category/tableware",
-    image: "/shop-img/arcoroc-broadway-coupe-cocktail-glass-25-cl-carton-of-12-pc/0.webp",
+    slug: "cookware-smallwares-tableware",
+    label: "Cookware, Smallwares & Tableware",
+    href: "/shop/category/cookware-smallwares-tableware",
+    image: "/shop-img/avon-premium-tri-ply-frying-pan-24-cm-even-heating-durable-induction-safe/0.webp",
   },
 ] as const;
 

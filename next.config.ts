@@ -7,6 +7,13 @@ import type { NextConfig } from "next";
 const categoryRedirects: Record<string, string | null> = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), "data", "shop", "category-redirects.json"), "utf8"),
 );
+// Retired food products and brands that no longer have any products in the store.
+const retiredProducts: string[] = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-products.json"), "utf8"),
+);
+const retiredBrands: string[] = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-brands.json"), "utf8"),
+);
 
 const nextConfig: NextConfig = {
   // Shop catalogue is read from disk at runtime; make sure it ships with the functions.
@@ -20,6 +27,16 @@ const nextConfig: NextConfig = {
       ...Object.entries(categoryRedirects).map(([from, to]) => ({
         source: `/shop/category/${from}`,
         destination: to ? `/shop/category/${to}` : "/shop",
+        permanent: true,
+      })),
+      ...retiredProducts.map((slug) => ({
+        source: `/shop/${slug}`,
+        destination: "/shop",
+        permanent: true,
+      })),
+      ...retiredBrands.map((slug) => ({
+        source: `/shop/brand/${slug}`,
+        destination: "/shop",
         permanent: true,
       })),
       // Page renamed when the consulting service was broadened; the old URL

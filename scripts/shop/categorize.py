@@ -46,8 +46,10 @@ NEW_CATEGORIES = [
     ("sauce-pans-milk-pans", "Sauce Pans & Milk Pans", "cookware"),
     ("steamers", "Steamers, Pasta Inserts & Double Boilers", "cookware"),
     ("lids-pot-accessories", "Lids & Cookware Accessories", "cookware"),
-    # food
-    ("cooking-oils-fats-shortenings", "Cooking Oils, Fats & Shortenings", "food-and-beverage"),
+    # combined cookware / smallwares / tableware department
+    ("cookware-smallwares-tableware", "Cookware, Smallwares & Tableware", None),
+    # fryers lifted out of cooking-equipments
+    ("fryers", "Fryers", "kitchen-equipments"),
 ]
 
 # slug -> new parent (re-parenting keeps the slug and URL)
@@ -58,6 +60,8 @@ REPARENT = {
     "drawer-style-undercounter": "undercounter-refrigerators",
     "open-chillers": "display-merchandising-refrigeration",
     "weighing-measurement-machines": "kitchen-equipments",
+    "smallwares": "cookware-smallwares-tableware",
+    "tableware": "cookware-smallwares-tableware",
 }
 RENAME = {
     "all-types-of-oven": "Ovens",
@@ -72,7 +76,27 @@ MERGED = {
     "stainless-steel-chillers-freezers": "reach-in-refrigerators-freezers",
     "undercounter-chiller": "undercounter-refrigerators",
     "uncategorised": None,  # redirect to /shop
+    "electric-gas-fryer": "fryers",
 }
+
+# Entire Food and Beverage department (and every product in it) is retired
+# from the store. Category URLs redirect to /shop; product and empty-brand
+# URLs are written to retired-products.json / retired-brands.json.
+FOOD_CATEGORIES = [
+    "food-and-beverage",
+    "bakery-ingredients",
+    "beverages-concentrate-syrups",
+    "canned-products",
+    "cooking-oils-fats-shortenings",
+    "dairy-chilled-ingredients",
+    "dry-goods-staples",
+    "fresh-meat-poultry-seafood",
+    "fresh-produce-vegetables",
+    "frozen-ingredients-iqf-products",
+    "pickles-chutneys",
+    "sauces-condiments-marinades",
+    "spices-herbs-seasonings",
+]
 
 # ---------------------------------------------------------------- helpers
 def R(pat, primary, also=(), top=None, notpat=None, cur=None, need=None):
@@ -114,7 +138,7 @@ add(r"milk fridge|milk cooler", "bar-beverage-refrigeration", ["coffee-machines-
 add(r"drawer", "drawer-style-undercounter", top=EQR, cur=["undercounter-chiller","undercounter-refrigerators","undercounter-freezer"])
 add(r"under ?-? ?counter.*freezer|under counter freezer|\bBTE\b", "undercounter-freezer", top=EQR, notpat=r"dishwasher|glass ?washer")
 add(r"back ?bar|bottle cooler|beverage cooler.*under|under-counter beverage|glass door (undercounter|under counter)|undercounter refrigerator.*glass|2 glass door|3 glass door", "backbars", ["beverage-bar-coffee-equipment"], top=EQR, notpat=r"dishwasher")
-add(r"under ?-? ?counter|\bvuc\b|\bUC ?\d{3,4}\b", "undercounter-refrigerators", top=EQR, notpat=r"dishwasher|glass ?washer")
+add(r"under ?-? ?counter|\bvuc\b|\bUC ?\d{3,4}\b", "undercounter-refrigerators", top=EQR, notpat=r"dishwasher|glass ?washer|drawer")
 add(r"multi ?deck", "open-chillers", top=EQR)
 add(r"salad counter|prep counter|prep table|pizza prep|sandwich prep|saladette|refrigerated counter|worktop|work top|counter chiller|bench (chiller|freezer)", "prep-refrigerated-counters", top=EQR, notpat=r"counter ?top|table ?top|display")
 add(r"meat (display|deli)|deli case", "meat-deli-cases", top=EQR)
@@ -138,7 +162,7 @@ add(r"convection|bakerlux|linemiss|linemicro|domenica|xefr|\bxb-?\d+|\bxft|\bxf\
 
 # ---- cooking ---------------------------------------------------------------
 add(r"kadai|wokie|wok (range|station|burner)|chinese range|wok cooking", "kadai-wok-stations", ["cooking-equipments"], top=EQK)
-add(r"fryer|filtro|oil filtration|fry dump", "electric-gas-fryer", top=EQK)
+add(r"fryer|filtro|oil filtration|fry dump", "fryers", ["cooking-equipments"], top=EQK, notpat=r"frying pan|fry pan")
 add(r"induction|\bhob\b|cooktop|cook top", "inductions", top=EQK, notpat=r"fryer|bratt|tilting")
 add(r"bratt|tilting (pan|brat)", "bratt-pans", ["bulk-cooking"], top=EQK)
 add(r"griddle|crepe|dosa|teppan", "griddle-crepe-equipments", top=EQK)
@@ -305,7 +329,9 @@ def main():
             primary = ov.get("primary", primary); also = list(ov.get("also", [])); how = "override"
         else:
             for r in RULES:
-                if r["top"] and cur_top not in r["top"]: continue
+                # Gate on the current category or any of its ancestors so mid-level
+                # departments (e.g. smallwares under the combined department) still match.
+                if r["top"] and not (r["top"] & set(ancestors(cur) or [cur])): continue
                 if r["cur"] and cur not in r["cur"]: continue
                 if not r["re"].search(name): continue
                 if r["notpat"] and r["notpat"].search(name): continue
@@ -313,9 +339,14 @@ def main():
                 primary, also, how = r["primary"], list(r["also"]), "rule"
                 break
             for pat, slug, gate, *allow in ALSO:
-                if gate and top_of(primary) not in gate: continue
+                if gate and not (gate & set(ancestors(primary) or [primary])): continue
                 if allow and primary not in allow[0]: continue
                 if re.search(pat, name, re.I) and slug not in also: also.append(slug)
+            # leftover slug after the fryers category was lifted out of cooking
+            if primary == "electric-gas-fryer":
+                primary, how = "fryers", how + "+fryers"
+                if "cooking-equipments" not in also:
+                    also.append("cooking-equipments")
         # normalise secondaries
         anc = set(ancestors(primary))
         clean = []
@@ -327,23 +358,72 @@ def main():
         else: p.pop("categories", None)
         changes.append((p["slug"], cur, primary, how, clean))
 
+    def brand_to_slug(brand):
+        s = brand.lower().replace("&", "and")
+        s = re.sub(r"[^a-z0-9]+", "-", s)
+        return s.strip("-")
+
+    def is_food(slug):
+        return bool(set(ancestors(slug) or [slug]) & set(FOOD_CATEGORIES))
+
+    # Drop the Food and Beverage department and every product in it.
+    existing_retired_p = []
+    existing_retired_b = []
+    rp_path = os.path.join(DATA, "retired-products.json")
+    rb_path = os.path.join(DATA, "retired-brands.json")
+    if os.path.exists(rp_path):
+        existing_retired_p = json.load(open(rp_path))
+    if os.path.exists(rb_path):
+        existing_retired_b = json.load(open(rb_path))
+
+    kept, newly_retired = [], []
+    for p in prods:
+        if is_food(p["category"]):
+            newly_retired.append(p)
+            continue
+        secs = [s for s in p.get("categories", []) if not is_food(s)]
+        if secs:
+            p["categories"] = secs
+        else:
+            p.pop("categories", None)
+        kept.append(p)
+    remaining_brands = {brand_to_slug(p["brand"]) for p in kept}
+    retired_brands = sorted(set(existing_retired_b) | {
+        brand_to_slug(p["brand"]) for p in newly_retired if brand_to_slug(p["brand"]) not in remaining_brands
+    })
+    retired_products = sorted(set(existing_retired_p) | {p["slug"] for p in newly_retired})
+    prods = kept
+
+    food_slugs = [c["slug"] for c in list(cats) if is_food(c["slug"])]
+    for slug in food_slugs:
+        if slug in cm:
+            cats.remove(cm.pop(slug))
+
     # retire merged categories (their URLs redirect, see category-redirects.json)
-    for slug in MERGED:
+    # FOOD_CATEGORIES is always written so a later re-run (when those
+    # categories are already gone from the tree) cannot drop the redirects.
+    redirects = {k: v for k, v in MERGED.items()}
+    for slug in FOOD_CATEGORIES:
+        redirects.setdefault(slug, None)
+    for slug in list(redirects):
         if slug in cm:
             assert not [p for p in prods if p["category"] == slug or slug in p.get("categories", [])], slug
             assert not [c for c in cats if c["parent"] == slug], slug
             cats.remove(cm.pop(slug))
-    redirects = {k: v for k, v in MERGED.items()}
     # recount: membership = primary + secondaries, rolled up to ancestors
     for c in cats: c["count"] = 0
     for p in prods:
         members = set()
         for s in [p["category"]] + p.get("categories", []):
+            if s not in cm:
+                raise SystemExit(f"unknown category {s} on {p['slug']}")
             members.update(ancestors(s))
         for s in members: cm[s]["count"] += 1
 
     json.dump(prods, open(os.path.join(DATA, "products.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(redirects, open(os.path.join(DATA, "category-redirects.json"), "w"), indent=1)
+    json.dump(retired_products, open(rp_path, "w"), indent=1)
+    json.dump(retired_brands, open(rb_path, "w"), indent=1)
     json.dump(sorted(cats, key=lambda c: c["name"]), open(os.path.join(DATA, "categories.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 
     if report_dir:
@@ -351,7 +431,7 @@ def main():
         json.dump(changes, open(os.path.join(report_dir, "changes.json"), "w"))
     n_sec = sum(1 for p in prods if p.get("categories"))
     moved = sum(1 for c in changes if c[1] != c[2])
-    print(f"{len(prods)} products; primary changed: {moved}; with secondary categories: {n_sec}")
+    print(f"{len(prods)} products; primary changed: {moved}; with secondary categories: {n_sec}; retired products: {len(newly_retired)} (stored {len(retired_products)}); retired brands: {len(retired_brands)}")
 
 if __name__ == "__main__":
     main()

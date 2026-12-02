@@ -17,6 +17,11 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
   {
     slug: "cooking-equipments",
     label: "Cooking",
+    image: "/shop-img/akasa-gp-2815-electric-griddle-plate-3600w-high-performance-stainless-steel/0.webp",
+  },
+  {
+    slug: "fryers",
+    label: "Fryers",
     image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
@@ -50,19 +55,9 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/mukunda-foods-chip-dump-warmx/0.webp",
   },
   {
-    slug: "pots-pans-cookware",
-    label: "Cookware",
+    slug: "cookware-smallwares-tableware",
+    label: "Cookware, Smallwares & Tableware",
     image: "/shop-img/avon-premium-tri-ply-frying-pan-24-cm-even-heating-durable-induction-safe/0.webp",
-  },
-  {
-    slug: "smallwares",
-    label: "Smallwares",
-    image: "/shop-img/rena-chef-knife-210-mm-3-0-mm-blade-series-knife/0.webp",
-  },
-  {
-    slug: "tableware",
-    label: "Tableware",
-    image: "/shop-img/arcoroc-copa-glass-cocktail-serving-24-pc-carton/0.webp",
   },
   {
     slug: "food-packaging",
@@ -73,11 +68,6 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     slug: "hotel-supplies",
     label: "Hotel supplies",
     image: "/shop-img/walthr-ird-room-service-trolley-stainless-frame-1050-x-280-x-190-mm/0.webp",
-  },
-  {
-    slug: "food-and-beverage",
-    label: "Food & ingredients",
-    image: "/shop-img/veeba-tomato-ketchup-1-kg-chefs-choice/1.webp",
   },
 ];
 

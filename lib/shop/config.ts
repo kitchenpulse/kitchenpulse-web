@@ -22,11 +22,11 @@ export const STORE_NAME_BY = "The Pulse Pantry by Kitchen Pulse";
 export const STORE_SUBLINE = "Equipment and smallware store by Kitchen Pulse";
 export const STORE_META_TITLE = "The Pulse Pantry – Equipment & Smallware Store by Kitchen Pulse";
 export const STORE_META_DESCRIPTION =
-  "Buy commercial kitchen equipment, refrigeration, smallwares, tableware, packaging and hotel supplies online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery.";
+  "Buy commercial kitchen equipment, refrigeration, cookware, smallwares, tableware, packaging and hotel supplies online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery.";
 export const STORE_FROM_EMAIL = "The Pulse Pantry by Kitchen Pulse <onboarding@resend.dev>";
 
-export const STORE_PRODUCT_COUNT = 3875;
-export const STORE_PRODUCT_COUNT_LABEL = "3,800+";
+export const STORE_PRODUCT_COUNT = 3387;
+export const STORE_PRODUCT_COUNT_LABEL = "3,300+";
 export const SHIPS_ON_ORDER_NOTE = "Ships on order, dispatch time confirmed on call";
 
 export const SHOP_TEL_HREF = "tel:+919167636653";
