@@ -3,17 +3,13 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ShopListing from "@/components/shop/ShopListing";
 import ShopShell from "@/components/shop/ShopShell";
+import { BrandLogo } from "@/components/shop/BrandLogo";
 import type { ShopQuery } from "@/lib/shop/data";
-import { getBrandBySlug } from "@/lib/shop/storefront";
+import { brandLogoSrc, getBrandBySlug } from "@/lib/shop/storefront";
 import { playfair } from "@/components/shop/styles";
 import { STORE_NAME } from "@/lib/shop/config";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<ShopQuery> };
-
-export const dynamicParams = true;
-export function generateStaticParams() {
-  return [];
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -31,6 +27,7 @@ export default async function BrandPage({ params, searchParams }: Props) {
   const b = getBrandBySlug(slug);
   if (!b || b.count === 0) notFound();
   const query = { ...(await searchParams), brand: b.name };
+  const logo = brandLogoSrc(b.name);
   return (
     <ShopShell>
       <nav className="mb-4 text-xs text-[#6e6860]" aria-label="Breadcrumb">
@@ -38,7 +35,10 @@ export default async function BrandPage({ params, searchParams }: Props) {
         {" / "}
         <span>{b.name}</span>
       </nav>
-      <h1 className="mb-2 text-3xl font-black tracking-tight md:text-4xl" style={playfair}>{b.name}</h1>
+      <div className="mb-2 flex flex-wrap items-center gap-4">
+        {logo ? <BrandLogo name={b.name} className="h-12 w-auto max-w-[13rem] object-contain object-left" /> : null}
+        <h1 className="text-3xl font-black tracking-tight md:text-4xl" style={playfair}>{b.name}</h1>
+      </div>
       <p className="mb-8 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
       <ShopListing basePath={`/shop/brand/${b.slug}`} query={query} subcategories={[]} />
     </ShopShell>

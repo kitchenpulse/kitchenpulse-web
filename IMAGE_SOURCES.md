@@ -21,3 +21,7 @@ All new assets under `public/assets/*.webp` are compressed locally from Unsplash
 | `infra-hood.webp` | Remote Unsplash carousel | [Pexels 38253262](https://www.pexels.com/photo/38253262/) | Exhaust hood / commercial line |
 
 **Kept unchanged:** `bg.png` / brand marks, client logos (`clucin`, `sadakchap`, `charcoaleats`, `keralacafe`, `rebelfoods`, `enoki`, `kytchens`, `kissanconnect`, `burgers`, `maizmexican`), Hero `chefing.webp`, Strategic Location city landmark Unsplash set, About founder initials (existing letter-mark assets). Culinary hero/ops and WhyChoose integration/bg kept where copy already matched.
+
+## Pulse Pantry brand logos (`public/brands/`)
+
+Official manufacturer marks for the shop “Top brands” strip and brand pages. Full provenance is in [`public/brands/SOURCES.md`](public/brands/SOURCES.md). The store header uses a tight crop of the existing Kitchen Pulse logo (`public/assets/bg.png`) saved as `public/assets/kitchen-pulse-mark.png`.
