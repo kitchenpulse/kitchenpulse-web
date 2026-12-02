@@ -25,6 +25,11 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
+    slug: "fabricated-products",
+    label: "Fabricated products",
+    image: "/shop-img/ss-work-table-cross-braced/0.webp",
+  },
+  {
     slug: "ice-machines-water-coolers",
     label: "Ice machines",
     image: "/shop-img/hoshizaki-im-130a-ice-cube-machine-100-126-kg-day-square-l-ice/0.webp",
@@ -72,6 +77,7 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
 ];
 
 export const SHOP_TOP_BRANDS = [
+  "Kitchen Pulse",
   "Sirman",
   "Hoshizaki",
   "Unox",
@@ -87,6 +93,7 @@ export const SHOP_TOP_BRANDS = [
 
 /** Official brand marks for the storefront strip and brand pages. See public/brands/SOURCES.md. */
 export const SHOP_BRAND_LOGOS: Record<(typeof SHOP_TOP_BRANDS)[number], string> = {
+  "Kitchen Pulse": "/brands/kitchen-pulse.png",
   Sirman: "/brands/sirman.png",
   Hoshizaki: "/brands/hoshizaki.svg",
   Unox: "/brands/unox.png",

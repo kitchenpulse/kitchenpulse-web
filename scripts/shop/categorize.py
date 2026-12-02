@@ -50,6 +50,14 @@ NEW_CATEGORIES = [
     ("cookware-smallwares-tableware", "Cookware, Smallwares & Tableware", None),
     # fryers lifted out of cooking-equipments
     ("fryers", "Fryers", "kitchen-equipments"),
+    # fabricated products (in-house SS fabrication, quote-only)
+    ("fabricated-products", "Fabricated Products", None),
+    ("fabricated-cooking-ranges", "Cooking Ranges & Burners", "fabricated-products"),
+    ("fabricated-tandoors-grills", "Tandoors, Grills & Barbecue", "fabricated-products"),
+    ("fabricated-steam-bulk", "Steam & Bulk Cooking", "fabricated-products"),
+    ("fabricated-holding", "Bain Maries & Food Holding", "fabricated-products"),
+    ("fabricated-bar", "Bar Fabrication", "fabricated-products"),
+    ("dining-canteen-furniture", "Dining & Canteen Furniture", "fabricated-products"),
 ]
 
 # slug -> new parent (re-parenting keeps the slug and URL)
@@ -62,6 +70,15 @@ REPARENT = {
     "weighing-measurement-machines": "kitchen-equipments",
     "smallwares": "cookware-smallwares-tableware",
     "tableware": "cookware-smallwares-tableware",
+    "work-tables": "fabricated-products",
+    "sink-units": "fabricated-products",
+    "service-counters": "fabricated-products",
+    "storage-racking": "fabricated-products",
+    "transport-trolleys": "fabricated-products",
+    "dish-landing-table": "fabricated-products",
+    "exhaust-ventilation-system": "fabricated-products",
+    "wall-shelves": "fabricated-products",
+    "dustbin": "fabricated-products",
 }
 RENAME = {
     "all-types-of-oven": "Ovens",
@@ -70,6 +87,12 @@ RENAME = {
     "plastic-paper-bagasse-containers": "Plastic, Paper & Bagasse Containers",
     "in-room-amenities": "In-room Amenities",
     "display-heating-equipment": "Holding & Display Equipment",
+    "work-tables": "Work Tables & Prep Stations",
+    "sink-units": "Sinks, Wash Stations & Gratings",
+    "dish-landing-table": "Dishwash Area",
+    "transport-trolleys": "Trolleys",
+    "storage-racking": "Racks & Storage",
+    "service-counters": "Service & Display Counters",
 }
 # emptied categories -> where their old URL should redirect (merged into)
 MERGED = {
@@ -77,6 +100,8 @@ MERGED = {
     "undercounter-chiller": "undercounter-refrigerators",
     "uncategorised": None,  # redirect to /shop
     "electric-gas-fryer": "fryers",
+    "fabricated-equipments": "fabricated-products",
+    "tandoor": "fabricated-tandoors-grills",
 }
 
 # Entire Food and Beverage department (and every product in it) is retired
@@ -358,6 +383,16 @@ def main():
         else: p.pop("categories", None)
         changes.append((p["slug"], cur, primary, how, clean))
 
+    # Fabricated products are quoted to order: no price, no cart.
+    for p in prods:
+        if "fabricated-products" in (ancestors(p["category"]) or [p["category"]]):
+            p["quoteOnly"] = True
+            p["price"] = None
+            p["mrp"] = None
+            for v in p.get("variants") or []:
+                v["price"] = None
+                v["mrp"] = None
+
     def brand_to_slug(brand):
         s = brand.lower().replace("&", "and")
         s = re.sub(r"[^a-z0-9]+", "-", s)
@@ -407,8 +442,11 @@ def main():
         redirects.setdefault(slug, None)
     for slug in list(redirects):
         if slug in cm:
+            dest = redirects[slug]
+            leftover = [c for c in cats if c["parent"] == slug]
+            for c in leftover:
+                c["parent"] = dest or None
             assert not [p for p in prods if p["category"] == slug or slug in p.get("categories", [])], slug
-            assert not [c for c in cats if c["parent"] == slug], slug
             cats.remove(cm.pop(slug))
     # recount: membership = primary + secondaries, rolled up to ancestors
     for c in cats: c["count"] = 0

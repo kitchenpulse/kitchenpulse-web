@@ -4,9 +4,12 @@ import { useState } from "react";
 import Link from "next/link";
 import { addToCart } from "@/lib/shop/cart";
 import type { ShopProduct } from "@/lib/shop/types";
+import { isQuoteOnly } from "@/lib/shop/types";
 
 export default function CardAddToCart({ p }: { p: ShopProduct }) {
   const [added, setAdded] = useState(false);
+  if (isQuoteOnly(p) || p.price == null) return null;
+  const price = p.price;
   if (p.variants.length > 1) {
     return (
       <Link
@@ -27,7 +30,7 @@ export default function CardAddToCart({ p }: { p: ShopProduct }) {
           name: p.name,
           variantName: null,
           image: p.images[0] ?? null,
-          price: p.price,
+          price,
           gstRate: p.gstRate,
           qty: 1,
           shipsOnOrder: !p.inStock,

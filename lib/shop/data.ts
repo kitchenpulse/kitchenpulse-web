@@ -157,11 +157,11 @@ export function queryProducts(query: ShopQuery, pageSize: number) {
   if (query.stock === "1") list = list.filter((p) => p.inStock);
   const min = Number(query.min);
   const max = Number(query.max);
-  if (query.min && !Number.isNaN(min)) list = list.filter((p) => p.price >= min);
-  if (query.max && !Number.isNaN(max)) list = list.filter((p) => p.price <= max);
+  if (query.min && !Number.isNaN(min)) list = list.filter((p) => p.price != null && p.price >= min);
+  if (query.max && !Number.isNaN(max)) list = list.filter((p) => p.price != null && p.price <= max);
   list = [...list];
-  if (query.sort === "price-asc") list.sort((a, b) => a.price - b.price);
-  else if (query.sort === "price-desc") list.sort((a, b) => b.price - a.price);
+  if (query.sort === "price-asc") list.sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
+  else if (query.sort === "price-desc") list.sort((a, b) => (b.price ?? -1) - (a.price ?? -1));
   else if (query.sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
   else
     list.sort((a, b) => {
