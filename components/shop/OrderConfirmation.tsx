@@ -28,7 +28,7 @@ export default function OrderConfirmation() {
   if (!ready) return null;
   if (!order)
     return (
-      <p className="text-[#b0aaa2]">
+      <p className="text-[#4a453f]">
         We couldn&apos;t find this order on this device. <Link href="/shop" className="text-orange-500">Back to The Pulse Pantry</Link>
       </p>
     );
@@ -55,9 +55,9 @@ export default function OrderConfirmation() {
         <p className="text-xs uppercase tracking-[0.18em] text-orange-500">The Pulse Pantry — Order received</p>
         <h1 className="mt-2 text-3xl font-black md:text-4xl" style={playfair}>Thank you, {order.customer.name}</h1>
         <p className="mt-3 text-lg">Order ID: <strong className="text-orange-500">{order.orderId}</strong></p>
-        <p className="mt-2 text-[#b0aaa2]">{ORDER_CONFIRM_TEXT}</p>
+        <p className="mt-2 text-[#4a453f]">{ORDER_CONFIRM_TEXT}</p>
       </div>
-      <div className="rounded-sm border border-orange-500/40 bg-[#171614] p-5">
+      <div className="rounded-sm border border-orange-500/40 bg-white p-5">
         <h2 className="mb-3 text-xl font-bold" style={playfair}>Bank transfer details</h2>
         <table className="text-sm">
           <tbody>
@@ -71,10 +71,10 @@ export default function OrderConfirmation() {
         </p>
       </div>
       <div className="text-sm">
-        <ul className="divide-y divide-white/10 border-y border-white/10">
+        <ul className="divide-y divide-[#e8e0d4] border-y border-[#e8e0d4]">
           {order.lines.map((l) => (
             <li key={l.slug + (l.variantName ?? "")} className="flex justify-between gap-4 py-2">
-              <span className="text-[#b0aaa2]">{l.qty} × {l.name}{l.variantName ? ` (${l.variantName})` : ""}</span>
+              <span className="text-[#4a453f]">{l.qty} × {l.name}{l.variantName ? ` (${l.variantName})` : ""}</span>
               <span>{inr(l.lineTotal)}</span>
             </li>
           ))}
@@ -86,7 +86,7 @@ export default function OrderConfirmation() {
         </div>
       </div>
       <div>
-        <a href={wa} className="inline-flex min-h-[44px] items-center rounded-sm border border-white/20 px-6 text-[12px] font-medium uppercase tracking-[0.14em] text-[#f2efe9] no-underline hover:border-orange-500/50 hover:text-orange-500">
+        <a href={wa} className="inline-flex min-h-[44px] items-center rounded-sm border border-[#171614] px-6 text-[12px] font-medium uppercase tracking-[0.14em] text-[#171614] no-underline hover:bg-[#171614] hover:text-white">
           Send order details on WhatsApp
         </a>
         {!order.emailed && (

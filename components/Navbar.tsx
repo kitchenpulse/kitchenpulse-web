@@ -2,7 +2,9 @@
 
 import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ShoppingBag } from "lucide-react";
+import StoreHeader from "@/components/shop/StoreHeader";
 
 const WHATSAPP_NUMBER = "919167636653";
 const WHATSAPP_MESSAGE = "Hi! I'd like to book a consultation with Kitchen Pulse.";
@@ -49,6 +51,12 @@ function pantryBarServer() {
 }
 
 export default function Navbar() {
+  const pathname = usePathname();
+  if (pathname?.startsWith("/shop")) return <StoreHeader />;
+  return <SiteNavbar />;
+}
+
+function SiteNavbar() {
 
   const [isOpen, setIsOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);

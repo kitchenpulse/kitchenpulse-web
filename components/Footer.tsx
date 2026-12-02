@@ -1,9 +1,11 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { ctaPrimaryClass, ctaSecondaryClass, whatsappUrl } from "@/components/ui/CtaButtons";
 
 const Footer = () => {
+  const isShop = usePathname()?.startsWith("/shop");
   const [visible, setVisible] = useState(false);
   const footerRef = useRef<HTMLElement>(null);
 
@@ -54,14 +56,14 @@ const Footer = () => {
 
       <footer
         ref={footerRef}
-        className="bg-[#0f0e0d] text-[#f2efe9] border-t border-white/[0.10]"
+        className={isShop ? "border-t border-[#e0d8cc] bg-[#efe8dc] text-[#171614]" : "border-t border-white/[0.10] bg-[#0f0e0d] text-[#f2efe9]"}
         style={{ fontFamily: "'DM Sans', sans-serif" }}
       >
         <div className={`px-5 sm:px-12 lg:px-20 py-16 sm:py-20 ${fade()}`}>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-14">
             <div>
               <h3
-                className="text-[28px] sm:text-[32px] leading-[1.25] text-[#f2efe9] max-w-[280px]"
+                className={`text-[28px] sm:text-[32px] leading-[1.25] max-w-[280px] ${isShop ? "text-[#171614]" : "text-[#f2efe9]"}`}
                 style={{ fontFamily: "'Playfair Display', serif", fontWeight: 700 }}
               >
                 Built to help F&amp;B brands scale with clarity and confidence.
@@ -74,7 +76,9 @@ const Footer = () => {
                   href={whatsappUrl("Hi! I'd like to book a consultation with Kitchen Pulse.")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={ctaSecondaryClass}
+                  className={isShop
+                    ? "inline-flex items-center justify-center gap-2 min-h-[44px] rounded-sm border border-[#171614] bg-transparent px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-[#171614] no-underline hover:bg-[#171614] hover:text-white"
+                    : ctaSecondaryClass}
                 >
                   WhatsApp
                 </a>
@@ -85,7 +89,7 @@ const Footer = () => {
               <p className="kp-footer-heading">Contact</p>
               <a
                 href="mailto:info@kitchenpulse.in"
-                className="kp-footer-text mt-3 inline-block text-[#f97316] font-medium no-underline hover:underline min-h-[44px] leading-[44px]"
+                className={`mt-3 inline-block font-medium no-underline hover:underline min-h-[44px] leading-[44px] ${isShop ? "text-[#c2410c]" : "kp-footer-text text-[#f97316]"}`}
               >
                 info@kitchenpulse.in
               </a>
@@ -95,15 +99,15 @@ const Footer = () => {
               <p className="kp-footer-heading">Phone</p>
               <a
                 href="tel:+919167636653"
-                className="kp-footer-text mt-3 inline-block text-[#f97316] font-medium no-underline hover:underline min-h-[44px] leading-[44px]"
+                className={`mt-3 inline-block font-medium no-underline hover:underline min-h-[44px] leading-[44px] ${isShop ? "text-[#c2410c]" : "kp-footer-text text-[#f97316]"}`}
               >
                 +91 91676 36653
               </a>
             </div>
           </div>
 
-          <div className={`kp-footer-divider mt-14 pt-8 ${fade("delay-100")}`}>
-            <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[12px] font-light tracking-[0.04em] text-[#8c8680]">
+          <div className={`mt-14 pt-8 ${isShop ? "border-t border-[#d8d0c4]" : "kp-footer-divider"} ${fade("delay-100")}`}>
+            <div className={`flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[12px] font-light tracking-[0.04em] ${isShop ? "text-[#5c564e]" : "text-[#8c8680]"}`}>
               <Link href="/services" className="no-underline hover:text-orange-500">
                 Services
               </Link>
@@ -130,7 +134,7 @@ const Footer = () => {
               </Link>
             </div>
             <div className="mt-6 text-center">
-              <p className="text-[12px] font-light tracking-[0.05em] text-[#8c8680]">
+              <p className={`text-[12px] font-light tracking-[0.05em] ${isShop ? "text-[#5c564e]" : "text-[#8c8680]"}`}>
                 © {new Date().getFullYear()} Kitchen Pulse. All rights reserved.
               </p>
             </div>

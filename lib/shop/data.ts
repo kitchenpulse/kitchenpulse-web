@@ -117,7 +117,12 @@ export function queryProducts(query: ShopQuery, pageSize: number) {
   if (query.sort === "price-asc") list.sort((a, b) => a.price - b.price);
   else if (query.sort === "price-desc") list.sort((a, b) => b.price - a.price);
   else if (query.sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
-  else list.sort((a, b) => Number(b.inStock) - Number(a.inStock));
+  else
+    list.sort((a, b) => {
+      const img = Number(b.images.length > 0) - Number(a.images.length > 0);
+      if (img) return img;
+      return Number(b.inStock) - Number(a.inStock);
+    });
   const total = list.length;
   const pages = Math.max(1, Math.ceil(total / pageSize));
   const page = Math.min(Math.max(1, Number(query.page) || 1), pages);

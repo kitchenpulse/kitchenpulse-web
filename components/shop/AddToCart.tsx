@@ -30,7 +30,7 @@ export default function AddToCart(props: Props) {
     <div className="space-y-4">
       <div>
         <div className="flex items-baseline gap-3">
-          <span className="text-3xl font-semibold text-[#f2efe9]">{inr(price)}</span>
+          <span className="text-3xl font-semibold text-[#171614]">{inr(price)}</span>
           {mrp && mrp > price ? <span className="text-sm text-[#8c8680] line-through">{inr(mrp)}</span> : null}
         </div>
         <p className="text-sm text-[#8c8680]">
@@ -50,7 +50,7 @@ export default function AddToCart(props: Props) {
         </label>
       )}
       <div className="flex flex-wrap items-center gap-3">
-        <label className="flex items-center gap-2 text-sm text-[#b0aaa2]">
+        <label className="flex items-center gap-2 text-sm text-[#4a453f]">
           Qty
           <input
             type="number"
@@ -88,7 +88,7 @@ export default function AddToCart(props: Props) {
         )}
       </div>
       {!props.inStock && (
-        <p className="text-sm text-[#b0aaa2]">{SHIPS_ON_ORDER_NOTE}</p>
+        <p className="text-sm text-[#4a453f]">{SHIPS_ON_ORDER_NOTE}</p>
       )}
     </div>
   );

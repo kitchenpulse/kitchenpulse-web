@@ -2,11 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { categoryTrail, getProduct } from "@/lib/shop/data";
+import { brandToSlug } from "@/lib/shop/storefront";
 import Gallery from "@/components/shop/Gallery";
 import AddToCart from "@/components/shop/AddToCart";
-import CartLink from "@/components/shop/CartLink";
 import { playfair } from "@/components/shop/styles";
-import { whatsappUrl } from "@/components/ui/CtaButtons";
+import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
+import ShopShell from "@/components/shop/ShopShell";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -82,26 +83,22 @@ export default async function ProductPage({ params }: Props) {
     ],
   };
   return (
-    <main className="w-full bg-[#0f0e0d] text-[#f2efe9]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
+    <ShopShell>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
-      <section className="mx-auto max-w-7xl px-6 pb-16 pt-28 md:pt-32">
-        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
-          <nav className="text-xs text-[#8c8680]" aria-label="Breadcrumb">
-            <Link href="/shop" className="no-underline hover:text-orange-500">The Pulse Pantry</Link>
+        <nav className="mb-6 text-xs text-[#6e6860]" aria-label="Breadcrumb">
+            <Link href="/shop" className="no-underline hover:text-orange-600">The Pulse Pantry</Link>
             {trail.map((t) => (
               <span key={t.slug}>
                 {" / "}
-                <Link href={`/shop/category/${t.slug}`} className="no-underline hover:text-orange-500">{t.name}</Link>
+                <Link href={`/shop/category/${t.slug}`} className="no-underline hover:text-orange-600">{t.name}</Link>
               </span>
             ))}
           </nav>
-          <CartLink />
-        </div>
         <div className="grid gap-10 lg:grid-cols-2">
           <Gallery images={p.images} alt={p.name} />
           <div>
-            <p className="text-xs uppercase tracking-[0.16em] text-orange-500">{p.brand}</p>
+            <Link href={`/shop/brand/${brandToSlug(p.brand)}`} className="text-xs uppercase tracking-[0.16em] text-[#0f766e] no-underline hover:text-orange-600">{p.brand}</Link>
             <h1 className="mt-2 text-3xl font-black leading-tight tracking-tight md:text-4xl" style={playfair}>
               {p.name}
             </h1>
@@ -109,7 +106,7 @@ export default async function ProductPage({ params }: Props) {
               {p.sku ? `SKU: ${p.sku}` : ""}
               {p.model ? ` · Model: ${p.model}` : ""}
             </p>
-            {p.short && <p className="mt-4 text-[#b0aaa2]">{p.short}</p>}
+            {p.short && <p className="mt-4 text-[#4a453f]">{p.short}</p>}
             <div className="mt-6">
               <AddToCart
                 slug={p.slug}
@@ -122,21 +119,20 @@ export default async function ProductPage({ params }: Props) {
                 variants={p.variants}
               />
             </div>
-            <a
-              href={whatsappUrl(`Hi Kitchen Pulse, I'd like a bulk quote for: ${p.name} (${SITE}/shop/${p.slug})`)}
-              className="mt-4 inline-block text-sm text-[#b0aaa2] underline hover:text-orange-500"
-            >
-              Need bulk pricing? Ask on WhatsApp
-            </a>
+            <BulkDiscountCallout
+              subject={`${p.name} (${SITE}/shop/${p.slug})`}
+              className="mt-5"
+              tone="light"
+            />
             {p.specs.length > 0 && (
               <div className="mt-8">
                 <h2 className="mb-3 text-xl font-bold" style={playfair}>Specifications</h2>
                 <table className="w-full text-sm">
                   <tbody>
                     {p.specs.map((s) => (
-                      <tr key={s.name} className="border-b border-white/10">
-                        <th className="w-2/5 py-2 pr-4 text-left font-medium text-[#8c8680]">{s.name}</th>
-                        <td className="py-2 text-[#f2efe9]">{s.value}</td>
+                      <tr key={s.name} className="border-b border-[#e8e0d4]">
+                        <th className="w-2/5 py-2 pr-4 text-left font-medium text-[#6e6860]">{s.name}</th>
+                        <td className="py-2 text-[#171614]">{s.value}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -149,12 +145,11 @@ export default async function ProductPage({ params }: Props) {
           <div className="mt-12 max-w-4xl">
             <h2 className="mb-4 text-2xl font-bold" style={playfair}>Description</h2>
             <div
-              className="kp-prose space-y-3 text-[#b0aaa2] [&_h2]:text-[#f2efe9] [&_h3]:text-[#f2efe9] [&_h4]:text-[#f2efe9] [&_h5]:text-[#f2efe9] [&_li]:ml-5 [&_ul]:list-disc [&_ol]:list-decimal [&_strong]:text-[#f2efe9] [&_table]:w-full [&_td]:border [&_td]:border-white/10 [&_td]:p-2 [&_th]:border [&_th]:border-white/10 [&_th]:p-2"
+              className="kp-prose space-y-3 text-[#4a453f] [&_h2]:text-[#171614] [&_h3]:text-[#171614] [&_h4]:text-[#171614] [&_h5]:text-[#171614] [&_li]:ml-5 [&_ul]:list-disc [&_ol]:list-decimal [&_strong]:text-[#171614] [&_table]:w-full [&_td]:border [&_td]:border-[#e8e0d4] [&_td]:p-2 [&_th]:border [&_th]:border-[#e8e0d4] [&_th]:p-2"
               dangerouslySetInnerHTML={{ __html: p.descriptionHtml }}
             />
           </div>
         )}
-      </section>
-    </main>
+    </ShopShell>
   );
 }

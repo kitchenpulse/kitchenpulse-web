@@ -2,6 +2,7 @@ import Link from "next/link";
 import { getCategory } from "@/lib/shop/data";
 import { STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
 import { PulsePantryMark, PulsePantrySubline } from "./PulsePantryMark";
+import BulkDiscountCallout from "./BulkDiscountCallout";
 
 const TILES = [
   {
@@ -54,6 +55,12 @@ export default function HomeShopStrip() {
               browse prices and order online, or ask us to specify a full line as
               part of a fit-out.
             </p>
+            <BulkDiscountCallout
+              subject="The Pulse Pantry"
+              tone="light"
+              layout="line"
+              className="mt-3 max-w-xl"
+            />
           </div>
           <Link
             href="/shop"

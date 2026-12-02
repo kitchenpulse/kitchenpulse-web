@@ -4,7 +4,7 @@ import { useState } from "react";
 
 export default function Gallery({ images, alt }: { images: string[]; alt: string }) {
   const [i, setI] = useState(0);
-  if (!images.length) return <div className="aspect-square w-full rounded-sm bg-[#171614]" />;
+  if (!images.length) return <div className="flex aspect-square w-full items-center justify-center rounded-sm border border-[#e8e0d4] bg-[#fbfaf6] text-sm text-[#6e6860]">Photo on request</div>;
   return (
     <div>
       <div className="aspect-square w-full overflow-hidden rounded-sm bg-white">

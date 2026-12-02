@@ -7,7 +7,8 @@ import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, clearCart } from "@/lib/shop/cart";
 import { inr } from "@/lib/shop/format";
 import { GSTIN_RE, type Address } from "@/lib/shop/order";
-import { SHIPS_ON_ORDER_NOTE } from "@/lib/shop/config";
+import { SHIPS_ON_ORDER_NOTE, BULK_CART_COPY } from "@/lib/shop/config";
+import BulkDiscountCallout, { bulkSubjectFromCart } from "./BulkDiscountCallout";
 import { inputClass } from "./styles";
 
 const emptyAddr: Address = { line1: "", line2: "", city: "", state: "", pincode: "" };
@@ -16,7 +17,7 @@ function AddressFields({ label, value, onChange }: { label: string; value: Addre
   const set = (k: keyof Address) => (e: React.ChangeEvent<HTMLInputElement>) => onChange({ ...value, [k]: e.target.value });
   return (
     <fieldset className="space-y-3">
-      <legend className="mb-2 text-sm font-medium text-[#f2efe9]">{label}</legend>
+      <legend className="mb-2 text-sm font-medium text-[#171614]">{label}</legend>
       <input required placeholder="Address line 1" value={value.line1} onChange={set("line1")} className={inputClass} />
       <input placeholder="Address line 2 (optional)" value={value.line2} onChange={set("line2")} className={inputClass} />
       <div className="grid grid-cols-3 gap-3">
@@ -40,7 +41,7 @@ export default function CheckoutForm() {
   if (!ready) return null;
   if (!items.length)
     return (
-      <p className="text-[#b0aaa2]">
+      <p className="text-[#4a453f]">
         Your cart is empty. <Link href="/shop" className="text-orange-500">Browse The Pulse Pantry →</Link>
       </p>
     );
@@ -82,6 +83,12 @@ export default function CheckoutForm() {
   }
 
   return (
+    <div className="space-y-6">
+    <BulkDiscountCallout
+      subject={bulkSubjectFromCart(items)}
+      copy={BULK_CART_COPY}
+      tone="light"
+    />
     <form onSubmit={submit} className="grid gap-10 lg:grid-cols-[1fr_340px]">
       <div className="space-y-6">
         <div className="grid gap-3 sm:grid-cols-2">
@@ -95,18 +102,18 @@ export default function CheckoutForm() {
           </div>
         </div>
         <AddressFields label="Billing address" value={billing} onChange={setBilling} />
-        <label className="flex items-center gap-2 text-sm text-[#b0aaa2]">
+        <label className="flex items-center gap-2 text-sm text-[#4a453f]">
           <input type="checkbox" checked={same} onChange={(e) => setSame(e.target.checked)} /> Shipping address same as billing
         </label>
         {!same && <AddressFields label="Shipping address" value={shipping} onChange={setShipping} />}
         <textarea placeholder="Notes (delivery timing, site access, etc.)" rows={4} {...field("notes")} className={inputClass} />
       </div>
-      <aside className="h-fit rounded-sm border border-white/10 bg-[#171614] p-5 text-sm">
+      <aside className="h-fit rounded-sm border border-[#e8e0d4] bg-white p-5 text-sm">
         <p className="mb-3 font-medium">Order summary</p>
         <ul className="mb-4 space-y-2">
           {items.map((i) => (
             <li key={i.key} className="flex justify-between gap-3 text-xs">
-              <span className="text-[#b0aaa2]">{i.qty} × {i.name}{i.variantName ? ` (${i.variantName})` : ""}</span>
+              <span className="text-[#4a453f]">{i.qty} × {i.name}{i.variantName ? ` (${i.variantName})` : ""}</span>
               <span>{inr(i.price * i.qty)}</span>
             </li>
           ))}
@@ -114,7 +121,7 @@ export default function CheckoutForm() {
         <div className="flex justify-between"><span className="text-[#8c8680]">Subtotal</span><span>{inr(t.subtotal)}</span></div>
         <div className="mt-1 flex justify-between"><span className="text-[#8c8680]">GST</span><span>{inr(t.gst)}</span></div>
         <div className="mt-1 flex justify-between"><span className="text-[#8c8680]">Logistics</span><span>Confirmed on call</span></div>
-        <div className="mt-3 flex justify-between border-t border-white/10 pt-3 text-base font-semibold"><span>Total</span><span>{inr(t.total)}</span></div>
+        <div className="mt-3 flex justify-between border-t border-[#e8e0d4] pt-3 text-base font-semibold"><span>Total</span><span>{inr(t.total)}</span></div>
         {items.some((i) => i.shipsOnOrder) && (
           <p className="mt-3 text-xs text-[#8c8680]">{SHIPS_ON_ORDER_NOTE}</p>
         )}
@@ -128,5 +135,6 @@ export default function CheckoutForm() {
         </button>
       </aside>
     </form>
+    </div>
   );
 }
