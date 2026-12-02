@@ -1,6 +1,7 @@
 import type { CityPage, FaqItem, NamedNote } from "../types";
 import { getCity } from "../index";
 import { EXTRA_CITY_FACTS, EXTRA_CITY_SLUGS, type ExtraCityFacts } from "./cities";
+import { CHECKS } from "./checks";
 import { LOCAL } from "./local";
 import {
   EXTRA_SERVICES,
@@ -22,6 +23,7 @@ export type ExtraPage = {
   snapshots: NamedNote[];
   localHeading: string;
   localBody: string;
+  checks: string[];
   areasLine: string;
   scopeHeading: string;
   scope: NamedNote[];
@@ -31,6 +33,21 @@ export type ExtraPage = {
   ctaHeading: string;
   ctaBody: string;
 };
+
+/** Each city gets its own local FAQ plus two generic ones, rotated so pages differ. */
+function pickFaqs(local: FaqItem, pool: FaqItem[], cityIndex: number): FaqItem[] {
+  const n = pool.length;
+  const a = cityIndex % n;
+  const b = (cityIndex + 2) % n;
+  return [local, pool[a], pool[b === a ? (b + 1) % n : b]];
+}
+
+/** Show four scope cards per page, from a window that moves with the city. */
+function pickScope(items: NamedNote[], cityIndex: number): NamedNote[] {
+  if (items.length <= 4) return items;
+  const start = (cityIndex * 2) % items.length;
+  return Array.from({ length: 4 }, (_, i) => items[(start + i) % items.length]);
+}
 
 export function isExtraServiceSlug(v: string): v is ExtraServiceSlug {
   return (EXTRA_SERVICE_SLUGS as readonly string[]).includes(v);
@@ -61,12 +78,13 @@ export function getExtraPage(
     snapshots: def.snapshots(c),
     localHeading: local.heading,
     localBody: local.body,
+    checks: CHECKS[citySlug][service],
     areasLine: facts.areasLine,
     scopeHeading: def.scopeHeading(c),
-    scope: def.scope(c),
+    scope: pickScope(def.scope(c), EXTRA_CITY_SLUGS.indexOf(citySlug)),
     processHeading: def.processHeading(c),
     process: def.process(c),
-    faqs: [local.faq, ...def.faqs(c)],
+    faqs: pickFaqs(local.faq, def.faqs(c), EXTRA_CITY_SLUGS.indexOf(citySlug)),
     ctaHeading: def.ctaHeading(c),
     ctaBody: def.ctaBody(c),
   };

@@ -89,7 +89,13 @@ export default function ExtraServiceView({ page }: { page: ExtraPage }) {
           {page.localHeading}
         </h2>
         <p className="mt-4 max-w-3xl leading-relaxed text-[#b0aaa2]">{page.localBody}</p>
-        <p className="mt-4 max-w-3xl leading-relaxed text-[#b0aaa2]">
+        <h3 className="mt-8 text-lg font-semibold">What we check on a {display} site</h3>
+        <ul className="mt-3 max-w-3xl list-disc space-y-2 pl-5 leading-relaxed text-[#b0aaa2]">
+          {page.checks.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        <p className="mt-6 max-w-3xl leading-relaxed text-[#b0aaa2]">
           {page.areasLine} For the national offer, see{" "}
           <Link href={def.nationalPath} className={linkClass}>
             {def.nationalLabel}
