@@ -157,7 +157,7 @@ export default function LocationHubView({ city }: { city: CityPage }) {
           </Link>
           .
         </p>
-        <NapContact />
+        <NapContact citySlug={city.slug} />
       </section>
 
       <section className="bg-[#171614]">

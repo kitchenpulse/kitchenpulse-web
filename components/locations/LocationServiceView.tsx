@@ -203,7 +203,7 @@ export default function LocationServiceView({
               .
             </p>
           )}
-          <NapContact />
+          <NapContact citySlug={city.slug} />
         </div>
       </section>
 
