@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 
 export const metadata: Metadata = {
   title: "Commercial Kitchen Equipment Supplier in India",
@@ -283,6 +284,7 @@ export default function CommercialKitchenEquipmentPage() {
       </section>
 
       <PopularCities service="commercial-kitchen-equipment" tinted />
+      <ExtraServiceLinks />
 
       <ServiceCtaBand
         heading="Need an equipment list that fits your kitchen?"

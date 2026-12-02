@@ -11,6 +11,8 @@ import {
 } from "@/lib/locations/constants";
 import { getCity } from "@/lib/locations";
 import { cityHubJsonLd, faqJsonLd } from "@/lib/locations/schema";
+import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath, hasExtraPages } from "@/lib/locations/extra";
+import { EXTRA_CITY_FACTS } from "@/lib/locations/extra/cities";
 import FaqSection from "./FaqSection";
 import JsonLdScript from "./JsonLdScript";
 import NapContact from "./NapContact";
@@ -78,6 +80,33 @@ export default function LocationHubView({ city }: { city: CityPage }) {
         </div>
       </section>
 
+      {hasExtraPages(city.slug) ? (
+        <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
+          <h2 className="text-2xl font-bold md:text-3xl" style={playfair}>
+            Specialist services in {EXTRA_CITY_FACTS.find((f) => f.slug === city.slug)?.display ?? city.name}
+          </h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {EXTRA_SERVICE_SLUGS.map((slug) => (
+              <Link
+                key={slug}
+                href={extraServicePath(city.slug, slug)}
+                className="rounded-md border border-white/[0.12] bg-[#171614] p-5 no-underline transition-colors hover:border-orange-500/40"
+              >
+                <h3 className="text-lg font-semibold text-[#f2efe9]">
+                  {EXTRA_SERVICES[slug].label}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[#b0aaa2]">
+                  {EXTRA_SERVICES[slug].scope(city.name)[0].body}
+                </p>
+                <p className="mt-3 text-xs font-medium uppercase tracking-[0.14em] text-orange-500">
+                  {city.name} {EXTRA_SERVICES[slug].shortLabel.toLowerCase()}
+                </p>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
         <h2 className="text-2xl font-bold md:text-3xl" style={playfair}>
           {city.contextHeading}
@@ -128,7 +157,7 @@ export default function LocationHubView({ city }: { city: CityPage }) {
           </Link>
           .
         </p>
-        <NapContact />
+        <NapContact citySlug={city.slug} />
       </section>
 
       <section className="bg-[#171614]">

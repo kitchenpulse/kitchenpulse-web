@@ -10,6 +10,7 @@ import {
 } from "@/lib/locations/constants";
 import { getCity } from "@/lib/locations";
 import { cityServiceJsonLd, faqJsonLd } from "@/lib/locations/schema";
+import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath, hasExtraPages } from "@/lib/locations/extra";
 import FaqSection from "./FaqSection";
 import JsonLdScript from "./JsonLdScript";
 import NapContact from "./NapContact";
@@ -157,6 +158,20 @@ export default function LocationServiceView({
               </span>
             ))}
             .
+            {hasExtraPages(city.slug) ? (
+              <>
+                {" "}Specialist services:{" "}
+                {EXTRA_SERVICE_SLUGS.map((slug, i) => (
+                  <span key={slug}>
+                    {i ? ", " : ""}
+                    <Link href={extraServicePath(city.slug, slug)} className={linkClass}>
+                      {EXTRA_SERVICES[slug].label.toLowerCase()}
+                    </Link>
+                  </span>
+                ))}
+                .
+              </>
+            ) : null}
           </p>
           {service === "commercial-kitchen-equipment" ||
           service === "commercial-kitchen-fit-out" ? (
@@ -188,7 +203,7 @@ export default function LocationServiceView({
               .
             </p>
           )}
-          <NapContact />
+          <NapContact citySlug={city.slug} />
         </div>
       </section>
 

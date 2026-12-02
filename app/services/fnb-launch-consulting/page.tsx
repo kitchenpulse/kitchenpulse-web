@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 
 export const metadata: Metadata = {
   title: "F&B Launch Consulting for Restaurants & Cloud Kitchens",
@@ -266,6 +267,7 @@ export default function FnbLaunchConsultingPage() {
       </section>
 
       <PopularCities heading="F&B launch support by city" body="Launch consulting sits alongside fit-out, equipment and HVAC in every city we work in. Pick yours to see local detail." tinted />
+      <ExtraServiceLinks />
 
       <ServiceCtaBand
         heading="Launching a kitchen this year?"

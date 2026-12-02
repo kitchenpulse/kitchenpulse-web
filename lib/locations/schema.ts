@@ -1,5 +1,6 @@
 import type { CityPage, CityServicePage, FaqItem, ServiceSlug } from "./types";
 import { SERVICE_LABELS, SITE, cityPath, cityServicePath } from "./constants";
+import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath, hasExtraPages } from "./extra";
 
 export function faqJsonLd(faqs: FaqItem[]) {
   return {
@@ -73,7 +74,31 @@ export function cityHubJsonLd(city: CityPage) {
             url: `${SITE}${cityServicePath(city.slug, slug)}`,
           },
         }),
+      ).concat(
+        hasExtraPages(city.slug)
+          ? EXTRA_SERVICE_SLUGS.map((slug) => ({
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: `${EXTRA_SERVICES[slug].schemaName} in ${city.name}`,
+                url: `${SITE}${extraServicePath(city.slug, slug)}`,
+              },
+            }))
+          : [],
       ),
     },
+  };
+}
+
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${SITE}${item.path}`,
+    })),
   };
 }

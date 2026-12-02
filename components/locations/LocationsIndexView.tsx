@@ -6,6 +6,7 @@ import {
   cityPath,
 } from "@/lib/locations/constants";
 import { citiesByRegion } from "@/lib/locations";
+import ExtraServiceLinks from "./ExtraServiceLinks";
 import NapContact from "./NapContact";
 import { linkClass, playfair } from "./LocationStyles";
 
@@ -75,6 +76,8 @@ export default function LocationsIndexView() {
           </section>
         );
       })}
+
+      <ExtraServiceLinks />
 
       <section className="border-t border-white/[0.10] bg-[#171614]">
         <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
