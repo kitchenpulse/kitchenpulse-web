@@ -57,12 +57,6 @@ export default function PantryShopBlock({ cityName }: { cityName: string }) {
           >
             Shop The Pulse Pantry
           </Link>
-          <Link
-            href="/contact"
-            className="inline-flex min-h-[44px] items-center justify-center rounded-sm border border-[#171614]/20 bg-transparent px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-[#171614] no-underline transition-colors hover:border-orange-500 hover:text-orange-600"
-          >
-            Get a quote
-          </Link>
         </div>
 
         <div className="mt-8 flex flex-wrap gap-2">
@@ -77,18 +71,25 @@ export default function PantryShopBlock({ cityName }: { cityName: string }) {
           ))}
         </div>
 
-        <p className="mt-6 text-sm leading-relaxed text-[#3f3a36]">
-          {BULK_COPY}.{" "}
-          <a
-            href={whatsappUrl(bulkQuoteMessage(`equipment in ${cityName}`))}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium text-[#0f766e] underline-offset-2 hover:underline"
-          >
-            WhatsApp us
-          </a>
-          .
-        </p>
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <p className="text-sm leading-relaxed text-[#3f3a36]">{BULK_COPY}</p>
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href="/contact"
+              className="inline-flex min-h-[40px] items-center justify-center rounded-sm bg-orange-500 px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-orange-600"
+            >
+              Get a quote
+            </Link>
+            <a
+              href={whatsappUrl(bulkQuoteMessage(`equipment in ${cityName}`))}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[40px] items-center justify-center rounded-sm border border-[#171614]/20 px-4 text-sm font-medium text-[#171614] no-underline transition-colors hover:border-[#171614]"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );
