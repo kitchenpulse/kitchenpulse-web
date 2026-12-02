@@ -9,6 +9,7 @@ import {
 import type { EquipmentPageData } from "@/lib/equipment/types";
 import { getRelatedPages } from "@/lib/equipment/data";
 import PopularCities from "@/components/internal-links/PopularCities";
+import { EQUIPMENT_TO_SHOP } from "@/lib/shop/equipmentMap";
 
 const SITE = "https://kitchenpulse.in";
 const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
@@ -24,6 +25,7 @@ type Props = {
 export default function EquipmentPageView({ page }: Props) {
   const path = pathFor(page.slug);
   const related = getRelatedPages(page.relatedSlugs);
+  const shopCat = EQUIPMENT_TO_SHOP[page.slug];
 
   const faqLd = {
     "@context": "https://schema.org",
@@ -277,6 +279,19 @@ export default function EquipmentPageView({ page }: Props) {
           ) : null}
         </div>
       </section>
+
+      {shopCat ? (
+        <section className="mx-auto max-w-5xl px-6 pb-4">
+          <div className="flex flex-wrap items-center justify-between gap-4 rounded-sm border border-white/10 bg-[#171614] p-5">
+            <p className="text-[#b0aaa2]">
+              Know what you need? Browse {shopCat.label} with prices and order online.
+            </p>
+            <Link href={`/shop/category/${shopCat.slug}`} className={ctaSecondaryClass}>
+              Shop {shopCat.label}
+            </Link>
+          </div>
+        </section>
+      ) : null}
 
       <PopularCities
         service="commercial-kitchen-equipment"

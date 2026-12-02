@@ -1,0 +1,46 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import ShopListing from "@/components/shop/ShopListing";
+import ShopShell from "@/components/shop/ShopShell";
+import type { ShopQuery } from "@/lib/shop/data";
+import { getBrandBySlug } from "@/lib/shop/storefront";
+import { playfair } from "@/components/shop/styles";
+import { STORE_NAME } from "@/lib/shop/config";
+
+type Props = { params: Promise<{ slug: string }>; searchParams: Promise<ShopQuery> };
+
+export const dynamicParams = true;
+export function generateStaticParams() {
+  return [];
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const b = getBrandBySlug(slug);
+  if (!b) return {};
+  return {
+    title: `${b.name} — The Pulse Pantry`,
+    description: `Shop ${b.count} ${b.name} products online from ${STORE_NAME} by Kitchen Pulse. GST invoice and pan-India delivery.`,
+    alternates: { canonical: `/shop/brand/${b.slug}` },
+  };
+}
+
+export default async function BrandPage({ params, searchParams }: Props) {
+  const { slug } = await params;
+  const b = getBrandBySlug(slug);
+  if (!b || b.count === 0) notFound();
+  const query = { ...(await searchParams), brand: b.name };
+  return (
+    <ShopShell>
+      <nav className="mb-4 text-xs text-[#6e6860]" aria-label="Breadcrumb">
+        <Link href="/shop" className="no-underline hover:text-orange-600">The Pulse Pantry</Link>
+        {" / "}
+        <span>{b.name}</span>
+      </nav>
+      <h1 className="mb-2 text-3xl font-black tracking-tight md:text-4xl" style={playfair}>{b.name}</h1>
+      <p className="mb-8 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
+      <ShopListing basePath={`/shop/brand/${b.slug}`} query={query} subcategories={[]} />
+    </ShopShell>
+  );
+}

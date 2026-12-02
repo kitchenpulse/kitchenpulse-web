@@ -257,6 +257,16 @@ export default function KitchenHvacPage() {
           cooking load, and whether the kitchen is live — we will outline the
           HVAC path and what it takes to balance the room properly.
         </p>
+        <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
+          Need a hood, fan or a related piece in the meantime?{" "}
+          <Link
+            href="/shop"
+            className="text-orange-500 underline-offset-2 hover:underline"
+          >
+            Browse The Pulse Pantry
+          </Link>
+          .
+        </p>
       </section>
 
       <PopularCities service="kitchen-hvac" tinted />
