@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { EQUIPMENT_PATHS } from "@/lib/equipment/data";
+import { GUIDES, guidePath } from "@/lib/guides";
 import { listLocationPaths } from "@/lib/locations";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -55,5 +56,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
       path === "/locations" ? 0.8 : path.split("/").length === 3 ? 0.8 : 0.75,
   }));
 
-  return [...core, ...equipment, ...locations];
+  const guides: MetadataRoute.Sitemap = [
+    {
+      url: `${base}/guides`,
+      lastModified: new Date(
+        Math.max(...GUIDES.map((g) => new Date(g.dateModified).getTime())),
+      ),
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    ...GUIDES.map((g) => ({
+      url: `${base}${guidePath(g.slug)}`,
+      lastModified: new Date(g.dateModified),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+  ];
+
+  return [...core, ...equipment, ...locations, ...guides];
 }

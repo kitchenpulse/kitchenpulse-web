@@ -11,6 +11,7 @@ const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/guides", label: "Guides" },
   { href: "/testimonials", label: "Testimonials" },
   { href: "/contact", label: "Contact" },
 ];
@@ -358,6 +359,7 @@ export default function Navbar() {
               </div>
 
               <Link href="/catalogue" className="kp-mobile-link" onClick={closeMobileMenu}>Catalogue</Link>
+              <Link href="/guides" className="kp-mobile-link" onClick={closeMobileMenu}>Guides</Link>
               <Link href="/testimonials" className="kp-mobile-link" onClick={closeMobileMenu}>Testimonials</Link>
               <Link href="/contact" className="kp-mobile-link" onClick={closeMobileMenu}>Contact</Link>
 
