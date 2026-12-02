@@ -35,10 +35,21 @@ export default async function BrandPage({ params, searchParams }: Props) {
         {" / "}
         <span>{b.name}</span>
       </nav>
-      <div className="mb-2 flex flex-wrap items-center gap-4">
-        {logo ? <BrandLogo name={b.name} className="h-12 w-auto max-w-[13rem] object-contain object-left" /> : null}
-        <h1 className="text-3xl font-black tracking-tight md:text-4xl" style={playfair}>{b.name}</h1>
-      </div>
+      {logo ? (
+        <div className="mb-2">
+          {/* Logo is the visible heading; alt is empty so the sr-only H1 is announced once. */}
+          <BrandLogo
+            name={b.name}
+            alt=""
+            className="h-12 w-auto max-w-[14rem] object-contain object-left md:h-14"
+          />
+          <h1 className="sr-only">{b.name}</h1>
+        </div>
+      ) : (
+        <h1 className="mb-2 text-3xl font-black tracking-tight md:text-4xl" style={playfair}>
+          {b.name}
+        </h1>
+      )}
       <p className="mb-8 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
       <ShopListing basePath={`/shop/brand/${b.slug}`} query={query} subcategories={[]} />
     </ShopShell>
