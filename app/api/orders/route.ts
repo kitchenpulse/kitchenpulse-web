@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { isQuoteOnly } from "@/lib/shop/types";
 import { getProduct } from "@/lib/shop/data";
 import { BANK_DETAILS, ORDER_CONFIRM_TEXT, ORDER_EMAIL_TO, STORE_FROM_EMAIL } from "@/lib/shop/config";
 import { GSTIN_RE, addressText, type Address, type OrderLine, type OrderRequest, type OrderResult } from "@/lib/shop/order";
@@ -108,9 +109,11 @@ export async function POST(req: Request) {
     const p = getProduct(str(it?.slug, 300));
     const qty = Math.floor(Number(it?.qty));
     if (!p || !(qty >= 1 && qty <= 9999)) return bad("A cart item is no longer available. Please refresh your cart.");
+    if (isQuoteOnly(p) || p.price == null) return bad(`${p.name} is quoted to order and cannot be checked out online.`);
     const v = it.variantId ? p.variants.find((x) => x.id === it.variantId) : p.variants.length === 1 ? p.variants[0] : undefined;
     if (it.variantId && !v) return bad(`An option for ${p.name} is no longer available.`);
     const price = v?.price ?? p.price;
+    if (price == null) return bad(`${p.name} is quoted to order and cannot be checked out online.`);
     const lineTotal = price * qty;
     lines.push({
       slug: p.slug,

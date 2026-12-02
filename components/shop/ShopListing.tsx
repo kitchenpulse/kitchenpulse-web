@@ -23,7 +23,7 @@ export default function ShopListing({
   query: ShopQuery;
   subcategories: ShopCategory[];
 }) {
-  const { items, total, page, pages, brands } = queryProducts(query, SHOP_PAGE_SIZE);
+  const { items, total, page, pages, brands, departments } = queryProducts(query, SHOP_PAGE_SIZE);
   return (
     <div className="grid gap-8 lg:grid-cols-[240px_1fr]">
       <aside className="space-y-6">
@@ -66,6 +66,23 @@ export default function ShopListing({
             Clear filters
           </Link>
         </form>
+        {subcategories.length === 0 && !query.category && query.q && departments.length > 1 && (
+          <nav>
+            <p className="mb-2 text-xs uppercase tracking-[0.14em] text-[#6e6860]">Departments</p>
+            <ul className="space-y-1 text-sm">
+              {departments.map((d) => (
+                <li key={d.slug}>
+                  <Link
+                    href={qs(`/shop/category/${d.slug}`, query, { page: undefined })}
+                    className="text-[#4a453f] no-underline hover:text-orange-500"
+                  >
+                    {d.name} <span className="text-[#6e6860]">({d.count})</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
         {subcategories.length > 0 && (
           <nav>
             <p className="mb-2 text-xs uppercase tracking-[0.14em] text-[#6e6860]">Categories</p>

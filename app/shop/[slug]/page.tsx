@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { categoryTrail, getProduct } from "@/lib/shop/data";
+import { categoryTrail, getProduct, secondaryCategories } from "@/lib/shop/data";
+import { isQuoteOnly } from "@/lib/shop/types";
 import { brandToSlug } from "@/lib/shop/storefront";
 import Gallery from "@/components/shop/Gallery";
 import AddToCart from "@/components/shop/AddToCart";
+import FabricatedQuote from "@/components/shop/FabricatedQuote";
 import { playfair } from "@/components/shop/styles";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 import ShopShell from "@/components/shop/ShopShell";
@@ -36,13 +38,17 @@ export default async function ProductPage({ params }: Props) {
   const p = getProduct(slug);
   if (!p) notFound();
   const trail = categoryTrail(p.category);
-  const offers =
-    p.variants.length > 1
+  const also = secondaryCategories(p);
+  const trailText = (slug: string) => categoryTrail(slug).map((t) => t.name).join(" > ");
+  const quoteOnly = isQuoteOnly(p);
+  const offers = quoteOnly
+    ? undefined
+    : p.variants.length > 1
       ? {
           "@type": "AggregateOffer",
           priceCurrency: "INR",
-          lowPrice: Math.min(...p.variants.map((v) => v.price)),
-          highPrice: Math.max(...p.variants.map((v) => v.price)),
+          lowPrice: Math.min(...p.variants.map((v) => v.price ?? 0)),
+          highPrice: Math.max(...p.variants.map((v) => v.price ?? 0)),
           offerCount: p.variants.length,
           availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/BackOrder",
         }
@@ -61,7 +67,7 @@ export default async function ProductPage({ params }: Props) {
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@type": "Organization", name: "Kitchen Pulse" },
         };
-  const ld = {
+  const ld: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: p.name,
@@ -70,9 +76,9 @@ export default async function ProductPage({ params }: Props) {
     brand: { "@type": "Brand", name: p.brand },
     image: p.images,
     description: p.short || p.name,
-    category: trail.map((t) => t.name).join(" > "),
-    offers,
+    category: also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category),
   };
+  if (offers) ld.offers = offers;
   const crumbs = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -107,23 +113,42 @@ export default async function ProductPage({ params }: Props) {
               {p.model ? ` · Model: ${p.model}` : ""}
             </p>
             {p.short && <p className="mt-4 text-[#4a453f]">{p.short}</p>}
+            {also.length > 0 && (
+              <p className="mt-3 text-xs text-[#6e6860]">
+                Also listed in:{" "}
+                {also.map((c, i) => (
+                  <span key={c.slug}>
+                    {i > 0 && ", "}
+                    <Link href={`/shop/category/${c.slug}`} className="text-[#0f766e] no-underline hover:text-orange-600">
+                      {c.name}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
             <div className="mt-6">
-              <AddToCart
-                slug={p.slug}
-                name={p.name}
-                image={p.images[0] ?? null}
-                price={p.price}
-                mrp={p.mrp}
-                gstRate={p.gstRate}
-                inStock={p.inStock}
-                variants={p.variants}
-              />
+              {quoteOnly ? (
+                <FabricatedQuote subject={`${p.name} (${SITE}/shop/${p.slug})`} />
+              ) : (
+                <AddToCart
+                  slug={p.slug}
+                  name={p.name}
+                  image={p.images[0] ?? null}
+                  price={p.price ?? 0}
+                  mrp={p.mrp}
+                  gstRate={p.gstRate}
+                  inStock={p.inStock}
+                  variants={p.variants}
+                />
+              )}
             </div>
-            <BulkDiscountCallout
-              subject={`${p.name} (${SITE}/shop/${p.slug})`}
-              className="mt-5"
-              tone="light"
-            />
+            {!quoteOnly && (
+              <BulkDiscountCallout
+                subject={`${p.name} (${SITE}/shop/${p.slug})`}
+                className="mt-5"
+                tone="light"
+              />
+            )}
             {p.specs.length > 0 && (
               <div className="mt-8">
                 <h2 className="mb-3 text-xl font-bold" style={playfair}>Specifications</h2>

@@ -13,13 +13,16 @@ export type ShopProduct = {
   name: string;
   brand: string;
   ownBrand: boolean;
-  category: string; // leaf category slug
+  category: string; // primary category slug: used for the URL trail, breadcrumbs and schema
+  categories?: string[]; // secondary category slugs: also listed on those category pages and filters
   sku: string | null;
   model: string | null;
-  price: number; // excl. GST
+  price: number | null; // excl. GST; null when quoteOnly
   mrp: number | null; // excl. GST
   gstRate: number; // percent; prices exclude GST
   inStock: boolean;
+  /** Made-to-order fabrication: no price, no add-to-cart, ping us for a quote. */
+  quoteOnly?: boolean;
   images: string[];
   short: string;
   descriptionHtml: string;
@@ -34,3 +37,7 @@ export type ShopCategory = {
   image: string | null;
   count: number; // products incl. descendants
 };
+
+export function isQuoteOnly(p: { quoteOnly?: boolean; price: number | null }): boolean {
+  return Boolean(p.quoteOnly) || p.price == null;
+}

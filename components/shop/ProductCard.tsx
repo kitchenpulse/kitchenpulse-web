@@ -1,8 +1,10 @@
 import Link from "next/link";
 import type { ShopProduct } from "@/lib/shop/types";
+import { isQuoteOnly } from "@/lib/shop/types";
 import { inr } from "@/lib/shop/format";
 import { brandToSlug } from "@/lib/shop/storefront";
 import CardAddToCart from "./CardAddToCart";
+import FabricatedQuote from "./FabricatedQuote";
 
 export default function ProductCard({ p }: { p: ShopProduct }) {
   const img = p.images[0];
@@ -37,17 +39,23 @@ export default function ProductCard({ p }: { p: ShopProduct }) {
             {p.name}
           </h3>
         </Link>
-        <div className="mt-auto pt-2">
-          <span className="text-base font-semibold text-[#171614]">
-            {p.variants.length > 1 ? "From " : ""}
-            {inr(p.price)}
-          </span>
-          {p.mrp && p.mrp > p.price ? (
-            <span className="ml-2 text-xs text-[#8c8680] line-through">{inr(p.mrp)}</span>
-          ) : null}
-          <p className="text-[11px] text-[#6e6860]">excl. GST{p.gstRate ? ` · +${p.gstRate}% GST` : ""}</p>
-        </div>
-        <CardAddToCart p={p} />
+        {isQuoteOnly(p) ? (
+          <FabricatedQuote subject={p.name} compact />
+        ) : (
+          <>
+            <div className="mt-auto pt-2">
+              <span className="text-base font-semibold text-[#171614]">
+                {p.variants.length > 1 ? "From " : ""}
+                {inr(p.price ?? 0)}
+              </span>
+              {p.price != null && p.mrp && p.mrp > p.price ? (
+                <span className="ml-2 text-xs text-[#8c8680] line-through">{inr(p.mrp)}</span>
+              ) : null}
+              <p className="text-[11px] text-[#6e6860]">excl. GST{p.gstRate ? ` · +${p.gstRate}% GST` : ""}</p>
+            </div>
+            <CardAddToCart p={p} />
+          </>
+        )}
       </div>
     </article>
   );
