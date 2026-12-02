@@ -9,8 +9,9 @@ import AddToCart from "@/components/shop/AddToCart";
 import FabricatedQuote from "@/components/shop/FabricatedQuote";
 import { playfair } from "@/components/shop/styles";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
+import PriceMatchGuarantee from "@/components/shop/PriceMatchGuarantee";
 import ShopShell from "@/components/shop/ShopShell";
-import { BULK_COPY, productQuoteMessage } from "@/lib/shop/config";
+import { BULK_COPY, productPriceMatchMessage, productQuoteMessage } from "@/lib/shop/config";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -144,12 +145,19 @@ export default async function ProductPage({ params }: Props) {
               )}
             </div>
             {!quoteOnly && (
-              <BulkDiscountCallout
-                message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)}
-                copy={BULK_COPY}
-                className="mt-5"
-                tone="light"
-              />
+              <>
+                <PriceMatchGuarantee
+                  message={productPriceMatchMessage(p.name, `${SITE}/shop/${p.slug}`)}
+                  className="mt-5"
+                  tone="light"
+                />
+                <BulkDiscountCallout
+                  message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)}
+                  copy={BULK_COPY}
+                  className="mt-5"
+                  tone="light"
+                />
+              </>
             )}
             {p.specs.length > 0 && (
               <div className="mt-8">
