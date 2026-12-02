@@ -8,9 +8,9 @@ export const CONTACT_PHONE_DISPLAY = "+91 91676 36653";
 export const NAP_LOCALITY = "Navi Mumbai";
 export const NAP_REGION = "Maharashtra";
 export const NAP_COUNTRY = "IN";
-export const NAP_POSTAL = "410209";
+export const NAP_POSTAL = "410206";
 export const NAP_STREET =
-  "Shop No-01, Sai Charan CO HSG, Plot No-106 & 107, Sec-21, Kamothe";
+  "Flat No. 106, 1st Floor, Sai Kiran, Plot No. 40, Sector 21, Kamothe, Panvel";
 
 export const SERVICE_LABELS: Record<
   ServiceSlug,
