@@ -70,6 +70,25 @@ export const SHOP_TOP_BRANDS = [
   "Arcoroc",
 ] as const;
 
+/** Official brand marks for the storefront strip and brand pages. See public/brands/SOURCES.md. */
+export const SHOP_BRAND_LOGOS: Record<(typeof SHOP_TOP_BRANDS)[number], string> = {
+  Sirman: "/brands/sirman.png",
+  Hoshizaki: "/brands/hoshizaki.svg",
+  Unox: "/brands/unox.png",
+  "Robot Coupe": "/brands/robot-coupe.svg",
+  Electrolux: "/brands/electrolux.svg",
+  Celfrost: "/brands/celfrost.png",
+  "Mukunda Foods": "/brands/mukunda-foods.png",
+  Vitamix: "/brands/vitamix.svg",
+  Spar: "/brands/spar.png",
+  Voltas: "/brands/voltas.png",
+  Arcoroc: "/brands/arcoroc.png",
+};
+
+export function brandLogoSrc(name: string) {
+  return SHOP_BRAND_LOGOS[name as keyof typeof SHOP_BRAND_LOGOS];
+}
+
 const POPULAR_SLUGS = [
   "hoshizaki-hrw-187ms4-upright-chiller-1720l-12-shelves-large-capacity",
   "robot-coupe-efficient-cutter-mixer-for-professional-use-r2",

@@ -1,20 +1,7 @@
 import Link from "next/link";
 import { SHOP_TOP_BRANDS, brandToSlug } from "@/lib/shop/storefront";
+import { BrandLogo } from "./BrandLogo";
 import { playfair } from "./styles";
-
-const MARK: Record<string, string> = {
-  Sirman: "tracking-[0.18em] uppercase",
-  Hoshizaki: "tracking-tight",
-  Unox: "tracking-[0.28em] uppercase",
-  "Robot Coupe": "italic",
-  Electrolux: "tracking-[0.08em] uppercase text-[0.92em]",
-  Celfrost: "tracking-[0.14em] uppercase",
-  "Mukunda Foods": "italic",
-  Vitamix: "tracking-[0.16em] uppercase",
-  Spar: "tracking-[0.32em] uppercase",
-  Voltas: "tracking-[0.22em] uppercase",
-  Arcoroc: "italic tracking-wide",
-};
 
 export default function BrandMarks() {
   return (
@@ -27,11 +14,9 @@ export default function BrandMarks() {
           <Link
             key={name}
             href={`/shop/brand/${brandToSlug(name)}`}
-            className="flex min-h-[88px] items-center justify-center rounded-sm border border-[#e8e0d4] bg-white px-3 py-4 text-center no-underline transition-colors hover:border-[#171614]"
+            className="flex min-h-[88px] items-center justify-center rounded-sm border border-[#e8e0d4] bg-white px-4 py-4 no-underline transition-colors hover:border-[#171614]"
           >
-            <span className={`text-lg font-semibold text-[#171614] ${MARK[name] ?? ""}`} style={playfair}>
-              {name}
-            </span>
+            <BrandLogo name={name} />
           </Link>
         ))}
       </div>
