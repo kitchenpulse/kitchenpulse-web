@@ -31,9 +31,9 @@ function makeId() {
 const inr = (n: number) => "Rs " + Math.round(n).toLocaleString("en-IN");
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
-async function sendEmail(order: OrderResult): Promise<boolean> {
+async function sendEmail(order: OrderResult): Promise<{ ok: boolean; emailId?: string }> {
   const key = process.env.RESEND_API_KEY;
-  if (!key) return false;
+  if (!key) return { ok: false };
   const c = order.customer;
   const rows = order.lines
     .map(
@@ -63,18 +63,22 @@ async function sendEmail(order: OrderResult): Promise<boolean> {
     });
   try {
     const res = await send([ORDER_EMAIL_TO], `New order ${order.orderId} — ${c.name}${c.company ? ` (${c.company})` : ""} — ${inr(order.total)}`, html);
+    const body = await res.text();
     if (!res.ok) {
-      console.error("Resend error", res.status, await res.text());
-      return false;
+      console.error("Resend error", res.status, body);
+      return { ok: false as const };
     }
-    // Customer copy only works once a verified sending domain is set in ORDER_FROM_EMAIL.
+    let emailId: string | undefined;
+    try { emailId = JSON.parse(body).id; } catch { /* ignore */ }
+    // No customer copy until ORDER_FROM_EMAIL is set to a verified domain.
+    // Until then, mail is sent only to info@kitchenpulse.in from onboarding@resend.dev.
     if (process.env.ORDER_FROM_EMAIL) {
       await send([c.email], `Your Kitchen Pulse order ${order.orderId}`, html).catch(() => undefined);
     }
-    return true;
+    return { ok: true as const, emailId };
   } catch (e) {
     console.error("Order email failed", e);
-    return false;
+    return { ok: false };
   }
 }
 
@@ -142,7 +146,9 @@ export async function POST(req: Request) {
     total: subtotal + gst,
     emailed: false,
   };
-  order.emailed = await sendEmail(order);
+  const sent = await sendEmail(order);
+  order.emailed = sent.ok;
+  if (sent.emailId) order.emailId = sent.emailId;
   // Backup record in the Vercel function logs.
   console.log("KP_ORDER", JSON.stringify(order));
   return NextResponse.json(order);

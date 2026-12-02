@@ -36,6 +36,7 @@ export type OrderResult = {
   gst: number;
   total: number;
   emailed: boolean;
+  emailId?: string;
 };
 
 export function addressText(a: Address) {
