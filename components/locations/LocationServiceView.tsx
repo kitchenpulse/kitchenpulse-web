@@ -12,6 +12,7 @@ import { getCity } from "@/lib/locations";
 import { cityServiceJsonLd, faqJsonLd } from "@/lib/locations/schema";
 import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath, hasExtraPages } from "@/lib/locations/extra";
 import FaqSection from "./FaqSection";
+import PantryShopBlock from "./PantryShopBlock";
 import JsonLdScript from "./JsonLdScript";
 import NapContact from "./NapContact";
 import { linkClass, playfair } from "./LocationStyles";
@@ -206,6 +207,10 @@ export default function LocationServiceView({
           <NapContact citySlug={city.slug} />
         </div>
       </section>
+
+      {service === "commercial-kitchen-equipment" ? (
+        <PantryShopBlock cityName={city.name} />
+      ) : null}
 
       <FaqSection
         heading={`Questions about ${labels.label.toLowerCase()} in ${city.name}`}
