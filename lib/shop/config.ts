@@ -67,6 +67,14 @@ export function cartQuoteMessage(items: { qty: number; name: string; variantName
   return `Hi Kitchen Pulse, I'd like a quote for ${lines.join(", ")}${more}.`;
 }
 
+
+export const SHOP_PRICE_MATCH_MESSAGE =
+  "Hi Kitchen Pulse, I have a quotation for equipment and would like a price match.";
+
+export function productPriceMatchMessage(name: string, url: string) {
+  return `Hi Kitchen Pulse, I have a quotation for ${name} (${url}) and would like a price match.`;
+}
+
 /** @deprecated Use the specific quote-message helpers above. */
 export function bulkQuoteMessage(subject: string) {
   return `Hi Kitchen Pulse, I'd like a quote for ${subject}.`;
