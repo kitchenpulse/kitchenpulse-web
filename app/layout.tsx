@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Kitchen Pulse",
   },
   description:
-    "One partner for restaurant and cloud kitchen setup — civil, HVAC, equipment, staffing and aggregator growth. Our own team on site across India. 25–30% cost savings.",
+    "One partner for restaurant and cloud kitchen setup — civil, HVAC, equipment, staffing and aggregator growth. Our own team on site across India.",
   alternates: {
     canonical: "/",
   },

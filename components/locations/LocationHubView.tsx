@@ -3,6 +3,7 @@ import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import type { CityPage } from "@/lib/locations/types";
 import { SERVICE_SLUGS, type ServiceSlug } from "@/lib/locations/types";
 import {
+  EQUIPMENT_LINKS,
   SERVICE_LABELS,
   cityPath,
   cityServicePath,
@@ -128,6 +129,47 @@ export default function LocationHubView({ city }: { city: CityPage }) {
           .
         </p>
         <NapContact />
+      </section>
+
+      <section className="bg-[#171614]">
+        <div className="mx-auto max-w-5xl px-6 py-14 md:py-16">
+          <h2 className="text-2xl font-bold md:text-3xl" style={playfair}>
+            Equipment and service guides for {city.name} kitchens
+          </h2>
+          <p className="mt-4 max-w-3xl leading-relaxed text-[#b0aaa2]">
+            Planning a kitchen in {city.name}? These guides cover what to
+            specify before you ask for a quote:{" "}
+            {EQUIPMENT_LINKS.map((item, index) => (
+              <span key={item.href}>
+                {index ? ", " : ""}
+                <Link href={item.href} className={linkClass}>
+                  {item.label.toLowerCase()}
+                </Link>
+              </span>
+            ))}
+            , plus{" "}
+            <Link href="/equipment/ovens" className={linkClass}>
+              commercial ovens
+            </Link>{" "}
+            and{" "}
+            <Link href="/equipment/holding" className={linkClass}>
+              hot holding equipment
+            </Link>
+            . For the national scope see{" "}
+            <Link href="/services/commercial-kitchen-fit-out" className={linkClass}>
+              commercial kitchen fit-out
+            </Link>
+            ,{" "}
+            <Link href="/services/commercial-kitchen-equipment" className={linkClass}>
+              equipment supply
+            </Link>{" "}
+            and{" "}
+            <Link href="/services/kitchen-hvac" className={linkClass}>
+              kitchen HVAC
+            </Link>
+            .
+          </p>
+        </div>
       </section>
 
       <FaqSection heading={`Questions about kitchens in ${city.name}`} faqs={city.faqs} />

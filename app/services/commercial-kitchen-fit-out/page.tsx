@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
+import PopularCities from "@/components/internal-links/PopularCities";
 
 export const metadata: Metadata = {
-  title: "Turnkey Commercial Kitchen Fit-Out Across India",
+  title: "Commercial Kitchen Fit-Out Contractor in India",
   description:
-    "End-to-end commercial kitchen fit-out for restaurants and cloud kitchens — civil, HVAC, exhaust, equipment, and handover. Our own team on site in your city, start to finish.",
+    "Turnkey commercial kitchen fit-out contractor for restaurants, hotels and cloud kitchens across India: civil, HVAC, exhaust, equipment and handover. Request a quote.",
   alternates: { canonical: "/services/commercial-kitchen-fit-out" },
   openGraph: {
     title: "Turnkey Commercial Kitchen Fit-Out Across India | Kitchen Pulse",
@@ -64,6 +65,14 @@ const FAQ = [
     q: "Do you fit out cloud kitchens differently from restaurants?",
     a: "The core process is the same — feasibility, layout, MEP, civil, HVAC, equipment, handover — but cloud kitchens emphasise throughput, delivery packing flow, and compact footprints, while restaurants balance kitchen performance with front-of-house adjacency and guest experience.",
   },
+  {
+    q: "Who does restaurant kitchen design and fit-out in India?",
+    a: "Kitchen Pulse plans and builds restaurant, hotel and cloud kitchens across India. Our own team surveys the site, draws the layout, and handles civil, HVAC, equipment and handover in your city. Request a quote with your city and floor plan.",
+  },
+  {
+    q: "Can you design the kitchen layout as part of the fit-out?",
+    a: "Yes. Layout and kitchen design is the first step: a workflow-led plan drawn with you on site, so equipment, drains, gas, power and exhaust agree before anything is ordered.",
+  },
 ];
 
 export default function CommercialKitchenFitOutPage() {
@@ -117,7 +126,7 @@ export default function CommercialKitchenFitOutPage() {
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
         >
-          Turnkey commercial kitchen fit-out across India
+          Commercial kitchen fit-out contractor in India
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#b0aaa2]">
           From bare shell to service-ready kitchen — Kitchen Pulse coordinates
@@ -200,6 +209,8 @@ export default function CommercialKitchenFitOutPage() {
           </p>
         </div>
       </section>
+
+      <PopularCities service="commercial-kitchen-fit-out" tinted />
 
       <ServiceCtaBand
         heading="Planning a kitchen this quarter?"

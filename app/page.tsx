@@ -2,13 +2,14 @@ import type { Metadata } from "next";
 import HeroSection from "@/components/HeroPage/HeroSection";
 import ServicesSection from "@/components/HeroPage/ServicesSection";
 import WhyChooseSection from "@/components/HeroPage/WhyChooseSection";
+import HomeExplore from "@/components/internal-links/HomeExplore";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Kitchen Pulse | Turnkey F&B Kitchen Setup & Scale Across India",
+    absolute: "Kitchen Pulse | Commercial Kitchen Vendor: Fit-Out, Equipment & HVAC",
   },
   description:
-    "One partner for restaurant and cloud kitchen setup — civil, HVAC, equipment, staffing and aggregator growth. Our own team on site across India. 25–30% cost savings.",
+    "Commercial kitchen vendor for restaurants, hotels and cloud kitchens across India: fit-out, equipment and kitchen HVAC by our own team on site. Request a quote.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "Kitchen Pulse | Turnkey F&B Kitchen Setup & Scale Across India",
@@ -39,6 +40,7 @@ export default function Home() {
       <HeroSection />
       <ServicesSection />
       <WhyChooseSection />
+      <HomeExplore />
     </main>
   );
 }

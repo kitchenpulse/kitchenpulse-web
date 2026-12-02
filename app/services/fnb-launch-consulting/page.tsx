@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
+import PopularCities from "@/components/internal-links/PopularCities";
 
 export const metadata: Metadata = {
-  title: "F&B Launch Consulting — Idea to First Order | India",
+  title: "F&B Launch Consulting for Restaurants & Cloud Kitchens",
   description:
-    "End-to-end F&B launch consulting for new entrepreneurs — QSR, restaurants, dine-in, cloud kitchens, and delivery-first brands. Concept, menu, kitchen layout, SOPs, tech, aggregator onboarding, and go-live through first order. Pan-India.",
+    "F&B launch consulting for restaurants, QSR and cloud kitchens across India: concept, layout and kitchen setup, and we help you find the ideal spot for your outlet. Request a quote.",
   alternates: { canonical: "/services/fnb-launch-consulting" },
   openGraph: {
     title: "F&B Launch Consulting — Idea to First Order | Kitchen Pulse",
@@ -90,6 +91,14 @@ const FAQ = [
   {
     q: "Do you work outside Mumbai?",
     a: "Yes. Kitchen Pulse works with founders across India, and we help you find the ideal spot for your outlet when you are still choosing a site.",
+  },
+  {
+    q: "Do you work as an F&B real estate consultant in India?",
+    a: "We help you find the ideal spot for your outlet as part of launch support, alongside layout, fit-out, equipment and HVAC when you need them.",
+  },
+  {
+    q: "Can Kitchen Pulse be our F&B partner for a new outlet?",
+    a: "Yes. We support new and growing F&B brands from concept and layout through kitchen fit-out, equipment and go-live, with our own team on site in your city.",
   },
 ];
 
@@ -255,6 +264,8 @@ export default function FnbLaunchConsultingPage() {
           and commissioning without starting over with a new vendor set.
         </p>
       </section>
+
+      <PopularCities heading="F&B launch support by city" body="Launch consulting sits alongside fit-out, equipment and HVAC in every city we work in. Pick yours to see local detail." tinted />
 
       <ServiceCtaBand
         heading="Launching a kitchen this year?"

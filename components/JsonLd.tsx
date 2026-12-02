@@ -32,10 +32,10 @@ export default function JsonLd() {
         address: {
           "@type": "PostalAddress",
           streetAddress:
-            "Shop No-01, Sai Charan CO HSG, Plot No-106 & 107, Sec-21, Kamothe",
+            "Flat No. 106, 1st Floor, Sai Kiran, Plot No. 40, Sector 21, Kamothe, Panvel",
           addressLocality: "Navi Mumbai",
           addressRegion: "Maharashtra",
-          postalCode: "410209",
+          postalCode: "410206",
           addressCountry: "IN",
         },
         areaServed: { "@type": "Country", name: "India" },

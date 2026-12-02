@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
+import PopularCities from "@/components/internal-links/PopularCities";
 
 export const metadata: Metadata = {
-  title: "Commercial Kitchen Equipment Supply Across India",
+  title: "Commercial Kitchen Equipment Supplier in India",
   description:
-    "Commercial kitchen equipment for restaurants and cloud kitchens — cooking, cold, prep, and custom stainless fabrication. Layout-first sourcing across India.",
+    "Commercial kitchen equipment supplier for restaurants, hotels and cloud kitchens across India. Ovens, ranges, cold rooms, prep, warewash and custom stainless. Request a quote.",
   alternates: { canonical: "/services/commercial-kitchen-equipment" },
   openGraph: {
     title: "Commercial Kitchen Equipment Supply Across India | Kitchen Pulse",
@@ -79,6 +80,14 @@ const FAQ = [
     q: "Do you deliver commercial kitchen equipment across India?",
     a: "Yes. Kitchen Pulse sends its own team to your city to supply and install equipment, and to coordinate fit-out and HVAC when those scopes are included.",
   },
+  {
+    q: "Who supplies commercial kitchen equipment for restaurants in India?",
+    a: "Kitchen Pulse specifies, supplies and installs commercial kitchen equipment for restaurants, hotels, QSR chains and cloud kitchens across India, with our own team on site. Share your city, menu and layout and we will send a quote.",
+  },
+  {
+    q: "Can I get a quote for a full commercial kitchen equipment list?",
+    a: "Yes. Send your concept, city, expected volume and floor plan, or just a rough menu, and we will map the cooking, cold, prep and warewash line and quote the full list. Every quote is sized to your kitchen.",
+  },
 ];
 
 export default function CommercialKitchenEquipmentPage() {
@@ -132,7 +141,7 @@ export default function CommercialKitchenEquipmentPage() {
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
         >
-          Commercial kitchen equipment across India
+          Commercial kitchen equipment supplier in India
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#b0aaa2]">
           Layout-first equipment supply for restaurants and cloud kitchens —
@@ -262,6 +271,8 @@ export default function CommercialKitchenEquipmentPage() {
           — tell us what you need and we will send a quote.
         </p>
       </section>
+
+      <PopularCities service="commercial-kitchen-equipment" tinted />
 
       <ServiceCtaBand
         heading="Need an equipment list that fits your kitchen?"

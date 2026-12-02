@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import ContactSection from "@/components/Contact/Contact";
 
 export const metadata: Metadata = {
-  title: "Contact Kitchen Pulse | Book a Demo — Navi Mumbai",
+  title: "Contact Kitchen Pulse | Get a Quote for Your Kitchen",
   description:
-    "Talk to Kitchen Pulse about restaurant or cloud kitchen setup. Email info@kitchenpulse.in or call +91 91676 36653. Kamothe, Navi Mumbai — pan-India delivery.",
+    "Request a quote for commercial kitchen fit-out, equipment or HVAC. Email info@kitchenpulse.in, call +91 91676 36653 or WhatsApp. Our team works across India.",
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact Kitchen Pulse | Book a Consultation — Navi Mumbai",
+    title: "Contact Kitchen Pulse | Get a Quote for Your Kitchen",
     description:
       "Email info@kitchenpulse.in or call +91 91676 36653. Kamothe, Navi Mumbai — pan-India kitchen setup support.",
     url: "https://kitchenpulse.in/contact",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Kitchen Pulse | Book a Consultation — Navi Mumbai",
+    title: "Contact Kitchen Pulse | Get a Quote for Your Kitchen",
     description:
       "Talk to Kitchen Pulse about restaurant or cloud kitchen setup across India.",
     images: ["/og-image.jpg"],
