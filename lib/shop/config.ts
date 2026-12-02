@@ -37,8 +37,39 @@ export const SHOP_TEL_HREF = "tel:+919167636653";
 export const SHOP_PHONE_DISPLAY = "+91 91676 36653";
 export const BULK_COPY = "For custom fabricated items or bulk orders, get a quote.";
 export const BULK_CART_COPY = BULK_COPY;
+
+export function shopQuoteWhatsAppUrl(message: string) {
+  return `https://wa.me/${SHOP_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+export const SHOP_QUOTE_MESSAGE =
+  "Hi Kitchen Pulse, I'd like a quote for custom fabricated items / a bulk order.";
+
+export function productQuoteMessage(name: string, url: string) {
+  return `Hi Kitchen Pulse, I'd like a quote for ${name} (${url}).`;
+}
+
+export function listingQuoteMessage(name: string) {
+  return `Hi Kitchen Pulse, I'd like a quote for ${name} products.`;
+}
+
+export function cityEquipmentQuoteMessage(city: string) {
+  return `Hi Kitchen Pulse, I'd like a quote for commercial kitchen equipment in ${city}.`;
+}
+
+export function cartQuoteMessage(items: { qty: number; name: string; variantName?: string | null }[]) {
+  if (!items.length) return SHOP_QUOTE_MESSAGE;
+  const lines = items.slice(0, 8).map((i) => {
+    const v = i.variantName ? ` (${i.variantName})` : "";
+    return `${i.qty} × ${i.name}${v}`;
+  });
+  const more = items.length > 8 ? `, +${items.length - 8} more` : "";
+  return `Hi Kitchen Pulse, I'd like a quote for ${lines.join(", ")}${more}.`;
+}
+
+/** @deprecated Use the specific quote-message helpers above. */
 export function bulkQuoteMessage(subject: string) {
-  return `Hi, I want a bulk quote for: ${subject}`;
+  return `Hi Kitchen Pulse, I'd like a quote for ${subject}.`;
 }
 
 /** Pulse Pantry monogram used in the store header, shop favicons, and Store/Organization schema. */

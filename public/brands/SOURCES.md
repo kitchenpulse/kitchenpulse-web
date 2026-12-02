@@ -4,7 +4,9 @@ All marks below were copied from each brand’s official website or Wikimedia Co
 
 | File | Brand | Source |
 |------|-------|--------|
-| `kitchen-pulse.png` | Kitchen Pulse | Kitchen Pulse’s own mark, copied from `/assets/kitchen-pulse-mark.png` (the official company logo used in the site header) |
+| `kitchen-pulse.png` | Kitchen Pulse | Official Kitchen Pulse mark (charcoal, transparent ground) for light surfaces, derived from `/assets/kitchen-pulse-mark.png` |
+| `kitchen-pulse-on-dark.png` | Kitchen Pulse | Cream version of the same mark for dark surfaces |
+| `kitchen-pulse-mask.png` | Kitchen Pulse | Monochrome mask of the same mark, used at full contrast in the store |
 | `sirman.png` | Sirman | Official site, [sirman.com](https://www.sirman.com/en-GB) (`logo_c771c2a8a6.png` on the Sirman image CDN) |
 | `hoshizaki.svg` | Hoshizaki | Official site, [hoshizaki.co.jp](https://www.hoshizaki.co.jp/en/) (`/assets/svg/common/logo-corporate.svg`) |
 | `unox.png` | Unox | Wikimedia Commons, [File:MARCHIOUNOX.jpg](https://commons.wikimedia.org/wiki/File:MARCHIOUNOX.jpg) (Unox S.p.A oval; CC BY-SA 4.0). White background removed. Complementary file: [File:Logo unox spa.png](https://commons.wikimedia.org/wiki/File:Logo_unox_spa.png) |

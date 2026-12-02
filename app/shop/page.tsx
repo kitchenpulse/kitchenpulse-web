@@ -8,7 +8,7 @@ import BrandMarks from "@/components/shop/BrandMarks";
 import TrustBadges from "@/components/shop/TrustBadges";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 import { PulsePantryMark, PulsePantrySubline } from "@/components/shop/PulsePantryMark";
-import { STORE_META_DESCRIPTION, STORE_META_TITLE, STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
+import { BULK_COPY, SHOP_QUOTE_MESSAGE, STORE_META_DESCRIPTION, STORE_META_TITLE, STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
 import type { ShopQuery } from "@/lib/shop/data";
 import {
   SHOP_DEPARTMENTS,
@@ -65,7 +65,7 @@ export default async function ShopPage({
         </div>
       </section>
 
-      <BulkDiscountCallout subject="The Pulse Pantry" tone="light" className="mt-8" />
+      <BulkDiscountCallout message={SHOP_QUOTE_MESSAGE} copy={BULK_COPY} tone="light" className="mt-8" />
 
       <section className="mt-14">
         <div className="mb-5 flex items-end justify-between gap-4">

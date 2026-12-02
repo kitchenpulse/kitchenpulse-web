@@ -10,6 +10,7 @@ import FabricatedQuote from "@/components/shop/FabricatedQuote";
 import { playfair } from "@/components/shop/styles";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 import ShopShell from "@/components/shop/ShopShell";
+import { BULK_COPY, productQuoteMessage } from "@/lib/shop/config";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -128,7 +129,7 @@ export default async function ProductPage({ params }: Props) {
             )}
             <div className="mt-6">
               {quoteOnly ? (
-                <FabricatedQuote subject={`${p.name} (${SITE}/shop/${p.slug})`} />
+                <FabricatedQuote message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)} />
               ) : (
                 <AddToCart
                   slug={p.slug}
@@ -144,7 +145,8 @@ export default async function ProductPage({ params }: Props) {
             </div>
             {!quoteOnly && (
               <BulkDiscountCallout
-                subject={`${p.name} (${SITE}/shop/${p.slug})`}
+                message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)}
+                copy={BULK_COPY}
                 className="mt-5"
                 tone="light"
               />

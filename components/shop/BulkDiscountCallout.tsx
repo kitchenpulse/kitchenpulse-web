@@ -1,48 +1,35 @@
-import Link from "next/link";
 import { MessageCircle } from "lucide-react";
-import { whatsappUrl } from "@/components/ui/CtaButtons";
-import { BULK_COPY, bulkQuoteMessage } from "@/lib/shop/config";
+import { shopQuoteWhatsAppUrl } from "@/lib/shop/config";
 
 type Props = {
-  subject: string;
+  message: string;
   tone?: "dark" | "light";
   layout?: "banner" | "line";
   copy?: string;
   className?: string;
 };
 
-const QUOTE_HREF = "/contact";
-
 export default function BulkDiscountCallout({
-  subject,
+  message,
   tone = "dark",
   layout = "banner",
-  copy = BULK_COPY,
+  copy,
   className = "",
 }: Props) {
-  const wa = whatsappUrl(bulkQuoteMessage(subject));
+  const wa = shopQuoteWhatsAppUrl(message);
   const light = tone === "light";
+  const linkClass = `inline-flex items-center gap-1.5 font-medium underline-offset-2 hover:underline ${
+    light ? "text-orange-600" : "text-orange-500"
+  }`;
 
   if (layout === "line") {
     return (
       <p
         className={`text-sm leading-relaxed ${light ? "text-[#3f3a36]" : "text-[#b0aaa2]"} ${className}`}
       >
-        {copy}{" "}
-        <Link
-          href={QUOTE_HREF}
-          className={`font-medium underline-offset-2 hover:underline ${light ? "text-orange-600" : "text-orange-500"}`}
-        >
+        {copy ? `${copy} ` : null}
+        <a href={wa} target="_blank" rel="noopener noreferrer" className={linkClass}>
           Get a quote
-        </Link>
-        <span aria-hidden="true"> · </span>
-        <a
-          href={wa}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`font-medium underline-offset-2 hover:underline ${light ? "text-[#0f766e]" : "text-[#3cb87a]"}`}
-        >
-          WhatsApp
         </a>
       </p>
     );
@@ -56,41 +43,16 @@ export default function BulkDiscountCallout({
           : "border-white/10 bg-[#171614] text-[#d7d0c7]"
       } ${className}`}
     >
-      <p className="min-w-[12rem] flex-1 text-sm leading-snug">{copy}</p>
-      <div className="flex flex-wrap items-center gap-2">
-        <Link
-          href={QUOTE_HREF}
-          className="inline-flex min-h-[40px] items-center justify-center rounded-sm bg-orange-500 px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-orange-600"
-        >
-          Get a quote
-        </Link>
-        <a
-          href={wa}
-          target="_blank"
-          rel="noopener noreferrer"
-          className={`inline-flex min-h-[40px] items-center gap-1.5 rounded-sm border px-3 text-sm font-medium no-underline transition-colors ${
-            light
-              ? "border-[#171614]/20 text-[#171614] hover:border-[#171614]"
-              : "border-white/20 text-[#f2efe9] hover:border-orange-500/50 hover:text-orange-500"
-          }`}
-        >
-          <MessageCircle size={14} aria-hidden="true" />
-          WhatsApp
-        </a>
-      </div>
+      {copy ? <p className="min-w-[12rem] flex-1 text-sm leading-snug">{copy}</p> : null}
+      <a
+        href={wa}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-sm bg-orange-500 px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-orange-600"
+      >
+        <MessageCircle size={14} aria-hidden="true" />
+        Get a quote
+      </a>
     </div>
   );
-}
-
-/** Build a concise WhatsApp subject from cart lines. */
-export function bulkSubjectFromCart(
-  items: { qty: number; name: string; variantName?: string | null }[],
-): string {
-  if (!items.length) return "The Pulse Pantry";
-  const lines = items.slice(0, 8).map((i) => {
-    const v = i.variantName ? ` (${i.variantName})` : "";
-    return `${i.qty} × ${i.name}${v}`;
-  });
-  const more = items.length > 8 ? `, +${items.length - 8} more` : "";
-  return `${lines.join(", ")}${more}`;
 }
