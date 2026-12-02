@@ -27,8 +27,27 @@ export default async function CategoryPage({ params, searchParams }: Props) {
   const query = { ...(await searchParams), category: slug };
   const trail = categoryTrail(slug);
   const subs = childCategories(slug);
+  const SITE = "https://kitchenpulse.in";
+  const crumbs = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "The Pulse Pantry", item: `${SITE}/shop` },
+      ...trail.map((t, i) => ({ "@type": "ListItem", position: i + 2, name: t.name, item: `${SITE}/shop/category/${t.slug}` })),
+    ],
+  };
+  const collection = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: c.name,
+    url: `${SITE}/shop/category/${c.slug}`,
+    isPartOf: { "@type": "WebSite", name: "The Pulse Pantry by Kitchen Pulse", url: `${SITE}/shop` },
+    mainEntity: { "@type": "ItemList", numberOfItems: c.count },
+  };
   return (
     <ShopShell>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collection) }} />
       <nav className="mb-4 text-xs text-[#6e6860]" aria-label="Breadcrumb">
         <Link href="/shop" className="no-underline hover:text-orange-600">The Pulse Pantry</Link>
         {trail.map((t) => (

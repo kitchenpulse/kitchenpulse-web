@@ -10,14 +10,49 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/hoshizaki-hrw-187ms4-upright-chiller-1720l-12-shelves-large-capacity/0.webp",
   },
   {
+    slug: "all-types-of-oven",
+    label: "Ovens",
+    image: "/shop-img/unox-bakerlux-convection-oven-6trays-xefr-06eu-elrv/0.webp",
+  },
+  {
     slug: "cooking-equipments",
     label: "Cooking",
     image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
+    slug: "ice-machines-water-coolers",
+    label: "Ice machines",
+    image: "/shop-img/hoshizaki-im-130a-ice-cube-machine-100-126-kg-day-square-l-ice/0.webp",
+  },
+  {
+    slug: "bakery-dough-equipment",
+    label: "Bakery & dough",
+    image: "/shop-img/spar-sp-25ma-planetary-mixer/0.webp",
+  },
+  {
     slug: "food-preparation-machines",
     label: "Food prep",
     image: "/shop-img/robot-coupe-efficient-cutter-mixer-for-professional-use-r2/0.webp",
+  },
+  {
+    slug: "beverage-bar-coffee-equipment",
+    label: "Beverage & bar",
+    image: "/shop-img/vitamix-drink-machine-dm-2-speed-64oz-jar/0.webp",
+  },
+  {
+    slug: "dishwashers-glasswashers",
+    label: "Dishwashing",
+    image: "/shop-img/celfrost-b20-glasswasher-30-racks-hr-compact-stainless-steel-design/0.webp",
+  },
+  {
+    slug: "display-heating-equipment",
+    label: "Holding & display",
+    image: "/shop-img/mukunda-foods-chip-dump-warmx/0.webp",
+  },
+  {
+    slug: "pots-pans-cookware",
+    label: "Cookware",
+    image: "/shop-img/avon-premium-tri-ply-frying-pan-24-cm-even-heating-durable-induction-safe/0.webp",
   },
   {
     slug: "smallwares",
@@ -30,21 +65,6 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/arcoroc-copa-glass-cocktail-serving-24-pc-carton/0.webp",
   },
   {
-    slug: "beverage-bar-coffee-equipment",
-    label: "Beverage & bar",
-    image: "/shop-img/vitamix-drink-machine-dm-2-speed-64oz-jar/0.webp",
-  },
-  {
-    slug: "display-heating-equipment",
-    label: "Holding",
-    image: "/shop-img/mukunda-foods-chip-dump-warmx/0.webp",
-  },
-  {
-    slug: "dishwashers-glasswashers",
-    label: "Dishwashing",
-    image: "/shop-img/celfrost-b20-glasswasher-30-racks-hr-compact-stainless-steel-design/0.webp",
-  },
-  {
     slug: "food-packaging",
     label: "Packaging",
     image: "/shop-img/white-bagasse-3-compartment-square-meal-tray-with-lid-biodegradable-meal-tray/0.webp",
@@ -53,6 +73,11 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     slug: "hotel-supplies",
     label: "Hotel supplies",
     image: "/shop-img/walthr-ird-room-service-trolley-stainless-frame-1050-x-280-x-190-mm/0.webp",
+  },
+  {
+    slug: "food-and-beverage",
+    label: "Food & ingredients",
+    image: "/shop-img/veeba-tomato-ketchup-1-kg-chefs-choice/1.webp",
   },
 ];
 

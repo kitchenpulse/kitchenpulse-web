@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { categoryTrail, getProduct } from "@/lib/shop/data";
+import { categoryTrail, getProduct, secondaryCategories } from "@/lib/shop/data";
 import { brandToSlug } from "@/lib/shop/storefront";
 import Gallery from "@/components/shop/Gallery";
 import AddToCart from "@/components/shop/AddToCart";
@@ -36,6 +36,8 @@ export default async function ProductPage({ params }: Props) {
   const p = getProduct(slug);
   if (!p) notFound();
   const trail = categoryTrail(p.category);
+  const also = secondaryCategories(p);
+  const trailText = (slug: string) => categoryTrail(slug).map((t) => t.name).join(" > ");
   const offers =
     p.variants.length > 1
       ? {
@@ -70,7 +72,7 @@ export default async function ProductPage({ params }: Props) {
     brand: { "@type": "Brand", name: p.brand },
     image: p.images,
     description: p.short || p.name,
-    category: trail.map((t) => t.name).join(" > "),
+    category: also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category),
     offers,
   };
   const crumbs = {
@@ -107,6 +109,19 @@ export default async function ProductPage({ params }: Props) {
               {p.model ? ` · Model: ${p.model}` : ""}
             </p>
             {p.short && <p className="mt-4 text-[#4a453f]">{p.short}</p>}
+            {also.length > 0 && (
+              <p className="mt-3 text-xs text-[#6e6860]">
+                Also listed in:{" "}
+                {also.map((c, i) => (
+                  <span key={c.slug}>
+                    {i > 0 && ", "}
+                    <Link href={`/shop/category/${c.slug}`} className="text-[#0f766e] no-underline hover:text-orange-600">
+                      {c.name}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
             <div className="mt-6">
               <AddToCart
                 slug={p.slug}

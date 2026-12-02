@@ -13,7 +13,8 @@ export type ShopProduct = {
   name: string;
   brand: string;
   ownBrand: boolean;
-  category: string; // leaf category slug
+  category: string; // primary category slug: used for the URL trail, breadcrumbs and schema
+  categories?: string[]; // secondary category slugs: also listed on those category pages and filters
   sku: string | null;
   model: string | null;
   price: number; // excl. GST

@@ -1,4 +1,12 @@
+import fs from "node:fs";
+import path from "node:path";
 import type { NextConfig } from "next";
+
+// Shop categories that were merged into another one when the catalogue was re-mapped.
+// slug -> destination category slug (null = the store home).
+const categoryRedirects: Record<string, string | null> = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "data", "shop", "category-redirects.json"), "utf8"),
+);
 
 const nextConfig: NextConfig = {
   // Shop catalogue is read from disk at runtime; make sure it ships with the functions.
@@ -9,6 +17,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...Object.entries(categoryRedirects).map(([from, to]) => ({
+        source: `/shop/category/${from}`,
+        destination: to ? `/shop/category/${to}` : "/shop",
+        permanent: true,
+      })),
       // Page renamed when the consulting service was broadened; the old URL
       // was in an earlier sitemap and now returns 404.
       {
