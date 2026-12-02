@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { EQUIPMENT_PATHS } from "@/lib/equipment/data";
 import { GUIDES, guidePath } from "@/lib/guides";
 import { listLocationPaths } from "@/lib/locations";
+import { listExtraPaths } from "@/lib/locations/extra";
 import { allCategories, allProducts } from "@/lib/shop/data";
 import { allBrands } from "@/lib/shop/storefront";
 
@@ -50,7 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "/equipment" ? 0.85 : 0.75,
   }));
 
-  const locations: MetadataRoute.Sitemap = listLocationPaths().map((path) => ({
+  const locations: MetadataRoute.Sitemap = [...listLocationPaths(), ...listExtraPaths()].map((path) => ({
     url: `${base}${path}`,
     lastModified,
     changeFrequency: "monthly" as const,

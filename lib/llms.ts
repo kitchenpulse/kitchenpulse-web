@@ -1,0 +1,113 @@
+import { GUIDES, guidePath } from "@/lib/guides";
+import { CITIES } from "@/lib/locations";
+import { SERVICE_LABELS, SITE, cityPath, cityServicePath } from "@/lib/locations/constants";
+import { EXTRA_CITY_FACTS } from "@/lib/locations/extra/cities";
+import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath } from "@/lib/locations/extra";
+import { SERVICE_SLUGS } from "@/lib/locations/types";
+
+const url = (p: string) => `${SITE}${p}`;
+
+const SUMMARY =
+  "Kitchen Pulse (Kitchen Pulse LLP) designs, supplies and installs commercial kitchens and F&B outlets across India. Our own teams handle site survey, design, equipment supply, installation, kitchen HVAC and exhaust, and handover on site, so restaurants, cloud kitchens, QSRs, cafés and hotels deal with one contractor instead of several vendors. Quotes are free and start with a site survey.";
+
+export function buildLlmsTxt(): string {
+  const lines: string[] = [];
+  lines.push("# Kitchen Pulse", "", `> ${SUMMARY}`, "");
+
+  lines.push(
+    "## About",
+    "",
+    "- Business: commercial kitchen fit-out, restaurant construction, turnkey F&B contractor, commercial kitchen equipment supply, kitchen HVAC and exhaust, LPG gas bank and gas pipeline installation, F&B launch consulting.",
+    "- Coverage: pan-India. City pages exist for Mumbai, Pune, Bengaluru, Delhi NCR, Hyderabad, Chennai, Kolkata, Ahmedabad and Goa, among others.",
+    "- Customers: restaurant owners, cloud kitchen and QSR brands, cafés and bakeries, hotels and institutional kitchens.",
+    "- Cost note: coordinated execution and bulk purchasing typically deliver 25–30% savings.",
+    "- Contact: info@kitchenpulse.in, +91 91676 36653 (phone and WhatsApp).",
+    `- Quote: ${url("/contact")}`,
+    "",
+  );
+
+  lines.push("## Services", "");
+  lines.push(`- [Commercial kitchen fit-out](${url("/services/commercial-kitchen-fit-out")}): turnkey layout, civil, services, equipment, HVAC and handover.`);
+  lines.push(`- [Commercial kitchen equipment](${url("/services/commercial-kitchen-equipment")}): cooking, refrigeration, prep and warewash equipment supply and installation.`);
+  lines.push(`- [Kitchen HVAC and exhaust](${url("/services/kitchen-hvac")}): hoods, ducting, make-up air and dining-room cooling.`);
+  lines.push(`- [F&B launch consulting](${url("/services/fnb-launch-consulting")}): concept, menu, location support and launch planning.`);
+  lines.push(`- [All services](${url("/services")})`, "");
+
+  lines.push("## The Pulse Pantry (equipment and smallware store)", "");
+  lines.push(`- [The Pulse Pantry by Kitchen Pulse](${url("/shop")}): online store for commercial kitchen equipment and smallware. Orders are confirmed by phone with our team; payment is by bank transfer. Bulk buyers can ask for the best discount.`, "");
+
+  lines.push("## City pages", "");
+  lines.push(`- [All locations](${url("/locations")})`);
+  for (const f of EXTRA_CITY_FACTS) {
+    lines.push(`- [${f.display}](${url(cityPath(f.slug))})`);
+  }
+  lines.push("");
+
+  lines.push("## Specialist services by city", "");
+  for (const s of EXTRA_SERVICE_SLUGS) {
+    lines.push(
+      `- ${EXTRA_SERVICES[s].label}: ` +
+        EXTRA_CITY_FACTS.map((f) => `[${f.display}](${url(extraServicePath(f.slug, s))})`).join(", "),
+    );
+  }
+  lines.push("");
+
+  lines.push("## Guides", "");
+  lines.push(`- [Buyer guides index](${url("/guides")})`);
+  for (const g of GUIDES) lines.push(`- [${g.title}](${url(guidePath(g.slug))}): ${g.excerpt}`);
+  lines.push("", `- [Equipment guides](${url("/equipment")})`, "");
+
+  lines.push("## Optional", "", `- [Full details for AI tools](${url("/llms-full.txt")})`, `- [Sitemap](${url("/sitemap.xml")})`, "");
+  return lines.join("\n");
+}
+
+export function buildLlmsFullTxt(): string {
+  const lines: string[] = [buildLlmsTxt(), "---", "", "# Kitchen Pulse: extended facts", ""];
+
+  lines.push(
+    "## What Kitchen Pulse does",
+    "",
+    SUMMARY,
+    "",
+    "Typical projects: restaurant construction from an empty shell, cloud kitchen set-up, QSR and café outlets, hotel and banquet kitchens, mall and high-street outlet fit-outs, equipment supply and replacement, kitchen exhaust and HVAC upgrades, and LPG gas banks with pipework.",
+    "",
+    "## How a project runs",
+    "",
+    "1. Site survey and brief: measurements, utilities, access, menu and volumes.",
+    "2. Layout and design sign-off: kitchen workflow, drains, gas, power and exhaust on one drawing set.",
+    "3. Supply and build: equipment supplied by Kitchen Pulse, civil, services and HVAC sequenced by our site team.",
+    "4. Commissioning and handover: testing, staff walk-through, snag close-out and after-sales support.",
+    "",
+    "## Services by city",
+    "",
+  );
+
+  for (const f of EXTRA_CITY_FACTS) {
+    lines.push(`### ${f.display}`, "");
+    lines.push(`Kitchen Pulse works in ${f.display} with its own on-site team. ${f.areasLine}`, "");
+    for (const s of SERVICE_SLUGS) {
+      lines.push(`- ${SERVICE_LABELS[s].label}: ${url(cityServicePath(f.slug, s))}`);
+    }
+    for (const s of EXTRA_SERVICE_SLUGS) {
+      lines.push(`- ${EXTRA_SERVICES[s].label}: ${url(extraServicePath(f.slug, s))}`);
+    }
+    lines.push("");
+  }
+
+  const others = CITIES.filter((c) => !EXTRA_CITY_FACTS.some((f) => f.slug === c.slug));
+  lines.push("### Other cities with city pages", "");
+  for (const c of others) lines.push(`- [${c.name}](${url(cityPath(c.slug))})`);
+  lines.push("");
+
+  lines.push(
+    "## Contact",
+    "",
+    "- Email: info@kitchenpulse.in",
+    "- Phone / WhatsApp: +91 91676 36653",
+    `- Website: ${SITE}`,
+    "- LinkedIn: https://www.linkedin.com/company/kitchen-pulse",
+    "- Instagram: https://www.instagram.com/kitchenpulse_official/",
+    "",
+  );
+  return lines.join("\n");
+}

@@ -7,7 +7,32 @@ export default function JsonLd() {
         "@id": "https://kitchenpulse.in/#organization",
         name: "Kitchen Pulse",
         url: "https://kitchenpulse.in",
-        logo: "https://kitchenpulse.in/apple-touch-icon.png",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://kitchenpulse.in/android-chrome-512x512.png",
+          width: 512,
+          height: 512,
+        },
+        image: "https://kitchenpulse.in/og-image.jpg",
+        areaServed: { "@type": "Country", name: "India" },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            contactType: "sales",
+            telephone: "+91-91676-36653",
+            email: "info@kitchenpulse.in",
+            areaServed: "IN",
+            availableLanguage: ["English", "Hindi"],
+          },
+        ],
+        knowsAbout: [
+          "Commercial kitchen fit-out",
+          "Restaurant construction",
+          "Turnkey cloud kitchen setup",
+          "Commercial kitchen equipment",
+          "Kitchen HVAC and exhaust",
+          "LPG gas bank and gas pipeline installation",
+        ],
         email: "info@kitchenpulse.in",
         telephone: "+91-91676-36653",
         description:
