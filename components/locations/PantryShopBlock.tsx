@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { whatsappUrl } from "@/components/ui/CtaButtons";
-import { BULK_COPY, STORE_NAME_BY, bulkQuoteMessage } from "@/lib/shop/config";
+import { BULK_COPY, STORE_NAME_BY, cityEquipmentQuoteMessage, shopQuoteWhatsAppUrl } from "@/lib/shop/config";
 import { playfair } from "./LocationStyles";
 
 /** Real Pulse Pantry category slugs (see data/shop/categories.json). */
@@ -73,22 +72,14 @@ export default function PantryShopBlock({ cityName }: { cityName: string }) {
 
         <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
           <p className="text-sm leading-relaxed text-[#3f3a36]">{BULK_COPY}</p>
-          <div className="flex flex-wrap items-center gap-2">
-            <Link
-              href="/contact"
-              className="inline-flex min-h-[40px] items-center justify-center rounded-sm bg-orange-500 px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-orange-600"
-            >
-              Get a quote
-            </Link>
-            <a
-              href={whatsappUrl(bulkQuoteMessage(`equipment in ${cityName}`))}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[40px] items-center justify-center rounded-sm border border-[#171614]/20 px-4 text-sm font-medium text-[#171614] no-underline transition-colors hover:border-[#171614]"
-            >
-              WhatsApp
-            </a>
-          </div>
+          <a
+            href={shopQuoteWhatsAppUrl(cityEquipmentQuoteMessage(cityName))}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-[40px] items-center justify-center rounded-sm bg-orange-500 px-4 text-sm font-medium text-white no-underline transition-colors hover:bg-orange-600"
+          >
+            Get a quote
+          </a>
         </div>
       </div>
     </section>

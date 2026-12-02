@@ -7,8 +7,8 @@ import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, clearCart } from "@/lib/shop/cart";
 import { inr } from "@/lib/shop/format";
 import { GSTIN_RE, type Address } from "@/lib/shop/order";
-import { SHIPS_ON_ORDER_NOTE, BULK_CART_COPY } from "@/lib/shop/config";
-import BulkDiscountCallout, { bulkSubjectFromCart } from "./BulkDiscountCallout";
+import { SHIPS_ON_ORDER_NOTE, BULK_CART_COPY, cartQuoteMessage } from "@/lib/shop/config";
+import BulkDiscountCallout from "./BulkDiscountCallout";
 import { inputClass } from "./styles";
 
 const emptyAddr: Address = { line1: "", line2: "", city: "", state: "", pincode: "" };
@@ -85,7 +85,7 @@ export default function CheckoutForm() {
   return (
     <div className="space-y-6">
     <BulkDiscountCallout
-      subject={bulkSubjectFromCart(items)}
+      message={cartQuoteMessage(items)}
       copy={BULK_CART_COPY}
       tone="light"
     />

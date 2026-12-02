@@ -5,8 +5,8 @@ import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, setQty } from "@/lib/shop/cart";
 import { inr } from "@/lib/shop/format";
 import { inputClass } from "./styles";
-import { SHIPS_ON_ORDER_NOTE, BULK_CART_COPY } from "@/lib/shop/config";
-import BulkDiscountCallout, { bulkSubjectFromCart } from "./BulkDiscountCallout";
+import { SHIPS_ON_ORDER_NOTE, BULK_CART_COPY, cartQuoteMessage } from "@/lib/shop/config";
+import BulkDiscountCallout from "./BulkDiscountCallout";
 
 export default function CartView() {
   const { items, ready } = useCart();
@@ -21,7 +21,7 @@ export default function CartView() {
   return (
     <div className="space-y-6">
     <BulkDiscountCallout
-      subject={bulkSubjectFromCart(items)}
+      message={cartQuoteMessage(items)}
       copy={BULK_CART_COPY}
       tone="light"
     />

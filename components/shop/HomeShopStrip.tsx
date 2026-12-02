@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { getCategory } from "@/lib/shop/data";
-import { STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
+import { BULK_COPY, SHOP_QUOTE_MESSAGE, STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
 import { PulsePantryMark, PulsePantrySubline } from "./PulsePantryMark";
 import BulkDiscountCallout from "./BulkDiscountCallout";
 
@@ -56,7 +56,8 @@ export default function HomeShopStrip() {
               part of a fit-out.
             </p>
             <BulkDiscountCallout
-              subject="The Pulse Pantry"
+              message={SHOP_QUOTE_MESSAGE}
+              copy={BULK_COPY}
               tone="light"
               layout="line"
               className="mt-3 max-w-xl"

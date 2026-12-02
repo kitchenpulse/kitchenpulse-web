@@ -6,7 +6,8 @@ import ShopShell from "@/components/shop/ShopShell";
 import { categoryTrail, childCategories, getCategory } from "@/lib/shop/data";
 import type { ShopQuery } from "@/lib/shop/data";
 import { playfair } from "@/components/shop/styles";
-import { FABRICATED_COPY, FABRICATED_SIZE_NOTE } from "@/lib/shop/config";
+import { FABRICATED_COPY, FABRICATED_SIZE_NOTE, listingQuoteMessage } from "@/lib/shop/config";
+import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<ShopQuery> };
 
@@ -64,11 +65,15 @@ export default async function CategoryPage({ params, searchParams }: Props) {
       </nav>
       <h1 className="mb-3 text-3xl font-black tracking-tight md:text-4xl" style={playfair}>{c.name}</h1>
       {trail.some((t) => t.slug === "fabricated-products") && (
-        <p className="mb-8 max-w-2xl text-sm leading-relaxed text-[#4a453f]">
+        <p className="mb-4 max-w-2xl text-sm leading-relaxed text-[#4a453f]">
           {FABRICATED_COPY} {FABRICATED_SIZE_NOTE} Share your drawing or layout and we will quote the unit.
         </p>
       )}
-      {trail.every((t) => t.slug !== "fabricated-products") && <div className="mb-8" />}
+      <BulkDiscountCallout
+        message={listingQuoteMessage(c.name)}
+        tone="light"
+        className="mb-8"
+      />
       <ShopListing basePath={`/shop/category/${slug}`} query={query} subcategories={subs} />
     </ShopShell>
   );

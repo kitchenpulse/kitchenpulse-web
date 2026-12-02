@@ -7,7 +7,8 @@ import { BrandLogo } from "@/components/shop/BrandLogo";
 import type { ShopQuery } from "@/lib/shop/data";
 import { brandLogoSrc, getBrandBySlug } from "@/lib/shop/storefront";
 import { playfair } from "@/components/shop/styles";
-import { STORE_NAME } from "@/lib/shop/config";
+import { STORE_NAME, listingQuoteMessage } from "@/lib/shop/config";
+import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<ShopQuery> };
 
@@ -50,7 +51,12 @@ export default async function BrandPage({ params, searchParams }: Props) {
           {b.name}
         </h1>
       )}
-      <p className="mb-8 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
+      <p className="mb-4 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
+      <BulkDiscountCallout
+        message={listingQuoteMessage(b.name)}
+        tone="light"
+        className="mb-8"
+      />
       <ShopListing basePath={`/shop/brand/${b.slug}`} query={query} subcategories={[]} />
     </ShopShell>
   );

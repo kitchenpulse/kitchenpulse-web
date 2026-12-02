@@ -3,6 +3,7 @@ import type { ShopProduct } from "@/lib/shop/types";
 import { isQuoteOnly } from "@/lib/shop/types";
 import { inr } from "@/lib/shop/format";
 import { brandToSlug } from "@/lib/shop/storefront";
+import { productQuoteMessage } from "@/lib/shop/config";
 import CardAddToCart from "./CardAddToCart";
 import FabricatedQuote from "./FabricatedQuote";
 
@@ -40,7 +41,7 @@ export default function ProductCard({ p }: { p: ShopProduct }) {
           </h3>
         </Link>
         {isQuoteOnly(p) ? (
-          <FabricatedQuote subject={p.name} compact />
+          <FabricatedQuote message={productQuoteMessage(p.name, `https://kitchenpulse.in/shop/${p.slug}`)} compact />
         ) : (
           <>
             <div className="mt-auto pt-2">
