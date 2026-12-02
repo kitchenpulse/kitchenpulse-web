@@ -34,7 +34,7 @@ export function buildLlmsTxt(): string {
   lines.push(`- [All services](${url("/services")})`, "");
 
   lines.push("## The Pulse Pantry (equipment and smallware store)", "");
-  lines.push(`- [The Pulse Pantry by Kitchen Pulse](${url("/shop")}): online store for commercial kitchen equipment and smallware. Orders are confirmed by phone with our team; payment is by bank transfer. Bulk buyers can ask for the best discount.`, "");
+  lines.push(`- [The Pulse Pantry by Kitchen Pulse](${url("/shop")}): online store for commercial kitchen equipment and smallware. Orders are confirmed by phone with our team; payment is by bank transfer. For custom fabricated items or bulk orders, get a quote.`, "");
 
   lines.push("## City pages", "");
   lines.push(`- [All locations](${url("/locations")})`);

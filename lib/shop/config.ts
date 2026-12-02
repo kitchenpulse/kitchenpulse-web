@@ -31,8 +31,8 @@ export const SHIPS_ON_ORDER_NOTE = "Ships on order, dispatch time confirmed on c
 
 export const SHOP_TEL_HREF = "tel:+919167636653";
 export const SHOP_PHONE_DISPLAY = "+91 91676 36653";
-export const BULK_COPY = "Buying in bulk? Ping us for the best discount";
-export const BULK_CART_COPY = "Ordering in bulk? We'll beat this price, WhatsApp us";
+export const BULK_COPY = "For custom fabricated items or bulk orders, get a quote.";
+export const BULK_CART_COPY = BULK_COPY;
 export function bulkQuoteMessage(subject: string) {
   return `Hi, I want a bulk quote for: ${subject}`;
 }
