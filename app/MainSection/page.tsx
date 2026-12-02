@@ -7,9 +7,9 @@ import InfrastructureSetupSection from "@/components/InfrastructureAndSetup/Loca
 import { ServiceCtaBand } from "@/components/ui/CtaButtons";
 
 export const metadata: Metadata = {
-  title: "F&B Services | Real Estate, Kitchen Fit-Out, Staffing & Digital",
+  title: "Find the Ideal Spot for Your F&B Outlet | Kitchen Pulse",
   description:
-    "Modular F&B services: restaurant real estate, civil & HVAC, commercial kitchen equipment, talent, and Zomato/Swiggy/Blinkit growth — coordinated under one team.",
+    "F&B partner for new outlets: we help you find the ideal spot for your outlet, then handle kitchen fit-out, HVAC, equipment, talent and Zomato/Swiggy growth across India.",
   alternates: { canonical: "/MainSection" },
   openGraph: {
     title: "F&B Modular Services | Real Estate, Fit-Out, Staffing & Digital",

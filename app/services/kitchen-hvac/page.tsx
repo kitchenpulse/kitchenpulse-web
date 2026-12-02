@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
+import PopularCities from "@/components/internal-links/PopularCities";
 
 export const metadata: Metadata = {
-  title: "Commercial Kitchen HVAC & Exhaust Across India",
+  title: "Commercial Kitchen HVAC & Exhaust Contractor",
   description:
-    "Kitchen HVAC for restaurants and cloud kitchens — exhaust, fresh air, and AC designed as one system. Our own team on site in your city, start to finish.",
+    "Kitchen HVAC contractor for restaurants and cloud kitchens across India: exhaust hoods, ducting, fresh air and AC designed as one system. Request a quote.",
   alternates: { canonical: "/services/kitchen-hvac" },
   openGraph: {
     title: "Commercial Kitchen HVAC & Exhaust Across India | Kitchen Pulse",
@@ -79,6 +80,14 @@ const FAQ = [
     q: "Do you deliver kitchen HVAC across India?",
     a: "Yes. Kitchen Pulse sends its own team to your city to design, install and commission commercial kitchen HVAC and exhaust, alone or as part of a turnkey fit-out.",
   },
+  {
+    q: "Who installs kitchen HVAC and exhaust systems for restaurants in India?",
+    a: "Kitchen Pulse designs and installs kitchen exhaust hoods, ducting, make-up air and comfort cooling for restaurants, hotels and cloud kitchens across India, with our own team on site.",
+  },
+  {
+    q: "What is included in a kitchen HVAC quote?",
+    a: "Hoods and exhaust, ducting, fresh-air make-up, comfort cooling for the kitchen and dining area, and coordination of fire-safety documentation. Send your city, kitchen size and cooking line to get a quote.",
+  },
 ];
 
 export default function KitchenHvacPage() {
@@ -132,7 +141,7 @@ export default function KitchenHvacPage() {
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
         >
-          Commercial kitchen HVAC &amp; exhaust across India
+          Commercial kitchen HVAC &amp; exhaust contractor in India
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#b0aaa2]">
           Exhaust, fresh air, and comfort cooling designed as one system — so
@@ -249,6 +258,8 @@ export default function KitchenHvacPage() {
           HVAC path and what it takes to balance the room properly.
         </p>
       </section>
+
+      <PopularCities service="kitchen-hvac" tinted />
 
       <ServiceCtaBand
         heading="Planning kitchen exhaust or a live HVAC upgrade?"

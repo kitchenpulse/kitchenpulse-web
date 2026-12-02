@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/CtaButtons";
 import type { EquipmentPageData } from "@/lib/equipment/types";
 import { getRelatedPages } from "@/lib/equipment/data";
+import PopularCities from "@/components/internal-links/PopularCities";
 
 const SITE = "https://kitchenpulse.in";
 const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
@@ -276,6 +277,12 @@ export default function EquipmentPageView({ page }: Props) {
           ) : null}
         </div>
       </section>
+
+      <PopularCities
+        service="commercial-kitchen-equipment"
+        heading={`${page.cardTitle || page.h1} supplier in your city`}
+        body="Our own team is on site in these cities to specify, supply and install. Pick yours for local detail, or see all city pages."
+      />
 
       <ServiceCtaBand
         heading={page.ctaHeading}

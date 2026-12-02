@@ -5,10 +5,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "",
     kind: "hub",
-    title: "Commercial Kitchen Equipment Supply India",
-    metaDescription: "Layout-first commercial kitchen equipment for restaurants and cloud kitchens across India. Cooking, cold, prep and warewash — tell us what you need and we'll send a quote.",
-    h1: "Commercial kitchen equipment across India",
-    intro: "Kitchen Pulse supplies cooking, refrigeration, prep, warewash, bakery, and holding equipment as a layout-led system. Share your concept, city, and volume; we map the line, utilities, and install path, then send a quote.",
+    title: "Commercial Kitchen Equipment Supplier India",
+    metaDescription: "Commercial kitchen equipment supplier in India for restaurants, hotels and cloud kitchens: ovens, ranges, cold rooms, prep and warewash. Request a quote.",
+    h1: "Commercial kitchen equipment supplier in India",
+    intro: "Kitchen Pulse is a commercial kitchen equipment supplier for restaurants, hotels and cloud kitchens across India. We supply cooking, refrigeration, prep, warewash, bakery and hot holding equipment as a layout-led system. Share your concept, city and volume and we will send a quote.",
     primaryKeyword: "commercial kitchen equipment India",
     eyebrow: "Equipment guides",
     cardTitle: "Equipment hub",
@@ -28,6 +28,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
       },
     ],
     sections: [
+      {
+        heading: "Commercial kitchen equipment and food service equipment: what we supply",
+        body: "Whether you search for kitchen equipment, food service equipment or a restaurant equipment vendor, the brief is the same: a line that fits your menu, layout and utilities. We cover commercial ovens, ranges and induction, tandoors and fryers, hot holding, cold rooms and blast chillers, ice machines, mixers and slicers, and dishwashers. Start from the guide that matches your kitchen, then tell us your city and we will quote the full list.",
+      },
       {
         heading: "Why equipment-as-system beats catalogue browsing",
         body: "Buying commercial kitchen equipment from a product grid often ignores workflow, peak covers, and site utilities. Kitchen Pulse starts from your menu and kitchen drawing: receiving, prep, cook line, pass, warewash, and cold chain. Each asset has to earn its footprint and power draw. That is how restaurants and cloud kitchens avoid overbuying, under-venting, and last-minute swaps that delay openings.",
@@ -49,6 +53,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "Who is a reliable commercial kitchen equipment supplier in India?",
+        a: "Kitchen Pulse supplies commercial kitchen equipment for restaurants, hotels, QSR chains and cloud kitchens across India, with our own team on site to specify, supply and install. Send your city and menu and we will quote.",
+      },
+      {
+        q: "What kitchen equipment do I need to open a restaurant?",
+        a: "It depends on the menu and covers, but most kitchens need a cooking line, refrigeration, prep and stainless work tables, hot holding, and warewash. We map the list from your layout so nothing is over- or under-bought.",
+      },
       {
         q: "Does Kitchen Pulse sell commercial kitchen equipment online?",
         a: "Tell us what you need and we'll send a quote sized to your kitchen. Share the city, menu and volume — or take the brief on WhatsApp — and we will shortlist equipment with capacity and utility notes.",
@@ -137,10 +149,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "ovens",
     kind: "cluster",
-    title: "Commercial Ovens for Restaurants & Bakeries | India",
-    metaDescription: "Deck, convection, combi & pizza ovens sized to menu and power. Supply & consult across India — get a quote from Kitchen Pulse.",
-    h1: "Commercial ovens for F&B kitchens",
-    intro: "Deck, convection, combi, and pizza ovens sized to bake programs, power availability, and kitchen footprint — for restaurants, bakeries, hotels, and cloud kitchens across India.",
+    title: "Commercial Ovens for Restaurants & Bakeries",
+    metaDescription: "Commercial ovens for restaurants, cafes and bakeries in India: convection, combi, deck and pizza ovens sized to your menu and power. Request a quote.",
+    h1: "Commercial ovens for restaurants, cafes and bakeries",
+    intro: "Looking for a commercial oven for your restaurant or cafe? Kitchen Pulse specifies convection, combi, deck and pizza ovens sized to your bake programme, power supply and kitchen footprint, then supplies and installs them across India.",
     primaryKeyword: "commercial oven India",
     eyebrow: "Equipment",
     cardTitle: "Commercial ovens for F&B kitchens",
@@ -161,6 +173,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     ],
     sections: [
       {
+        heading: "Which commercial oven is right for a restaurant, cafe or bakery?",
+        body: "Convection ovens suit general baking and roasting. Combi ovens add steam for hotels and high-volume kitchens. Deck ovens give bakeries and pizzerias a stone or steel bake, and pizza ovens are built for high-heat service. We match the oven to your menu, tray size, throughput and available power before we quote.",
+      },
+      {
         heading: "Choosing the right oven type",
         body: "Deck ovens favour artisan bread, pizza, and chamber control. Convection ovens move air for even sheet-pan work in QSR and multi-cuisine kitchens. Combi ovens add steam for hotels and high-skill lines that want one footprint to replace multiple assets. Pizza-focused sites may need dedicated deck or conveyor capacity. We compare types on menu fit, tray capacity, and utilities, then send a quote for the model that fits.",
       },
@@ -177,6 +193,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "Which commercial oven is best for a restaurant?",
+        a: "For most restaurants a convection or combi oven covers the widest menu. Bakeries and pizzerias usually need a deck or pizza oven. Tell us your menu and volume and we will recommend and quote.",
+      },
+      {
+        q: "What commercial oven do I need for a small cafe?",
+        a: "Small cafes often start with a compact convection oven for bakes and snacks. We size it to your tray count and power, and plan ventilation with it.",
+      },
       {
         q: "Which commercial oven is best for a restaurant in India?",
         a: "It depends on menu and power. Multi-cuisine and hotels often lean combi or convection; bakeries and pizzerias may need deck or pizza-specific ovens. We size from SKUs and utilities, not a one-size default.",
@@ -457,10 +481,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "holding",
     kind: "cluster",
-    title: "Bain-Marie & Hot Holding Equipment | India",
-    metaDescription: "Bain-marie, hot display & holding cabinets for restaurants and cloud kitchens. Spec and supply pan-India — WhatsApp or book a consultation.",
-    h1: "Hot holding & service equipment",
-    intro: "Pass and buffet holding — bain-marie, hot display counters, and heated holding cabinets — specified for food-safe temperatures and service style across Indian F&B.",
+    title: "Hot Holding Equipment for Commercial Kitchens",
+    metaDescription: "Hot holding equipment for restaurants and cloud kitchens in India: bain-marie, hot display counters and heated holding cabinets. Request a quote.",
+    h1: "Hot holding equipment: bain-marie, hot counters and holding cabinets",
+    intro: "Hot holding equipment keeps cooked food at safe serving temperature through the pass, the buffet and dispatch. Kitchen Pulse specifies bain-marie units, hot display counters, hot pass counters and heated holding cabinets for restaurants, hotels and cloud kitchens across India.",
     primaryKeyword: "bain marie commercial India",
     eyebrow: "Equipment",
     cardTitle: "Hot holding & service equipment",
@@ -481,6 +505,10 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     ],
     sections: [
       {
+        heading: "Hot holding units for the pass, buffet and dispatch",
+        body: "Match the unit to the service style: bain-marie wells for open pans on the pass, hot display counters for front-of-house selling, and enclosed hot holding cabinets for banquet and delivery windows. We plan power, GN pan sizes and placement with your layout.",
+      },
+      {
         heading: "Pass versus buffet holding",
         body: "A busy pass may need GN bain-marie wells for sauces and sides. Buffets and cafeteria lines need longer hot display with glass and lighting. Banquet and cloud-kitchen dispatch often prefer closed hot holding cabinets that travel better between cook and serve. We match holding style to service, not to a generic catalogue photo.",
       },
@@ -497,6 +525,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is hot holding equipment?",
+        a: "Equipment that keeps cooked food hot until it is served, such as bain-maries, hot display counters and heated holding cabinets.",
+      },
+      {
+        q: "What hot holding unit do I need for a cloud kitchen?",
+        a: "Most cloud kitchens use enclosed hot holding cabinets for dispatch windows, sometimes with a bain-marie at the pass. We size by order volume and prep timing.",
+      },
       {
         q: "What is the difference between a bain-marie and a hot holding cabinet?",
         a: "Bain-marie units typically hold food in GN pans at the pass or buffet. Hot holding cabinets are enclosed heated cupboards for trays or plated banquet work and dispatch.",
@@ -576,15 +612,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-induction-cooktop",
     kind: "leaf",
-    title: "Commercial Induction Cooktop & Range | India",
-    metaDescription: "Commercial induction for restaurants and cloud kitchens — power load, cookware, line layout. Supply across India. Get a quote from Kitchen Pulse.",
-    h1: "Commercial induction cooking",
-    intro: "Commercial induction cooking specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Induction Cooktop & Hob India",
+    metaDescription: "Commercial induction hobs, cooktops and ranges for restaurants in India. Power load, cookware and layout planned for you. Request a quote.",
+    h1: "Commercial induction hobs, cooktops and ranges",
+    intro: "Kitchen Pulse supplies commercial induction hobs, cooktops and ranges for restaurants, cafes and cloud kitchens across India. We check your electrical load and cookware first, so the induction line runs at full power on site.",
     primaryKeyword: "commercial induction cooktop India",
     eyebrow: "Equipment",
     cardTitle: "Commercial induction cooking",
     cardBody: "Power-planned induction hobs and ranges for cooler, gas-light kitchens.",
     sections: [
+      {
+        heading: "Commercial induction hob, cooktop or range: how to choose",
+        body: "Induction needs a strong three-phase supply and induction-ready cookware. We size units by kW and number of burners, plan power distribution with the rest of the line, and keep ventilation in step with the heat load. Induction cuts radiant heat at the station, which helps compact kitchens.",
+      },
       {
         heading: "When induction beats gas",
         body: "Induction shines where heat in the room must drop, gas is restricted, or precise simmer control matters. Cloud kitchens and malls often prefer induction for lower ambient heat and cleaner canopies — if the electrical panel can carry the load.",
@@ -607,6 +647,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "Can I run a commercial induction range in a restaurant?",
+        a: "Yes, if your electrical supply can carry the load and your cookware is induction-ready. We check both before we specify.",
+      },
+      {
+        q: "What power does a commercial induction hob need?",
+        a: "It varies by model and number of zones, and most commercial units need three-phase power. We confirm the load on site.",
+      },
       {
         q: "Is commercial induction suitable for Indian restaurant menus?",
         a: "Yes for many boiling, simmering, and sauté duties when cookware is compatible. High-flame wok theatre still often needs a Chinese gas range.",
@@ -631,15 +679,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-tandoor",
     kind: "leaf",
-    title: "Commercial Tandoor for Restaurants | India",
-    metaDescription: "Gas & clay commercial tandoors sized for restaurant and cloud kitchen volume. Exhaust-aware supply pan-India — book a consultation.",
-    h1: "Commercial tandoors",
-    intro: "Commercial tandoors specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Tandoor for Restaurants in India",
+    metaDescription: "Commercial tandoors for restaurants in India: gas and clay tandoor machines sized to your volume, with exhaust planned. Request a quote.",
+    h1: "Commercial tandoors for restaurants",
+    intro: "Looking for a tandoor for your restaurant? Kitchen Pulse supplies commercial gas and clay tandoors across India, sized to your naan and kebab volume, with exhaust and heat planned into the layout and installed by our own team on site.",
     primaryKeyword: "commercial tandoor India",
     eyebrow: "Equipment",
     cardTitle: "Commercial tandoors",
     cardBody: "Gas and clay tandoors sized for volume with exhaust in mind.",
     sections: [
+      {
+        heading: "Tandoor machine for restaurant use: what to plan",
+        body: "Choose gas for consistent restaurant volume and faster start-up, or clay for traditional heat and brand character. Plan the canopy and make-up air for the plume, keep clearances from combustibles, and keep cold storage away from the radiant heat.",
+      },
       {
         heading: "Gas versus clay duty",
         body: "Gas tandoors suit consistent restaurant volume with faster start-up; traditional clay builds still matter for certain brand stories and heat character. We size chamber and duty to naan, kebab, and skewer volume — not to decorative preference alone.",
@@ -658,6 +710,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "What is the best tandoor for a restaurant?",
+        a: "It depends on volume and style. Gas tandoors suit steady restaurant service, while clay tandoors suit traditional builds. We size chamber and duty to your naan and kebab throughput.",
+      },
+      {
+        q: "Where can I buy a commercial tandoor machine in India?",
+        a: "Kitchen Pulse supplies commercial tandoors across India and installs them with exhaust planned in. Share your city and menu for a quote.",
+      },
       {
         q: "Do you supply gas commercial tandoors in India?",
         a: "Yes. Kitchen Pulse sources commercial tandoors for restaurants and cloud kitchens pan-India.",
@@ -682,15 +742,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-deep-fryer",
     kind: "leaf",
-    title: "Commercial Deep Fryer for Restaurants | India",
-    metaDescription: "Single & twin commercial deep fryers for QSR, restaurants & cloud kitchens. Oil capacity and safety-led specs — pan-India quote.",
-    h1: "Commercial deep fryers",
-    intro: "Commercial deep fryers specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Deep Fryer for Restaurants India",
+    metaDescription: "Commercial deep fryers for restaurants, QSR and cloud kitchens in India: single, twin, gas and electric. Oil capacity sized to you. Request a quote.",
+    h1: "Commercial deep fryers for restaurants and QSR",
+    intro: "Kitchen Pulse supplies commercial deep fryers for restaurants, QSR chains and cloud kitchens across India. We size oil capacity and recovery to your menu, choose gas or electric to suit your utilities, and plan oil handling and exhaust with the station.",
     primaryKeyword: "commercial deep fryer India",
     eyebrow: "Equipment",
     cardTitle: "Commercial deep fryers",
     cardBody: "Single and twin fryers sized to oil recovery and QSR throughput.",
     sections: [
+      {
+        heading: "Restaurant deep fryer: gas or electric, single or twin?",
+        body: "Gas fryers recover heat quickly and suit high volume, and electric fryers suit sites where gas is limited. Twin tanks let you fry two products without flavour transfer. We size by kilograms per hour, then plan filtration, oil disposal and hood cover.",
+      },
       {
         heading: "Oil volume versus throughput",
         body: "Fryer oil capacity and recovery rate must match basket cycles at peak. Undersized fryers droop oil temperature and extend ticket times; oversized fryers waste oil and footprint. We size from fried SKU mix and orders per hour.",
@@ -709,6 +773,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "Which commercial deep fryer is best for a restaurant?",
+        a: "The right fryer depends on menu and volume. We size oil capacity, choose gas or electric by your utilities, and quote a single or twin unit.",
+      },
+      {
+        q: "Do I need an exhaust hood over a commercial fryer?",
+        a: "Yes. Fryers need proper canopy capture and fire-safe ventilation, which we plan with your kitchen HVAC.",
+      },
       {
         q: "Single or twin tank fryer?",
         a: "Twin tanks help when you must separate allergens or products (e.g. veg versus non-veg) or keep throughput without cross-flavour. We recommend from menu, not habit.",
@@ -784,15 +856,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "chinese-range",
     kind: "leaf",
-    title: "Commercial Chinese Range & Wok Station | India",
-    metaDescription: "Chinese ranges and high-heat wok stations for restaurants and cloud kitchens. Spec’d with exhaust in mind — pan-India consultation.",
-    h1: "Chinese ranges & wok stations",
-    intro: "Chinese ranges & wok stations specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Chinese Range & Wok Station for Restaurants",
+    metaDescription: "Chinese ranges and wok stations for restaurants and cloud kitchens in India: high-heat burners, water-cooled options, exhaust planned. Request a quote.",
+    h1: "Chinese ranges and wok stations for restaurants",
+    intro: "Kitchen Pulse supplies commercial Chinese ranges and wok stations for restaurants and cloud kitchens across India. We choose burner count and gas load for your menu and plan the exhaust, water and drain so the station is ready to cook on handover.",
     primaryKeyword: "commercial Chinese range India",
     eyebrow: "Equipment",
     cardTitle: "Chinese ranges & wok stations",
     cardBody: "High-heat wok and Chinese ranges planned with exhaust and plumbing.",
     sections: [
+      {
+        heading: "Chinese wok station for a restaurant kitchen",
+        body: "A Chinese range uses high-output burners for wok cooking, often with a water-cooled ring and a water tap alongside. We check gas supply, drain, water and hood capacity, then size the range by burners and covers per hour.",
+      },
       {
         heading: "High-BTU needs",
         body: "Chinese ranges and wok stations demand serious burner power for proper toss and sear. Specifying a mild range for Indo-Chinese volume frustrates chefs and tickets. We match burner duty to wok SKUs.",
@@ -811,6 +887,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "What is a Chinese wok station?",
+        a: "A high-heat gas cooking station built for wok cooking, usually with several powerful burners and a water supply and drain.",
+      },
+      {
+        q: "Does a wok station need extra exhaust?",
+        a: "Yes. High-heat wok cooking produces heat and smoke, so it needs a properly sized canopy and make-up air.",
+      },
       {
         q: "Why does a Chinese range need stronger exhaust?",
         a: "High flame and oil vapour create plume that standard light-duty canopies may not capture. We design exhaust with the station.",
@@ -886,15 +970,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-salamander",
     kind: "leaf",
-    title: "Commercial Salamander Grill | Restaurants India",
-    metaDescription: "Salamander / overhead grills for finishing, melting & gratin in restaurant kitchens. Spec and supply pan-India — book a consultation.",
-    h1: "Commercial salamander grills",
-    intro: "Commercial salamander grills specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Salamander Grill for Restaurants",
+    metaDescription: "Commercial salamander grills (overhead broilers) for restaurant kitchens in India: gas and electric. Request a quote from Kitchen Pulse.",
+    h1: "Commercial salamander grills for restaurant kitchens",
+    intro: "Kitchen Pulse supplies commercial salamander grills, the overhead broilers used for finishing, melting and gratin, to restaurants and hotels across India. We pick gas or electric by your utilities and plan the mounting height and hood cover.",
     primaryKeyword: "commercial salamander India",
     eyebrow: "Equipment",
     cardTitle: "Commercial salamander grills",
     cardBody: "Overhead salamander finishing for melt, glaze, and gratin at the pass.",
     sections: [
+      {
+        heading: "Salamander for a commercial kitchen: gas or electric?",
+        body: "A salamander browns, melts and finishes dishes from above, so it sits at the pass or over a range. Electric models suit sites with limited gas and are easy to place. Gas models heat fast under steady use. We plan wall or rack mounting, clearances and exhaust capture.",
+      },
       {
         heading: "Pass placement",
         body: "Salamanders usually live at or above the pass for melting cheese, glazing, and final colour. Placement must keep heat off plated food waiting too long and off staff faces.",
@@ -913,6 +1001,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: true,
     faqs: [
+      {
+        q: "What is a salamander in a commercial kitchen?",
+        a: "An overhead grill used to finish, brown or melt dishes, such as gratins and cheese toppings.",
+      },
+      {
+        q: "Where can I buy a commercial salamander grill in India?",
+        a: "Kitchen Pulse supplies gas and electric salamander grills across India. Share your city and menu for a quote.",
+      },
       {
         q: "Where should a salamander be installed?",
         a: "Typically at the pass for finishing. We confirm mounting, clearances, and power in the layout.",
@@ -988,15 +1084,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "convection-oven",
     kind: "leaf",
-    title: "Commercial Convection Oven | Restaurants India",
-    metaDescription: "Convection ovens for restaurants, QSRs and cloud kitchens — capacity and power planning. Supply across India. Get a quote.",
-    h1: "Commercial convection ovens",
-    intro: "Commercial convection ovens specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Convection Oven in India",
+    metaDescription: "Commercial convection ovens for restaurants, bakeries and cloud kitchens in India. Tray capacity, power and install planned for you. Request a quote.",
+    h1: "Commercial convection ovens for restaurants and bakeries",
+    intro: "Need a commercial convection oven in India? Kitchen Pulse specifies electric and gas convection ovens for restaurants, bakeries, cafes and cloud kitchens by tray size, throughput and power load, and installs them with our own team on site.",
     primaryKeyword: "commercial convection oven India",
     eyebrow: "Equipment",
     cardTitle: "Commercial convection ovens",
     cardBody: "Tray-capacity convection ovens for restaurants and cloud kitchens.",
     sections: [
+      {
+        heading: "Commercial convection oven for baking and roasting",
+        body: "A convection oven moves hot air with a fan for even results across trays, which suits cookies, breads, pastries, roasting and reheating. For a bakery we look at tray size and number of decks. For a restaurant or cloud kitchen we look at menu mix, peak load and how the oven shares power with the rest of the line.",
+      },
       {
         heading: "Fan bake versus deck",
         body: "Convection moves hot air for even colour on trays — ideal for roast vegetables, bakery bake-off, and multi-cuisine finishing. Deck still wins for some bread and pizza craft.",
@@ -1015,6 +1115,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is a commercial convection oven used for?",
+        a: "Baking, roasting and reheating across multiple trays at once, with even heat from a fan. It is a workhorse for bakeries, cafes, restaurants and cloud kitchens.",
+      },
+      {
+        q: "Can I buy a commercial convection oven for bakery use?",
+        a: "Yes. We specify convection ovens for bakery programmes by tray size and decks, and quote supply and installation across India.",
+      },
       {
         q: "What size convection oven does a cloud kitchen need?",
         a: "From tray demand at peak and available power. We often start with half or full-size based on footprint.",
@@ -1039,15 +1147,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-combi-oven",
     kind: "leaf",
-    title: "Commercial Combi Oven for Kitchens | India",
-    metaDescription: "Combi ovens for hotels, restaurants & cloud kitchens — steam + convection in one footprint. Pan-India consult & supply. WhatsApp us.",
-    h1: "Commercial combi ovens",
-    intro: "Commercial combi ovens specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Combi Oven for Kitchens India",
+    metaDescription: "Combi ovens for hotels, restaurants and cloud kitchens in India: steam, convection and combination cooking in one unit. Request a quote.",
+    h1: "Commercial combi ovens for hotels, restaurants and cloud kitchens",
+    intro: "Kitchen Pulse supplies commercial combi ovens in India for hotels, restaurants and cloud kitchens. One unit steams, bakes, roasts and reheats, so it can replace several pieces on a compact line. We size it to your menu, water quality and power, and install it on site.",
     primaryKeyword: "commercial combi oven India",
     eyebrow: "Equipment",
     cardTitle: "Commercial combi ovens",
     cardBody: "Steam-plus-convection combi ovens for hotels and skilled kitchen lines.",
     sections: [
+      {
+        heading: "Combi oven supplier in India: what to check before you buy",
+        body: "Water supply and drainage matter more for combi ovens than for any other oven, so we check inlet water quality, drain position, power and ventilation before we specify. We also size the unit by tray count and daily covers, and plan how it sits next to your hood and cold line.",
+      },
       {
         heading: "When combi replaces multiple assets",
         body: "A combi can cover steaming, convection baking, regenerating, and some roasting in one footprint — valuable for hotels and compact high-skill kitchens. It is not automatic magic: programs and cleaning discipline decide results.",
@@ -1066,6 +1178,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "Where can I buy a commercial combi oven in India?",
+        a: "Kitchen Pulse supplies commercial combi ovens across India and installs them with our own team on site. Tell us your menu, covers and city for a quote.",
+      },
+      {
+        q: "Do combi ovens need special water or drainage?",
+        a: "Yes. They need a clean water inlet and a drain, and hard water usually calls for treatment. We check this on site before we specify.",
+      },
       {
         q: "Are combi ovens worth it for restaurants in India?",
         a: "When menu diversity and footprint pressure are high — and staff will be trained — yes. Simpler menus may do better with convection alone.",
@@ -1243,15 +1363,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "walk-in-cold-room",
     kind: "leaf",
-    title: "Walk-In Cold Room for Commercial Kitchens | India",
-    metaDescription: "Walk-in cold rooms and freezer rooms for restaurants, cloud kitchens & central kitchens. Design + panel supply pan-India — get a quote.",
-    h1: "Walk-in cold rooms",
-    intro: "Walk-in cold rooms specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Walk-In Cold Room for Commercial Kitchens",
+    metaDescription: "Walk-in cold rooms and freezer rooms for restaurants and cloud kitchens in India: panel, door and refrigeration supply and install. Request a quote.",
+    h1: "Walk-in cold rooms and walk-in freezers for commercial kitchens",
+    intro: "Need a kitchen walk-in fridge or freezer? Kitchen Pulse designs, supplies and installs walk-in cold rooms for restaurants, hotels, central kitchens and cloud kitchens across India, planned around your storage volume, door traffic and available space.",
     primaryKeyword: "walk in cold room India",
     eyebrow: "Equipment",
     cardTitle: "Walk-in cold rooms",
     cardBody: "Walk-in chiller and freezer rooms coordinated with site civil works.",
     sections: [
+      {
+        heading: "Walk-in chiller or freezer: sizing and placement",
+        body: "A walk-in chiller holds fresh produce and dairy, and a walk-in freezer holds frozen stock. We size by storage volume, shelving and door traffic, and plan floor loading, drainage, condenser position and ventilation.",
+      },
       {
         heading: "Cool versus freezer room",
         body: "Chiller rooms and freezer rooms have different panel, floor, and refrigeration loads. Mixing intents in one underspecified box causes product loss. We separate duties clearly.",
@@ -1270,6 +1394,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What size walk-in cold room does a restaurant need?",
+        a: "It depends on menu, delivery frequency and storage days. We size the room from your stock volume and layout, then quote the panels and refrigeration.",
+      },
+      {
+        q: "Can one cold room be both chiller and freezer?",
+        a: "Yes. A combined unit with separate chambers can share a wall to save space. We plan this from your stock mix.",
+      },
       {
         q: "When does a restaurant need a walk-in cold room?",
         a: "When upright capacity and delivery frequency cannot cover bulk holding safely — common in hotels, central kitchens, and high-volume restaurants.",
@@ -1294,15 +1426,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "commercial-ice-machine",
     kind: "leaf",
-    title: "Commercial Ice Machine for Restaurants | India",
-    metaDescription: "Cube & flake ice machines for restaurants, bars and cloud kitchens. Water, drain and output sizing — pan-India consult. WhatsApp Kitchen Pulse.",
-    h1: "Commercial ice machines",
-    intro: "Commercial ice machines specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Ice Machine for Business India",
+    metaDescription: "Commercial ice machines and ice makers for restaurants, bars, cafes and offices in India: cube and flake. Output sized to you. Request a quote.",
+    h1: "Commercial ice machines and ice makers for business",
+    intro: "Kitchen Pulse supplies commercial ice machines for restaurants, bars, cafes, hotels and offices across India. We size daily ice output to your service, choose air or water cooled models, and plan water, drain and clearances for the install.",
     primaryKeyword: "commercial ice machine India",
     eyebrow: "Equipment",
     cardTitle: "Commercial ice machines",
     cardBody: "Cube and flake ice makers sized to beverage and kitchen demand.",
     sections: [
+      {
+        heading: "Ice machine for business: cube, flake, or nugget?",
+        body: "Cube ice suits drinks and general service, flake ice suits display and food presentation, and the output you need depends on covers and bar volume. We check water quality, drain and ambient heat before specifying, since they affect output and service life.",
+      },
       {
         heading: "Kilograms per day versus covers",
         body: "Ice demand tracks beverages, presentation, and seafood displays — not seats alone. Bars often need more ice than the kitchen expects. We size kg/day from real beverage programs.",
@@ -1321,6 +1457,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What size ice machine does a restaurant or cafe need?",
+        a: "We size from daily ice use at peak, such as drinks, display and prep. Share your covers and menu and we will quote.",
+      },
+      {
+        q: "Can an office use a commercial ice maker?",
+        a: "Yes. Offices and canteens use compact commercial ice makers. We choose a unit by daily output, water supply and space.",
+      },
       {
         q: "Cube or flake ice for restaurants?",
         a: "Cube is common for beverages; flake suits seafood displays and some therapeutic or kitchen uses. We match ice type to program.",
@@ -1345,15 +1489,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "blast-chiller",
     kind: "leaf",
-    title: "Commercial Blast Chiller for Kitchens | India",
-    metaDescription: "Blast chillers for food safety and batch prep in restaurants, bakeries & cloud kitchens. Spec across India — book a consultation.",
-    h1: "Commercial blast chillers",
-    intro: "Commercial blast chillers specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Blast Chiller for Kitchens in India",
+    metaDescription: "Blast chillers for restaurants, bakeries and cloud kitchens in India: fast chilling for food safety and batch prep. Request a quote.",
+    h1: "Commercial blast chillers and blast freezers",
+    intro: "Kitchen Pulse supplies commercial blast chillers for restaurants, hotels, bakeries and cloud kitchens across India. We size chilling capacity to your batch cooking and tray count, and plan placement, power and ventilation.",
     primaryKeyword: "blast chiller commercial India",
     eyebrow: "Equipment",
     cardTitle: "Commercial blast chillers",
     cardBody: "Rapid chill and freeze cycles for cook-chill and bakery programs.",
     sections: [
+      {
+        heading: "Blast chiller for a commercial kitchen: why and what size?",
+        body: "A blast chiller drops cooked food through the danger zone fast, which supports food safety and lets you batch cook and store. We size by kilograms per cycle and trays, and choose reach-in or roll-in models by your volume.",
+      },
       {
         heading: "Chill versus freeze cycles",
         body: "Blast chillers pull hot food through the danger zone quickly; blast freezers go colder for longer storage. Choose cycles from your cook-chill or bakery workflow.",
@@ -1372,6 +1520,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is a blast chiller used for?",
+        a: "Cooling cooked food quickly for safe storage, so you can batch cook, hold and reheat while protecting quality.",
+      },
+      {
+        q: "Is a blast chiller different from a normal fridge?",
+        a: "Yes. A blast chiller cools food far faster than a refrigerator and is built for repeated chilling cycles, while a fridge only stores already-cold food.",
+      },
       {
         q: "Does every restaurant need a blast chiller?",
         a: "No. Sites with serious batch cook-chill, banquet, or bakery programs benefit most. Others may prioritise upright and undercounter capacity first.",
@@ -2008,15 +2164,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "bain-marie",
     kind: "leaf",
-    title: "Commercial Bain-Marie for Restaurants | India",
-    metaDescription: "Electric & gas bain-marie units for buffet and pass holding. GN sizing, specified and quoted for your line. Get a quote.",
-    h1: "Commercial bain-marie",
-    intro: "Commercial bain-marie specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Commercial Bain-Marie for Restaurants India",
+    metaDescription: "Commercial bain-marie units for restaurants, buffets and food service in India: electric and gas, GN pan sizing. Request a quote.",
+    h1: "Commercial bain-marie for restaurants and buffets",
+    intro: "Kitchen Pulse supplies commercial bain-marie units for restaurants, hotels, buffets and food service across India, in electric and gas versions. We size GN pan counts to your service and place them on the pass or buffet line.",
     primaryKeyword: "commercial bain marie India",
     eyebrow: "Equipment",
     cardTitle: "Commercial bain-marie",
     cardBody: "Wet or dry GN bain-marie for pass and buffet holding.",
     sections: [
+      {
+        heading: "Food service bain-marie: wet or dry, countertop or floor-standing?",
+        body: "A wet bain-marie heats pans in a water bath for gentle, even holding, and a dry version holds pans without water. Countertop units suit pass lines and small kitchens, and floor-standing units suit buffets. We pick by pan count, menu and power.",
+      },
       {
         heading: "Wet versus dry",
         body: "Wet bain-marie uses water baths for gentler holding of sauces and gravies; dry units suit some fried or drier foods. Choose from menu holding behaviour.",
@@ -2035,6 +2195,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is a bain-marie used for in a commercial kitchen?",
+        a: "Holding cooked food, such as curries, sauces and gravies, hot in GN pans at the pass or on a buffet.",
+      },
+      {
+        q: "Is a bain-marie the same as a hot holding cabinet?",
+        a: "No. A bain-marie holds open pans on a counter or line, while a hot holding cabinet encloses trays. Many kitchens use both.",
+      },
       {
         q: "Electric or gas bain-marie?",
         a: "Depends on site utilities and line design. Both are common; we specify from available energy and placement.",
@@ -2059,15 +2227,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "hot-display-counter",
     kind: "leaf",
-    title: "Hot Display Counter for F&B",
-    metaDescription: "Hot display counters for QSR, cafeteria and sweet shops. Custom SS options — supply across India. Get a quote from Kitchen Pulse.",
-    h1: "Hot display counters",
-    intro: "Hot display counters specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Hot Display Counter for Restaurants & QSR",
+    metaDescription: "Hot display counters and hot pass counters for QSR, cafeterias and sweet shops in India. Custom stainless options. Request a quote.",
+    h1: "Hot display counters and hot pass counters",
+    intro: "Kitchen Pulse supplies hot display counters and hot pass counters for QSR, cafeterias, canteens, sweet shops and restaurants across India. We size the counter to your menu and pan layout and can build custom stainless to fit the space.",
     primaryKeyword: "hot display counter commercial India",
     eyebrow: "Equipment",
     cardTitle: "Hot display counters",
     cardBody: "Guest-facing hot display for QSR, cafeteria, and sweet shops.",
     sections: [
+      {
+        heading: "Hot counter display versus hot pass counter",
+        body: "A hot display counter shows food to customers while keeping it hot, so it suits QSR, sweet shops and cafeterias. A hot pass counter sits between kitchen and service staff to hold plates and pans at the pass. We choose between them, or combine both, from your service flow.",
+      },
       {
         heading: "Straight versus curved glass",
         body: "Glass profile affects visibility and service style. QSR and sweet shops often want guest-facing display; cafeterias may prioritise capacity.",
@@ -2086,6 +2258,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is a hot pass counter?",
+        a: "A heated counter between the kitchen and the service area that keeps plates and pans hot while they wait to be served.",
+      },
+      {
+        q: "Can you make a custom hot display counter?",
+        a: "Yes. We can specify a standard unit or have custom stainless made to your counter size and brand look.",
+      },
       {
         q: "Do you build custom hot display counters?",
         a: "We supply standard units and can discuss custom stainless display when frontage geometry demands it.",
@@ -2110,15 +2290,19 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
   {
     slug: "hot-holding-cabinet",
     kind: "leaf",
-    title: "Hot Holding Cabinet Commercial | India",
-    metaDescription: "Heated holding cabinets for banquet, QSR and cloud kitchen dispatch. Capacity-led specs — pan-India. Book a consultation or WhatsApp.",
-    h1: "Hot holding cabinets",
-    intro: "Hot holding cabinets specified for Indian restaurants, hotels, and cloud kitchens — capacity, utilities, and install readiness first. Kitchen Pulse specifies, supplies and installs across India. Tell us what you need and we'll send a quote.",
+    title: "Hot Holding Cabinet for Commercial Kitchens",
+    metaDescription: "Hot holding cabinets (hot cupboards) for restaurants, banquets and cloud kitchens in India. Capacity-led specs and install. Request a quote.",
+    h1: "Hot holding cabinets (hot cupboards) for commercial kitchens",
+    intro: "Kitchen Pulse supplies hot holding cabinets, also called hot cupboards or hot food cabinets, for restaurants, banquet halls and cloud kitchens across India. We size capacity by tray or GN pan count and dispatch volume, and install with our own team on site.",
     primaryKeyword: "hot holding cabinet commercial India",
     eyebrow: "Equipment",
     cardTitle: "Hot holding cabinets",
     cardBody: "Enclosed heated cabinets for banquet and dispatch holding.",
     sections: [
+      {
+        heading: "Hot cabinet, hot cupboard, hot holding unit: same thing?",
+        body: "These names describe the same job: an enclosed, heated cabinet that holds cooked food at serving temperature. Hot food is generally held at 60°C or above; we confirm the setpoint and features against your food-safety plan. Choose between pass-through and single-door models, with or without humidity, based on the foods you hold longest.",
+      },
       {
         heading: "Banquet versus QSR dispatch",
         body: "Banquet cabinets hold plated or tray meals for timed service. QSR and cloud kitchens use holding for dispatch windows without collapsing product quality.",
@@ -2137,6 +2321,14 @@ export const EQUIPMENT_PAGES: EquipmentPageData[] = [
     linkFitOut: true,
     linkHvac: false,
     faqs: [
+      {
+        q: "What is a hot holding unit?",
+        a: "An enclosed heated cabinet that keeps cooked food hot until it is served or dispatched. People also call it a hot cabinet, hot cupboard or hot food cabinet.",
+      },
+      {
+        q: "What temperature should a hot holding cabinet keep food at?",
+        a: "Hot food is generally held at 60°C or above. We confirm the setpoint against your food-safety plan when we specify.",
+      },
       {
         q: "When do I need a hot holding cabinet?",
         a: "When banquet timing, QSR dispatch, or cloud delivery windows require enclosed hot holding beyond pass wells.",
