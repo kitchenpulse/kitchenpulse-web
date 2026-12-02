@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="The Pulse Pantry">
+  <title>The Pulse Pantry</title>
+  <rect width="100" height="100" rx="20" fill="#E8622A"/>
+
+  <!-- Left P: bold geometric P with a rounded-D counter. -->
+  <path fill="#fff" fill-rule="evenodd" d="
+    M 14.2 24.6
+    H 39.8
+    C 47.2 24.6 52.7 30.4 52.7 40.2
+    C 52.7 47.6 49.2 54.0 42.4 56.0
+    H 24.3
+    V 76.1
+    H 14.2
+    Z
+    M 24.3 33.6
+    H 35.2
+    C 40.8 33.6 42.8 36.2 42.8 41.0
+    C 42.8 45.8 40.4 48.8 35.0 48.8
+    H 24.3
+    Z
+  "/>
+
+  <!-- Chin of the left P, extending into the pulse bar. -->
+  <path fill="#fff" d="
+    M 40 52.45
+    H 62.2
+    V 55.95
+    H 40
+    Z
+  "/>
+
+  <!-- Right P hanging stem -->
+  <rect fill="#fff" x="51.3" y="61.0" width="9.3" height="15.1"/>
+
+  <!-- Right P bowl: heavy rounded band, sloped top-left, open at the pulse. -->
+  <path fill="#fff" d="
+    M 51.3 24.6
+    H 77.4
+    C 87.2 24.6 89.8 31.0 89.8 40.5
+    C 89.8 49.8 87.0 55.8 80.0 57.4
+    H 74.6
+    V 52.45
+    C 80.2 52.8 83.4 47.6 81.8 41.0
+    C 80.2 36.0 77.2 33.5 73.6 33.5
+    H 56.9
+    Z
+  "/>
+
+  <!-- Second P's bar as a heartbeat (QRS). Starts in the left P, ends in the right bowl. -->
+  <path fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="butt" stroke-linejoin="miter"
+        miterlimit="12"
+        d="M 58 54.2 H 62.2 L 68.6 36.2 L 70.6 66.4 L 76.8 53.8 H 82"/>
+</svg>

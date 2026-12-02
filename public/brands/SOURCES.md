@@ -16,4 +16,4 @@ All marks below were copied from each brand’s official website or Wikimedia Co
 | `voltas.png` | Voltas | Official site, [voltas.com](https://www.voltas.com/) (`/cdn/shop/files/voltas_logo.png`) |
 | `arcoroc.png` | Arcoroc | Official Arc International site, [arc-intl.com](https://www.arc-intl.com/en/) (`/files/uploads/2023/07/arcoroc-arcintl.png`) |
 
-The Kitchen Pulse mark in the store header is a tight crop of the existing site logo at `/assets/bg.png`.
+The Pulse Pantry store header uses the ‘PP’ monogram at `/shop/pp-icon.svg` (the main site logo at `/assets/bg.png` is unchanged).

@@ -36,3 +36,7 @@ export const BULK_CART_COPY = "Ordering in bulk? We'll beat this price, WhatsApp
 export function bulkQuoteMessage(subject: string) {
   return `Hi, I want a bulk quote for: ${subject}`;
 }
+
+/** Pulse Pantry monogram used in the store header, shop favicons, and Store/Organization schema. */
+export const STORE_LOGO_PATH = "/shop/pp-icon-512.png";
+export const STORE_LOGO_URL = "https://kitchenpulse.in/shop/pp-icon-512.png";
