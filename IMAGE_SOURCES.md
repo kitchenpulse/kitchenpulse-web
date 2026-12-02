@@ -24,4 +24,8 @@ All new assets under `public/assets/*.webp` are compressed locally from Unsplash
 
 ## Pulse Pantry brand logos (`public/brands/`)
 
-Official manufacturer marks for the shop “Top brands” strip and brand pages. Full provenance is in [`public/brands/SOURCES.md`](public/brands/SOURCES.md). The store header uses a tight crop of the existing Kitchen Pulse logo (`public/assets/bg.png`) saved as `public/assets/kitchen-pulse-mark.png`.
+Official manufacturer marks for the shop “Top brands” strip and brand pages. Full provenance is in [`public/brands/SOURCES.md`](public/brands/SOURCES.md). The store header uses the Pulse Pantry ‘PP’ monogram (`public/shop/pp-icon.svg`, with PNG exports at 512, 192 and 32). The main site Kitchen Pulse logo (`public/assets/bg.png`) is unchanged.
+
+## Pulse Pantry monogram (`public/shop/`)
+
+Clean SVG recreation of the store mark Shubham chose: an orange (`#E8622A`) rounded square with a white ‘PP’, the second P’s bar turning into a heartbeat pulse line. Files: `pp-icon.svg`, plus `pp-icon-512.png`, `pp-icon-192.png`, and `pp-icon-32.png` for schema, apple-touch, and favicon use on `/shop` routes. The main site favicon and Kitchen Pulse logo are unchanged.
