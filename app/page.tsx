@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import HeroSection from "@/components/HeroPage/HeroSection";
 import ServicesSection from "@/components/HeroPage/ServicesSection";
 import WhyChooseSection from "@/components/HeroPage/WhyChooseSection";
+import HomeShopStrip from "@/components/shop/HomeShopStrip";
 import HomeExplore from "@/components/internal-links/HomeExplore";
 
 export const metadata: Metadata = {
@@ -39,6 +40,7 @@ export default function Home() {
     <main className="w-full">
       <HeroSection />
       <ServicesSection />
+      <HomeShopStrip />
       <WhyChooseSection />
       <HomeExplore />
     </main>

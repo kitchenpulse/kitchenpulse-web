@@ -270,6 +270,16 @@ export default function CommercialKitchenEquipmentPage() {
           </Link>{" "}
           — tell us what you need and we will send a quote.
         </p>
+        <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
+          Already know what you need?{" "}
+          <Link
+            href="/shop"
+            className="text-orange-500 underline-offset-2 hover:underline"
+          >
+            Shop equipment
+          </Link>{" "}
+          online with prices, or ask us to specify a full line as part of a fit-out.
+        </p>
       </section>
 
       <PopularCities service="commercial-kitchen-equipment" tinted />

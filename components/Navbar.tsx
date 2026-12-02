@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, ShoppingBag } from "lucide-react";
 
 const WHATSAPP_NUMBER = "919167636653";
 const WHATSAPP_MESSAGE = "Hi! I'd like to book a consultation with Kitchen Pulse.";
@@ -161,6 +161,63 @@ export default function Navbar() {
         }
         .kp-cta-btn:hover { background: #ea580c; border-color: #ea580c; color: #fff; }
 
+        /* Secondary shop CTA — outline, never the filled orange of consultation */
+        .kp-shop-btn {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          margin-left: 12px;
+          min-height: 40px;
+          padding: 0 16px;
+          background: transparent;
+          border: 1px solid rgba(255,255,255,0.22);
+          color: #f2efe9;
+          font-family: 'DM Sans', sans-serif;
+          font-size: 11px; font-weight: 500;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+          text-decoration: none;
+          transition: border-color 0.2s, color 0.2s, background 0.2s;
+        }
+        .kp-shop-btn:hover {
+          border-color: rgba(249,115,22,0.7);
+          color: #f97316;
+          background: rgba(249,115,22,0.08);
+        }
+        .kp-shop-icon {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          min-width: 44px; min-height: 44px;
+          width: 44px; height: 44px;
+          border: 1px solid rgba(255,255,255,0.18);
+          background: #0f0e0d;
+          color: #f2efe9;
+          text-decoration: none;
+          transition: border-color 0.2s, color 0.2s;
+        }
+        .kp-shop-icon:hover { border-color: rgba(249,115,22,0.5); color: #f97316; }
+        .kp-mobile-shop {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          margin-top: 4px;
+          min-height: 48px;
+          padding: 14px;
+          background: transparent;
+          border: 1px solid rgba(255,255,255,0.22);
+          color: #f2efe9;
+          font-family: 'DM Sans', sans-serif;
+          font-size: 11px; font-weight: 500;
+          letter-spacing: 0.16em;
+          text-transform: uppercase;
+          text-decoration: none;
+          transition: border-color 0.25s, color 0.25s;
+        }
+        .kp-mobile-shop:hover { border-color: rgba(249,115,22,0.7); color: #f97316; }
+
         /* ── Mobile links ── */
         .kp-mobile-link {
           display: flex;
@@ -283,7 +340,7 @@ export default function Navbar() {
               Catalogue
             </Link>
 
-            {NAV_LINKS.slice(2).map((link) => (
+            {NAV_LINKS.slice(2).filter((link) => link.href !== "/shop").map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -293,7 +350,12 @@ export default function Navbar() {
               </Link>
             ))}
 
-            {/* Orange CTA → WhatsApp */}
+            <Link href="/shop" className="kp-shop-btn">
+              <ShoppingBag size={14} aria-hidden="true" />
+              <span>Shop equipment</span>
+            </Link>
+
+            {/* Orange CTA → WhatsApp — remains the primary action */}
             <a
               href={WHATSAPP_URL}
               target="_blank"
@@ -305,15 +367,20 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile toggle */}
-          <button
-            className="md:hidden flex items-center justify-center min-w-[44px] min-h-[44px] w-11 h-11 border border-white/15 bg-[#0f0e0d] text-[#b0aaa2] hover:border-orange-500/40 hover:text-orange-500 transition-all duration-200"
-            onClick={toggleMobileMenu}
-            aria-label="Toggle navigation menu"
-            aria-expanded={isOpen}
-          >
-            {isOpen ? <X size={17} /> : <Menu size={17} />}
-          </button>
+          {/* Mobile: compact shop icon + menu toggle */}
+          <div className="md:hidden flex items-center gap-2">
+            <Link href="/shop" className="kp-shop-icon" aria-label="Shop equipment">
+              <ShoppingBag size={17} />
+            </Link>
+            <button
+              className="flex items-center justify-center min-w-[44px] min-h-[44px] w-11 h-11 border border-white/15 bg-[#0f0e0d] text-[#b0aaa2] hover:border-orange-500/40 hover:text-orange-500 transition-all duration-200"
+              onClick={toggleMobileMenu}
+              aria-label="Toggle navigation menu"
+              aria-expanded={isOpen}
+            >
+              {isOpen ? <X size={17} /> : <Menu size={17} />}
+            </button>
+          </div>
         </div>
 
         {/* Mobile menu */}
@@ -359,6 +426,7 @@ export default function Navbar() {
                 )}
               </div>
 
+              <Link href="/shop" className="kp-mobile-link" onClick={closeMobileMenu}>Shop</Link>
               <Link href="/catalogue" className="kp-mobile-link" onClick={closeMobileMenu}>Catalogue</Link>
               <Link href="/guides" className="kp-mobile-link" onClick={closeMobileMenu}>Guides</Link>
               <Link href="/testimonials" className="kp-mobile-link" onClick={closeMobileMenu}>Testimonials</Link>
@@ -366,7 +434,12 @@ export default function Navbar() {
 
               <div className="h-px bg-white/[0.08] my-2" />
 
-              {/* Mobile CTA → WhatsApp */}
+              <Link href="/shop" className="kp-mobile-shop" onClick={closeMobileMenu}>
+                <ShoppingBag size={14} aria-hidden="true" />
+                Shop equipment
+              </Link>
+
+              {/* Mobile CTA → WhatsApp — remains the primary action */}
               <a
                 href={WHATSAPP_URL}
                 target="_blank"
