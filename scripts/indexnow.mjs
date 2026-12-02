@@ -42,7 +42,10 @@ for (let i = 0; i < urls.length; i += 10000) {
   const batch = urls.slice(i, i + 10000);
   const res = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
-    headers: { "Content-Type": "application/json; charset=utf-8" },
+    headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "User-Agent": "KitchenPulse-IndexNow/1.0",
+    },
     body: JSON.stringify({ host: HOST, key, keyLocation: `${BASE}/${keyFile}`, urlList: batch }),
   });
   console.log(`Batch ${i / 10000 + 1}: HTTP ${res.status} (${batch.length} URLs)`);
