@@ -7,6 +7,7 @@ import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, clearCart } from "@/lib/shop/cart";
 import { inr } from "@/lib/shop/format";
 import { GSTIN_RE, type Address } from "@/lib/shop/order";
+import { SHIPS_ON_ORDER_NOTE } from "@/lib/shop/config";
 import { inputClass } from "./styles";
 
 const emptyAddr: Address = { line1: "", line2: "", city: "", state: "", pincode: "" };
@@ -40,7 +41,7 @@ export default function CheckoutForm() {
   if (!items.length)
     return (
       <p className="text-[#b0aaa2]">
-        Your cart is empty. <Link href="/shop" className="text-orange-500">Browse the shop →</Link>
+        Your cart is empty. <Link href="/shop" className="text-orange-500">Browse The Pulse Pantry →</Link>
       </p>
     );
   const t = cartTotals(items);
@@ -114,6 +115,9 @@ export default function CheckoutForm() {
         <div className="mt-1 flex justify-between"><span className="text-[#8c8680]">GST</span><span>{inr(t.gst)}</span></div>
         <div className="mt-1 flex justify-between"><span className="text-[#8c8680]">Logistics</span><span>Confirmed on call</span></div>
         <div className="mt-3 flex justify-between border-t border-white/10 pt-3 text-base font-semibold"><span>Total</span><span>{inr(t.total)}</span></div>
+        {items.some((i) => i.shipsOnOrder) && (
+          <p className="mt-3 text-xs text-[#8c8680]">{SHIPS_ON_ORDER_NOTE}</p>
+        )}
         <p className="mt-3 text-xs text-[#8c8680]">Pay by bank transfer. Bank details are shown after you place the order. Nothing is charged online.</p>
         {err && <p className="mt-3 text-xs text-red-400">{err}</p>}
         <button

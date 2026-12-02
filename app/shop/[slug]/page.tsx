@@ -43,7 +43,7 @@ export default async function ProductPage({ params }: Props) {
           lowPrice: Math.min(...p.variants.map((v) => v.price)),
           highPrice: Math.max(...p.variants.map((v) => v.price)),
           offerCount: p.variants.length,
-          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/BackOrder",
         }
       : {
           "@type": "Offer",
@@ -56,7 +56,7 @@ export default async function ProductPage({ params }: Props) {
             priceCurrency: "INR",
             valueAddedTaxIncluded: false,
           },
-          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/BackOrder",
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@type": "Organization", name: "Kitchen Pulse" },
         };
@@ -76,7 +76,7 @@ export default async function ProductPage({ params }: Props) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Shop", item: `${SITE}/shop` },
+      { "@type": "ListItem", position: 1, name: "The Pulse Pantry", item: `${SITE}/shop` },
       ...trail.map((t, i) => ({ "@type": "ListItem", position: i + 2, name: t.name, item: `${SITE}/shop/category/${t.slug}` })),
       { "@type": "ListItem", position: trail.length + 2, name: p.name, item: `${SITE}/shop/${p.slug}` },
     ],
@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: Props) {
       <section className="mx-auto max-w-7xl px-6 pb-16 pt-28 md:pt-32">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <nav className="text-xs text-[#8c8680]" aria-label="Breadcrumb">
-            <Link href="/shop" className="no-underline hover:text-orange-500">Shop</Link>
+            <Link href="/shop" className="no-underline hover:text-orange-500">The Pulse Pantry</Link>
             {trail.map((t) => (
               <span key={t.slug}>
                 {" / "}

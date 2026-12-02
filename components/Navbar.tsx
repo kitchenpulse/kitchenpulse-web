@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { Menu, X, ChevronDown, ShoppingBag } from "lucide-react";
 
@@ -11,7 +11,7 @@ const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/shop", label: "Shop" },
+  { href: "/shop", label: "The Pulse Pantry" },
   { href: "/guides", label: "Guides" },
   { href: "/testimonials", label: "Testimonials" },
   { href: "/contact", label: "Contact" },
@@ -28,12 +28,34 @@ const SERVICE_LINKS = [
   { href: "/MainSection#digital", label: "Digital & Growth" },
 ];
 
+const PANTRY_BAR_EVENT = "kp-pantry-bar";
+function pantryBarSubscribe(onChange: () => void) {
+  window.addEventListener("storage", onChange);
+  window.addEventListener(PANTRY_BAR_EVENT, onChange);
+  return () => {
+    window.removeEventListener("storage", onChange);
+    window.removeEventListener(PANTRY_BAR_EVENT, onChange);
+  };
+}
+function pantryBarShown() {
+  try {
+    return window.localStorage.getItem("kp_pantry_bar_dismissed") !== "1";
+  } catch {
+    return true;
+  }
+}
+function pantryBarServer() {
+  return true;
+}
+
 export default function Navbar() {
+
   const [isOpen, setIsOpen] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [servicesHover, setServicesHover] = useState(false);
   const [navVisible, setNavVisible] = useState(true);
+  const barOpen = useSyncExternalStore(pantryBarSubscribe, pantryBarShown, pantryBarServer);
 
   const lastScrollY = useRef(0);
   const ticking = useRef(false);
@@ -65,6 +87,15 @@ export default function Navbar() {
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const dismissBar = () => {
+    try {
+      window.localStorage.setItem("kp_pantry_bar_dismissed", "1");
+    } catch {
+      /* ignore */
+    }
+    window.dispatchEvent(new Event("kp-pantry-bar"));
+  };
 
   const toggleMobileMenu = () => setIsOpen((prev) => !prev);
   const closeMobileMenu = () => {
@@ -161,43 +192,63 @@ export default function Navbar() {
         }
         .kp-cta-btn:hover { background: #ea580c; border-color: #ea580c; color: #fff; }
 
-        /* Secondary shop CTA — outline, never the filled orange of consultation */
+        /* Pulse Pantry CTA — cream fill + dark text, contrast against the dark bar.
+           Consultation stays the rightmost solid orange primary. */
         .kp-shop-btn {
           display: inline-flex;
           align-items: center;
           justify-content: center;
           gap: 8px;
+          position: relative;
           margin-left: 12px;
           min-height: 40px;
-          padding: 0 16px;
-          background: transparent;
-          border: 1px solid rgba(255,255,255,0.22);
-          color: #f2efe9;
-          font-family: 'DM Sans', sans-serif;
-          font-size: 11px; font-weight: 500;
-          letter-spacing: 0.14em;
-          text-transform: uppercase;
+          padding: 0 14px 0 12px;
+          background: #f2efe9;
+          border: 1px solid #f2efe9;
+          color: #171614;
+          font-family: 'Playfair Display', Georgia, serif;
+          font-size: 15px; font-weight: 700;
+          letter-spacing: 0;
+          text-transform: none;
           text-decoration: none;
-          transition: border-color 0.2s, color 0.2s, background 0.2s;
+          transition: background 0.2s, border-color 0.2s, color 0.2s;
         }
-        .kp-shop-btn:hover {
-          border-color: rgba(249,115,22,0.7);
-          color: #f97316;
-          background: rgba(249,115,22,0.08);
+        .kp-shop-btn:hover { background: #fff; border-color: #fff; color: #171614; }
+        .kp-shop-btn em { font-style: italic; font-weight: 700; }
+        .kp-new-badge {
+          display: inline-flex;
+          align-items: center;
+          padding: 2px 5px;
+          background: #0f766e;
+          color: #fff;
+          font-family: 'DM Sans', sans-serif;
+          font-size: 8px; font-weight: 600;
+          letter-spacing: 0.1em;
+          text-transform: uppercase;
+          line-height: 1.2;
         }
         .kp-shop-icon {
           display: inline-flex;
           align-items: center;
           justify-content: center;
+          position: relative;
           min-width: 44px; min-height: 44px;
           width: 44px; height: 44px;
-          border: 1px solid rgba(255,255,255,0.18);
-          background: #0f0e0d;
-          color: #f2efe9;
+          border: 1px solid #f2efe9;
+          background: #f2efe9;
+          color: #171614;
           text-decoration: none;
-          transition: border-color 0.2s, color 0.2s;
+          transition: background 0.2s, color 0.2s;
         }
-        .kp-shop-icon:hover { border-color: rgba(249,115,22,0.5); color: #f97316; }
+        .kp-shop-icon:hover { background: #fff; color: #171614; }
+        .kp-shop-dot {
+          position: absolute;
+          top: 5px; right: 5px;
+          width: 8px; height: 8px;
+          background: #0f766e;
+          border: 2px solid #f2efe9;
+          border-radius: 50%;
+        }
         .kp-mobile-shop {
           display: flex;
           align-items: center;
@@ -206,17 +257,54 @@ export default function Navbar() {
           margin-top: 4px;
           min-height: 48px;
           padding: 14px;
-          background: transparent;
-          border: 1px solid rgba(255,255,255,0.22);
-          color: #f2efe9;
-          font-family: 'DM Sans', sans-serif;
-          font-size: 11px; font-weight: 500;
-          letter-spacing: 0.16em;
-          text-transform: uppercase;
+          background: #f2efe9;
+          border: 1px solid #f2efe9;
+          color: #171614;
+          font-family: 'Playfair Display', Georgia, serif;
+          font-size: 18px; font-weight: 700;
+          letter-spacing: 0;
+          text-transform: none;
           text-decoration: none;
-          transition: border-color 0.25s, color 0.25s;
+          transition: background 0.25s;
         }
-        .kp-mobile-shop:hover { border-color: rgba(249,115,22,0.7); color: #f97316; }
+        .kp-mobile-shop:hover { background: #fff; color: #171614; }
+        .kp-mobile-shop em { font-style: italic; font-weight: 700; }
+        .kp-announce {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position: relative;
+          min-height: 36px;
+          padding: 6px 40px 6px 16px;
+          background: #f2efe9;
+          color: #171614;
+          font-family: 'DM Sans', sans-serif;
+          font-size: 12px;
+          line-height: 1.35;
+          text-align: center;
+        }
+        .kp-announce a {
+          color: #171614;
+          text-decoration: none;
+          font-weight: 500;
+        }
+        .kp-announce a:hover { text-decoration: underline; }
+        .kp-announce-dismiss {
+          position: absolute;
+          right: 4px; top: 50%;
+          transform: translateY(-50%);
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 32px; height: 32px;
+          border: 0;
+          background: transparent;
+          color: #171614;
+          cursor: pointer;
+          font-size: 18px;
+          line-height: 1;
+        }
+        .kp-announce-dismiss:hover { color: #0f766e; }
 
         /* ── Mobile links ── */
         .kp-mobile-link {
@@ -271,6 +359,22 @@ export default function Navbar() {
         }`}
         aria-label="Main navigation"
       >
+        {barOpen && (
+          <div className="kp-announce" role="region" aria-label="The Pulse Pantry announcement">
+            <Link href="/shop" onClick={closeMobileMenu}>
+              <span className="hidden sm:inline">The Pulse Pantry is live – shop commercial kitchen equipment &amp; smallwares</span>
+              <span className="sm:hidden">The Pulse Pantry is live – shop equipment &amp; smallwares</span>
+            </Link>
+            <button
+              type="button"
+              className="kp-announce-dismiss"
+              aria-label="Dismiss announcement"
+              onClick={dismissBar}
+            >
+              ×
+            </button>
+          </div>
+        )}
         <div className="flex items-center justify-between px-5 sm:px-12 lg:px-20 h-16">
 
           {/* Logo */}
@@ -350,9 +454,11 @@ export default function Navbar() {
               </Link>
             ))}
 
-            <Link href="/shop" className="kp-shop-btn">
+            <Link href="/shop" className="kp-shop-btn" aria-label="Shop The Pulse Pantry">
               <ShoppingBag size={14} aria-hidden="true" />
-              <span>Shop equipment</span>
+              <span className="hidden xl:inline">The Pulse <em>Pantry</em></span>
+              <span className="xl:hidden">Pulse <em>Pantry</em></span>
+              <span className="kp-new-badge">New</span>
             </Link>
 
             {/* Orange CTA → WhatsApp — remains the primary action */}
@@ -369,8 +475,9 @@ export default function Navbar() {
 
           {/* Mobile: compact shop icon + menu toggle */}
           <div className="md:hidden flex items-center gap-2">
-            <Link href="/shop" className="kp-shop-icon" aria-label="Shop equipment">
+            <Link href="/shop" className="kp-shop-icon" aria-label="Shop The Pulse Pantry">
               <ShoppingBag size={17} />
+              <span className="kp-shop-dot" />
             </Link>
             <button
               className="flex items-center justify-center min-w-[44px] min-h-[44px] w-11 h-11 border border-white/15 bg-[#0f0e0d] text-[#b0aaa2] hover:border-orange-500/40 hover:text-orange-500 transition-all duration-200"
@@ -426,7 +533,7 @@ export default function Navbar() {
                 )}
               </div>
 
-              <Link href="/shop" className="kp-mobile-link" onClick={closeMobileMenu}>Shop</Link>
+              <Link href="/shop" className="kp-mobile-link" onClick={closeMobileMenu}>The Pulse Pantry</Link>
               <Link href="/catalogue" className="kp-mobile-link" onClick={closeMobileMenu}>Catalogue</Link>
               <Link href="/guides" className="kp-mobile-link" onClick={closeMobileMenu}>Guides</Link>
               <Link href="/testimonials" className="kp-mobile-link" onClick={closeMobileMenu}>Testimonials</Link>
@@ -434,9 +541,10 @@ export default function Navbar() {
 
               <div className="h-px bg-white/[0.08] my-2" />
 
-              <Link href="/shop" className="kp-mobile-shop" onClick={closeMobileMenu}>
+              <Link href="/shop" className="kp-mobile-shop" onClick={closeMobileMenu} aria-label="Shop The Pulse Pantry">
                 <ShoppingBag size={14} aria-hidden="true" />
-                Shop equipment
+                <span>The Pulse <em>Pantry</em></span>
+                <span className="kp-new-badge">New</span>
               </Link>
 
               {/* Mobile CTA → WhatsApp — remains the primary action */}
@@ -456,7 +564,7 @@ export default function Navbar() {
       </nav>
 
       {/* Spacer — prevents content from sitting under the fixed nav */}
-      <div className="h-16" />
+      <div style={{ height: barOpen ? 100 : 64 }} />
     </div>
   );
 }

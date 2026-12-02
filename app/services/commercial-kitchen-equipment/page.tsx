@@ -276,7 +276,7 @@ export default function CommercialKitchenEquipmentPage() {
             href="/shop"
             className="text-orange-500 underline-offset-2 hover:underline"
           >
-            Shop equipment
+            Shop The Pulse Pantry
           </Link>{" "}
           online with prices, or ask us to specify a full line as part of a fit-out.
         </p>

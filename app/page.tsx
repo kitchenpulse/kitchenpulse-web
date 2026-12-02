@@ -39,8 +39,8 @@ export default function Home() {
   return (
     <main className="w-full">
       <HeroSection />
-      <ServicesSection />
       <HomeShopStrip />
+      <ServicesSection />
       <WhyChooseSection />
       <HomeExplore />
     </main>

@@ -14,8 +14,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const c = getCategory(slug);
   if (!c) return {};
   return {
-    title: `Buy ${c.name} Online`,
-    description: `Shop ${c.count} ${c.name.toLowerCase()} products online from Kitchen Pulse. GST invoice, pan-India delivery, team support for HoReCa and cloud kitchens.`,
+    title: `${c.name} — The Pulse Pantry`,
+    description: `Shop ${c.count} ${c.name.toLowerCase()} products online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery, team support for HoReCa and cloud kitchens.`,
     alternates: { canonical: `/shop/category/${c.slug}` },
   };
 }
@@ -31,7 +31,7 @@ export default async function CategoryPage({ params, searchParams }: Props) {
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]" style={{ fontFamily: "'DM Sans', sans-serif" }}>
       <section className="mx-auto max-w-7xl px-6 pb-16 pt-28 md:pt-32">
         <nav className="mb-4 text-xs text-[#8c8680]" aria-label="Breadcrumb">
-          <Link href="/shop" className="no-underline hover:text-orange-500">Shop</Link>
+          <Link href="/shop" className="no-underline hover:text-orange-500">The Pulse Pantry</Link>
           {trail.map((t) => (
             <span key={t.slug}>
               {" / "}

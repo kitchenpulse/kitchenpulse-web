@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getProduct } from "@/lib/shop/data";
-import { BANK_DETAILS, ORDER_CONFIRM_TEXT, ORDER_EMAIL_TO } from "@/lib/shop/config";
+import { BANK_DETAILS, ORDER_CONFIRM_TEXT, ORDER_EMAIL_TO, STORE_FROM_EMAIL } from "@/lib/shop/config";
 import { GSTIN_RE, addressText, type Address, type OrderLine, type OrderRequest, type OrderResult } from "@/lib/shop/order";
 
 export const runtime = "nodejs";
@@ -41,7 +41,7 @@ async function sendEmail(order: OrderResult): Promise<{ ok: boolean; emailId?: s
         `<tr><td>${esc(l.name)}${l.variantName ? ` (${esc(l.variantName)})` : ""}<br><small>${esc(l.sku ?? "")} · https://kitchenpulse.in/shop/${l.slug}</small></td><td>${l.qty}</td><td>${inr(l.price)}</td><td>${l.gstRate}%</td><td>${inr(l.lineTotal)}</td></tr>`,
     )
     .join("");
-  const html = `<h2>New shop order ${order.orderId}</h2>
+  const html = `<h2>New Pulse Pantry order ${order.orderId}</h2>
 <p><b>${esc(c.name)}</b>${c.company ? ` — ${esc(c.company)}` : ""}<br>Phone: ${esc(c.phone)}<br>Email: ${esc(c.email)}<br>GSTIN: ${esc(c.gstin || "-")}</p>
 <p><b>Billing:</b> ${esc(addressText(c.billing))}<br><b>Shipping:</b> ${esc(addressText(c.shipping))}</p>
 <p><b>Notes:</b> ${esc(c.notes || "-")}</p>
@@ -54,7 +54,7 @@ async function sendEmail(order: OrderResult): Promise<{ ok: boolean; emailId?: s
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({
-        from: process.env.ORDER_FROM_EMAIL || "Kitchen Pulse Shop <onboarding@resend.dev>",
+        from: process.env.ORDER_FROM_EMAIL || STORE_FROM_EMAIL,
         to,
         reply_to: c.email,
         subject,
@@ -62,7 +62,7 @@ async function sendEmail(order: OrderResult): Promise<{ ok: boolean; emailId?: s
       }),
     });
   try {
-    const res = await send([ORDER_EMAIL_TO], `New order ${order.orderId} — ${c.name}${c.company ? ` (${c.company})` : ""} — ${inr(order.total)}`, html);
+    const res = await send([ORDER_EMAIL_TO], `New Pulse Pantry order ${order.orderId} — ${c.name}${c.company ? ` (${c.company})` : ""} — ${inr(order.total)}`, html);
     const body = await res.text();
     if (!res.ok) {
       console.error("Resend error", res.status, body);
@@ -73,7 +73,7 @@ async function sendEmail(order: OrderResult): Promise<{ ok: boolean; emailId?: s
     // No customer copy until ORDER_FROM_EMAIL is set to a verified domain.
     // Until then, mail is sent only to info@kitchenpulse.in from onboarding@resend.dev.
     if (process.env.ORDER_FROM_EMAIL) {
-      await send([c.email], `Your Kitchen Pulse order ${order.orderId}`, html).catch(() => undefined);
+      await send([c.email], `Your Pulse Pantry order ${order.orderId}`, html).catch(() => undefined);
     }
     return { ok: true as const, emailId };
   } catch (e) {

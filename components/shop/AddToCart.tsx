@@ -6,6 +6,7 @@ import { addToCart } from "@/lib/shop/cart";
 import { inr, withGst } from "@/lib/shop/format";
 import type { ShopVariant } from "@/lib/shop/types";
 import { inputClass } from "./styles";
+import { SHIPS_ON_ORDER_NOTE } from "@/lib/shop/config";
 
 type Props = {
   slug: string;
@@ -62,7 +63,6 @@ export default function AddToCart(props: Props) {
         </label>
         <button
           type="button"
-          disabled={!props.inStock}
           onClick={() => {
             addToCart({
               slug: props.slug,
@@ -73,12 +73,13 @@ export default function AddToCart(props: Props) {
               price,
               gstRate: props.gstRate,
               qty,
+              shipsOnOrder: !props.inStock,
             });
             setAdded(true);
           }}
-          className="min-h-[44px] rounded-sm bg-orange-500 px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-white hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-50"
+          className="min-h-[44px] rounded-sm bg-orange-500 px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-white hover:bg-orange-600"
         >
-          {props.inStock ? "Add to cart" : "Out of stock"}
+          Add to cart
         </button>
         {added && (
           <Link href="/shop/cart" className="text-sm text-orange-500">
@@ -86,6 +87,9 @@ export default function AddToCart(props: Props) {
           </Link>
         )}
       </div>
+      {!props.inStock && (
+        <p className="text-sm text-[#b0aaa2]">{SHIPS_ON_ORDER_NOTE}</p>
+      )}
     </div>
   );
 }

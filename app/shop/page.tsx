@@ -3,14 +3,19 @@ import Link from "next/link";
 import ShopListing from "@/components/shop/ShopListing";
 import { topCategories } from "@/lib/shop/data";
 import type { ShopQuery } from "@/lib/shop/data";
-import { playfair } from "@/components/shop/styles";
 import CartLink from "@/components/shop/CartLink";
+import { PulsePantryMark, PulsePantrySubline } from "@/components/shop/PulsePantryMark";
+import { STORE_META_DESCRIPTION, STORE_META_TITLE } from "@/lib/shop/config";
 
 export const metadata: Metadata = {
-  title: "Shop Commercial Kitchen Equipment & Hospitality Supplies Online",
-  description:
-    "Buy commercial kitchen equipment, refrigeration, smallwares, tableware, packaging and hotel supplies online from Kitchen Pulse. GST invoice, pan-India delivery.",
+  title: { absolute: STORE_META_TITLE },
+  description: STORE_META_DESCRIPTION,
   alternates: { canonical: "/shop" },
+  openGraph: {
+    title: STORE_META_TITLE,
+    description: STORE_META_DESCRIPTION,
+    url: "https://kitchenpulse.in/shop",
+  },
 };
 
 export default async function ShopPage({
@@ -25,10 +30,11 @@ export default async function ShopPage({
       <section className="mx-auto max-w-7xl px-6 pb-16 pt-28 md:pt-32">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="mb-3 text-xs font-medium uppercase tracking-[0.18em] text-orange-500">Kitchen Pulse Shop</p>
-            <h1 className="text-4xl font-black leading-tight tracking-tight md:text-5xl" style={playfair}>
-              Equipment &amp; supplies for commercial kitchens
-            </h1>
+            <PulsePantryMark
+              as="h1"
+              className="text-[clamp(40px,6vw,68px)] font-black leading-[1.05] tracking-tight text-[#f2efe9]"
+            />
+            <PulsePantrySubline className="mt-3 text-[15px] font-medium tracking-wide text-[#d7d0c7]" />
             <p className="mt-4 max-w-2xl text-[#b0aaa2]">
               Order online with a GST invoice. Pay by bank transfer after checkout. Our team will call you to
               confirm the order and logistics cost.

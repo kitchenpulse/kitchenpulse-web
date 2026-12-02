@@ -121,6 +121,23 @@ const HeroSection: React.FC = () => {
           </Link>
         </div>
 
+        {/* Secondary store chip — visible above the fold, not a primary CTA */}
+        <Link
+          href="/shop"
+          className={`inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/20 bg-[#f2efe9]/95 px-3.5 py-2 text-[13px] leading-snug text-[#171614] no-underline shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-all duration-700 ease-out delay-[480ms] hover:bg-white mb-20 md:mb-0 ${
+            visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+          }`}
+          style={{ fontFamily: "'DM Sans', sans-serif" }}
+        >
+          <span className="inline-flex shrink-0 items-center rounded-full bg-[#0f766e] px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-white">
+            New
+          </span>
+          <span className="min-w-0">
+            The Pulse Pantry – shop 3,800+ equipment &amp; smallwares
+            <span aria-hidden="true"> →</span>
+          </span>
+        </Link>
+
       </div>
 
       <style>{`

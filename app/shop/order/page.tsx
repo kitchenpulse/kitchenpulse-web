@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import OrderConfirmation from "@/components/shop/OrderConfirmation";
 
-export const metadata: Metadata = { title: "Order confirmation", robots: { index: false, follow: false } };
+export const metadata: Metadata = { title: "Order confirmation — The Pulse Pantry", robots: { index: false, follow: false } };
 
 export default function OrderPage() {
   return (

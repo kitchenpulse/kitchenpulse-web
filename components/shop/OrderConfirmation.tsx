@@ -29,7 +29,7 @@ export default function OrderConfirmation() {
   if (!order)
     return (
       <p className="text-[#b0aaa2]">
-        We couldn&apos;t find this order on this device. <Link href="/shop" className="text-orange-500">Back to the shop</Link>
+        We couldn&apos;t find this order on this device. <Link href="/shop" className="text-orange-500">Back to The Pulse Pantry</Link>
       </p>
     );
   const waText = [
@@ -52,7 +52,7 @@ export default function OrderConfirmation() {
   return (
     <div className="space-y-8">
       <div>
-        <p className="text-xs uppercase tracking-[0.18em] text-orange-500">Order received</p>
+        <p className="text-xs uppercase tracking-[0.18em] text-orange-500">The Pulse Pantry — Order received</p>
         <h1 className="mt-2 text-3xl font-black md:text-4xl" style={playfair}>Thank you, {order.customer.name}</h1>
         <p className="mt-3 text-lg">Order ID: <strong className="text-orange-500">{order.orderId}</strong></p>
         <p className="mt-2 text-[#b0aaa2]">{ORDER_CONFIRM_TEXT}</p>

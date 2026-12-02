@@ -21,7 +21,7 @@ export default function ProductCard({ p }: { p: ShopProduct }) {
         ) : null}
         {!p.inStock && (
           <span className="absolute left-2 top-2 rounded-sm bg-black/80 px-2 py-0.5 text-[11px] text-white">
-            Out of stock
+            Ships on order
           </span>
         )}
       </div>

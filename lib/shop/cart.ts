@@ -10,6 +10,7 @@ export type CartItem = {
   price: number; // excl. GST, per unit
   gstRate: number;
   qty: number;
+  shipsOnOrder?: boolean;
 };
 
 const KEY = "kp_cart_v1";

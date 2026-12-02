@@ -5,6 +5,7 @@ import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, setQty } from "@/lib/shop/cart";
 import { inr } from "@/lib/shop/format";
 import { inputClass } from "./styles";
+import { SHIPS_ON_ORDER_NOTE } from "@/lib/shop/config";
 
 export default function CartView() {
   const { items, ready } = useCart();
@@ -12,7 +13,7 @@ export default function CartView() {
   if (!items.length)
     return (
       <p className="text-[#b0aaa2]">
-        Your cart is empty. <Link href="/shop" className="text-orange-500">Browse the shop →</Link>
+        Your cart is empty. <Link href="/shop" className="text-orange-500">Browse The Pulse Pantry →</Link>
       </p>
     );
   const t = cartTotals(items);
@@ -30,6 +31,7 @@ export default function CartView() {
                 {i.name}
               </Link>
               {i.variantName && <p className="text-xs text-[#8c8680]">{i.variantName}</p>}
+              {i.shipsOnOrder && <p className="text-xs text-[#8c8680]">{SHIPS_ON_ORDER_NOTE}</p>}
               <p className="text-xs text-[#8c8680]">{inr(i.price)} each + {i.gstRate}% GST</p>
               <div className="mt-2 flex items-center gap-3">
                 <input

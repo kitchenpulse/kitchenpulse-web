@@ -263,7 +263,7 @@ export default function KitchenHvacPage() {
             href="/shop"
             className="text-orange-500 underline-offset-2 hover:underline"
           >
-            Browse the store
+            Browse The Pulse Pantry
           </Link>
           .
         </p>

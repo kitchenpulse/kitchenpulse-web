@@ -111,7 +111,7 @@ const Footer = () => {
                 Locations
               </Link>
               <Link href="/shop" className="no-underline hover:text-orange-500">
-                Shop
+                The Pulse Pantry
               </Link>
               <Link href="/catalogue" className="no-underline hover:text-orange-500">
                 Catalogue
