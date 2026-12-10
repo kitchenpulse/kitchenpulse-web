@@ -89,6 +89,8 @@ export const SHOP_TOP_BRANDS = [
   "Spar",
   "Voltas",
   "Arcoroc",
+  "Polair Opus",
+  "Radax",
 ] as const;
 
 /** Official brand marks for the storefront strip and brand pages. See public/brands/SOURCES.md. */
@@ -105,6 +107,8 @@ export const SHOP_BRAND_LOGOS: Record<(typeof SHOP_TOP_BRANDS)[number], string> 
   Spar: "/brands/spar.png",
   Voltas: "/brands/voltas.png",
   Arcoroc: "/brands/arcoroc.png",
+  "Polair Opus": "/brands/polair-opus.png",
+  Radax: "/brands/radax.png",
 };
 
 export function brandLogoSrc(name: string) {

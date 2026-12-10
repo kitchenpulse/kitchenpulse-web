@@ -130,7 +130,7 @@ export default async function ProductPage({ params }: Props) {
             )}
             <div className="mt-6">
               {quoteOnly ? (
-                <FabricatedQuote message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)} />
+                <FabricatedQuote message={productQuoteMessage(p.name, `${SITE}/shop/${p.slug}`)} note={p.quoteNote} />
               ) : (
                 <AddToCart
                   slug={p.slug}
