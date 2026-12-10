@@ -4,16 +4,19 @@ import { FABRICATED_COPY, FABRICATED_SIZE_NOTE, shopQuoteWhatsAppUrl } from "@/l
 export default function FabricatedQuote({
   message,
   compact = false,
+  note,
 }: {
   message: string;
   compact?: boolean;
+  note?: string;
 }) {
+  const sizeNote = note ?? FABRICATED_SIZE_NOTE;
   const wa = shopQuoteWhatsAppUrl(message);
   if (compact) {
     return (
       <div className="mt-auto pt-2">
         <p className="text-base font-semibold text-[#171614]">{FABRICATED_COPY}</p>
-        <p className="text-[11px] text-[#6e6860]">{FABRICATED_SIZE_NOTE}</p>
+        <p className="text-[11px] text-[#6e6860]">{sizeNote}</p>
         <a
           href={wa}
           target="_blank"
@@ -30,7 +33,7 @@ export default function FabricatedQuote({
     <div className="space-y-4">
       <div>
         <p className="text-3xl font-semibold text-[#171614]">{FABRICATED_COPY}</p>
-        <p className="mt-1 text-sm text-[#8c8680]">{FABRICATED_SIZE_NOTE}</p>
+        <p className="mt-1 text-sm text-[#8c8680]">{sizeNote}</p>
       </div>
       <a
         href={wa}

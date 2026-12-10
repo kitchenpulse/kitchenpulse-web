@@ -25,7 +25,7 @@ export const STORE_META_DESCRIPTION =
   "Buy commercial kitchen equipment, refrigeration, cookware, smallwares, tableware, packaging and hotel supplies online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery.";
 export const STORE_FROM_EMAIL = "The Pulse Pantry by Kitchen Pulse <onboarding@resend.dev>";
 
-export const STORE_PRODUCT_COUNT = 3511;
+export const STORE_PRODUCT_COUNT = 3542;
 export const STORE_PRODUCT_COUNT_LABEL = "3,500+";
 export const SHIPS_ON_ORDER_NOTE = "Ships on order, dispatch time confirmed on call";
 /** Shown on fabricated / made-to-order products that have no listed price. */

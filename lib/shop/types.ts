@@ -23,6 +23,8 @@ export type ShopProduct = {
   inStock: boolean;
   /** Made-to-order fabrication: no price, no add-to-cart, ping us for a quote. */
   quoteOnly?: boolean;
+  /** Optional line shown under "Ping us for the price" (replaces the made-to-order size note). */
+  quoteNote?: string;
   images: string[];
   short: string;
   descriptionHtml: string;

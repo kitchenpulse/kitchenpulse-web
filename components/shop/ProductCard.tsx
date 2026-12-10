@@ -41,7 +41,7 @@ export default function ProductCard({ p }: { p: ShopProduct }) {
           </h3>
         </Link>
         {isQuoteOnly(p) ? (
-          <FabricatedQuote message={productQuoteMessage(p.name, `https://kitchenpulse.in/shop/${p.slug}`)} compact />
+          <FabricatedQuote message={productQuoteMessage(p.name, `https://kitchenpulse.in/shop/${p.slug}`)} note={p.quoteNote} compact />
         ) : (
           <>
             <div className="mt-auto pt-2">

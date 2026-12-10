@@ -154,5 +154,122 @@
  },
  "tops-mixed-pickle-900-gm-pet-jar": {
   "primary": "pickles-chutneys"
+ },
+ "polair-opus-gn-700-2d-c-700-l-upright-chiller": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-700-2d-f-700-l-upright-freezer": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-1400-4d-c-1400-l-upright-chiller": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-1400-4d-f-1400-l-upright-freezer": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-700-fc-700-l-combo-chiller-freezer": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-1400-fc-1400-l-combo-chiller-freezer": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-gn-2d-c-2-door-undercounter-chiller": {
+  "primary": "undercounter-refrigerators"
+ },
+ "polair-opus-gn-3d-c-3-door-undercounter-chiller": {
+  "primary": "undercounter-refrigerators"
+ },
+ "polair-opus-gn-2d-f-2-door-undercounter-freezer": {
+  "primary": "undercounter-freezer"
+ },
+ "polair-opus-gn-3d-f-3-door-undercounter-freezer": {
+  "primary": "undercounter-freezer"
+ },
+ "polair-opus-gn-2d-pc-2-door-preparation-counter": {
+  "primary": "refrigerated-prep-tables",
+  "also": [
+   "undercounter-refrigerators"
+  ]
+ },
+ "polair-opus-gn-3d-pc-3-door-preparation-counter": {
+  "primary": "refrigerated-prep-tables",
+  "also": [
+   "undercounter-refrigerators"
+  ]
+ },
+ "polair-opus-ak-50-c-500-l-upright-chiller-with-polymer-coat": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-ak-50-f-500-l-upright-freezer-with-polymer-coat": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-ak-100-c-1000-l-upright-chiller-with-polymer-coat": {
+  "primary": "reach-in-refrigerators-freezers"
+ },
+ "polair-opus-ak-2d-c-2-door-undercounter-chiller-with-polymer-coat-and-ss-top": {
+  "primary": "undercounter-refrigerators"
+ },
+ "polair-opus-ak-3d-c-3-door-undercounter-chiller-with-polymer-coat-and-ss-top": {
+  "primary": "undercounter-refrigerators"
+ },
+ "polair-opus-bb-2d-2-door-back-bar-cooler": {
+  "primary": "bar-beverage-refrigeration",
+  "also": [
+   "undercounter-refrigerators"
+  ]
+ },
+ "polair-opus-bb-3d-3-door-back-bar-cooler": {
+  "primary": "bar-beverage-refrigeration",
+  "also": [
+   "undercounter-refrigerators"
+  ]
+ },
+ "polair-opus-visi-200-200-l-visi-cooler": {
+  "primary": "visi-coolers",
+  "also": [
+   "bar-beverage-refrigeration"
+  ]
+ },
+ "polair-opus-visi-400-400-l-visi-cooler": {
+  "primary": "visi-coolers",
+  "also": [
+   "bar-beverage-refrigeration"
+  ]
+ },
+ "polair-opus-visi-1000-1000-l-visi-cooler": {
+  "primary": "visi-coolers",
+  "also": [
+   "bar-beverage-refrigeration"
+  ]
+ },
+ "polair-opus-fg-02-2-feet-flat-glass-pastry-display": {
+  "primary": "cake-pastry-display-cabinets"
+ },
+ "polair-opus-fg-03-3-feet-flat-glass-pastry-display": {
+  "primary": "cake-pastry-display-cabinets"
+ },
+ "polair-opus-fg-04-4-feet-flat-glass-pastry-display": {
+  "primary": "cake-pastry-display-cabinets"
+ },
+ "polair-opus-gn-5-bf-5-tray-blast-freezer": {
+  "primary": "blast-freezers"
+ },
+ "polair-opus-gn-7-bf-7-tray-blast-freezer": {
+  "primary": "blast-freezers"
+ },
+ "polair-opus-gn-10-bf-10-tray-blast-freezer": {
+  "primary": "blast-freezers"
+ },
+ "polair-opus-gn-15-bf-15-tray-blast-freezer": {
+  "primary": "blast-freezers"
+ },
+ "polair-opus-saladette-refrigerated-prep-counter": {
+  "primary": "refrigerated-prep-tables",
+  "also": [
+   "undercounter-refrigerators"
+  ]
+ },
+ "radax-speed-oven-cis-35": {
+  "primary": "high-speed-ovens"
  }
 }
