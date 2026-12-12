@@ -16,7 +16,7 @@ const hash = (s) => { let h = 2166136261; for (const ch of s) { h ^= ch.charCode
 const pick = (slug, salt, arr) => arr[hash(slug + "|" + salt) % arr.length];
 const inr = (n) => "₹" + Number(n).toLocaleString("en-IN");
 const list = (xs) => (xs.length <= 1 ? xs.join("") : xs.slice(0, -1).join(", ") + " and " + xs[xs.length - 1]);
-const clean = (v) => String(v ?? "").replace(/\s+/g, " ").replace(/\s*-\s*$/, "").replace(/Pizzases/g, "pizzas").replace(/\bHigh - Density\b/gi, "high-density").replace(/(\w) - (\w)/g, "$1-$2").trim();
+const clean = (v) => String(v ?? "").replace(/\s+/g, " ").replace(/\s*-\s*$/, "").replace(/Pizzases/g, "pizzas").replace(/Lbses/g, "lbs").replace(/^([\d.]+)\s*L, \1 ltrs$/i, "$1 L").replace(/\bHigh - Density\b/gi, "high-density").replace(/(\w) - (\w)/g, "$1-$2").trim();
 const lcFirst = (s) => (/^[A-Z][a-z]+\b/.test(s) && !/^[A-Z][a-z]*[A-Z]/.test(s) && /^(Single|Double|Two|Three|Four|One|Electric|Gas|Glass|Solid|Hinged|Sliding|Digital|Manual|Electronic|Mechanical|Touch|Stainless|Built|Dice|Cube|Gourmet|Half|Full|Flake|Nugget|Crescent|Top|Front|Automatic|Semi)\b/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
 const an = (w) => (/^[aeiou]/i.test(w) ? "an " : "a ");
 const EMPTY = /^(--?|n\/?a|na|nil|none|null|-|\.|0)$/i;
@@ -27,7 +27,7 @@ function facts(p) {
   const f = {
     series: specs.find((s) => /^series$/i.test(s.name))?.value,
     capacity: find(/^(capacity|capcity|gross volume|net volume|volume|gross capacity|storage capacity|capacity \/ configuration)$/i),
-    tank: find(/^(tank capacity|oil capacity|tank|bowl capacity|bowl volume|kneading capacity|vat size|boiler capacity|steam boiler capacity|coffee boiler capacity)$/i),
+    tank: find(/^(tank capacity|oil capacity|tank|bowl capacity|bowl volume|kneading capacity|vat size|boiler capacity|steam boiler capacity|coffee boiler capacity)$/i, /\d/),
     output: find(/(production capacity|ice production in 24|daily ice production|productivity|racks per hour|max racks per hour|dishes per hour|capacity per deck|meat capacity|processing capacity|^output|performance \(up to\)|output\/h|chilling yield|chilling capacity|toasting capacity|number of meals per day|capacity \(12)/i),
     trays: find(/^(trays|no of trays|tray capacity|gn pan capacity|rack capacity|tray \(600x400\)mm|number of positions & pitch|gn pans)$/i),
     bin: find(/^(bin capacity|bin storage|storage)$/i),
@@ -86,7 +86,7 @@ const TYPES = {
     T(/undercounter|under counter|drawer/, "undercounter refrigerator", "slides under a worktop so cold storage sits right at the cooking or prep station", ["restaurants", "cafes", "cloud kitchens", "hotel kitchens with tight lines"], ["keeping portioned proteins, dairy and sauces at the station", "saving floor space in compact kitchens", "acting as a worktop and a fridge at the same time"], "Measure the run under your counter, including leg height, before choosing a size."),
     T(/combo|chiller-freezer|chiller freezer/, "combination chiller-freezer", "puts chilled and frozen storage into one upright cabinet, so a small kitchen gets both from a single footprint", ["cafes", "cloud kitchens", "compact restaurant kitchens", "bakeries"], ["keeping daily chilled stock and frozen items side by side", "saving floor space where a separate freezer will not fit", "organised storage for small and mid-size menus"], "Keep clearance above and behind the cabinet, and allow space for the doors to swing open fully."),
     T(/freezer/, "upright freezer", "stores frozen stock in a tall cabinet with shelving, so it takes up little floor area", ["restaurants", "hotels", "cloud kitchens", "bakeries"], ["holding frozen meat, seafood and ready-to-fry products", "storing frozen dough, pastry and desserts", "organised frozen stock that is easy to rotate"], "Keep clearance above and behind the cabinet for the condensing unit to breathe."),
-    T(/./, "upright refrigerator", "gives tall, shelved chilled storage while using little floor area", ["restaurants", "hotels", "cloud kitchens", "cafes and bakeries"], ["storing dairy, vegetables, marinated meat and prepped components", "keeping daily stock organised by shelf", "back-of-house chilled storage next to the prep area"], "Keep clearance above and behind the cabinet, and allow space for the doors to swing open fully."),
+    T(/./, "upright refrigerator", "gives tall, shelved chilled storage while using little floor area", ["restaurants", "hotels", "cloud kitchens", "cafes", "bakeries"], ["storing dairy, vegetables, marinated meat and prepped components", "keeping daily stock organised by shelf", "back-of-house chilled storage next to the prep area"], "Keep clearance above and behind the cabinet, and allow space for the doors to swing open fully."),
   ],
   "Ice machines": [
     T(/water cooler|water dispenser|dispenser/, "commercial water cooler", "supplies chilled drinking water for staff and guests", ["offices and canteens", "restaurants", "hotels", "institutional kitchens"], ["chilled drinking water for staff areas and dining halls", "a steady supply of cold water during peak hours", "replacing bottled water in high-footfall spaces"], "Place it near a water line and a drain point if the model needs one."),
@@ -209,7 +209,7 @@ function specSentences(p, f, ty) {
   }
   if (f.decks) s.push("It has " + lcFirst(f.decks) + (f.deckSize ? ", each " + f.deckSize : "") + ".");
   else if (f.deckSize) s.push("The working area is " + f.deckSize + ".");
-  if (f.baskets) s.push("Basket set-up: " + lcFirst(f.baskets) + ".");
+  if (f.baskets) s.push(/^\d+$/.test(f.baskets) ? "It comes with " + f.baskets + (f.baskets === "1" ? " basket." : " baskets.") : "Basket set-up: " + lcFirst(f.baskets) + ".");
   if (f.groups) s.push("It is a " + f.groups.replace(/groups?/i, "").trim() + "-group machine.");
   if (f.iceShape) s.push("It makes " + lcFirst(f.iceShape) + " ice" + (f.bin ? ", with " + f.bin + " of bin storage" : "") + ".");
   else if (f.bin) s.push("Bin storage is " + f.bin + ".");
