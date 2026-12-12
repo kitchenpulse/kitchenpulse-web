@@ -30,7 +30,7 @@ function facts(p) {
     tank: find(/^(tank capacity|oil capacity|tank|bowl capacity|bowl volume|kneading capacity|vat size|boiler capacity|steam boiler capacity|coffee boiler capacity)$/i, /\d/),
     output: find(/(production capacity|ice production in 24|daily ice production|productivity|racks per hour|max racks per hour|dishes per hour|capacity per deck|meat capacity|processing capacity|^output|performance \(up to\)|output\/h|chilling yield|chilling capacity|toasting capacity|number of meals per day|capacity \(12)/i),
     trays: find(/^(trays|no of trays|tray capacity|gn pan capacity|rack capacity|tray \(600x400\)mm|number of positions & pitch|gn pans)$/i),
-    bin: find(/^(bin capacity|bin storage|storage)$/i),
+    bin: find(/^(bin capacity|bin storage|storage)$/i, /\d/),
     power: find(/^(power|power consumption|input power|electrical power max\.?|rated power|connected load|total power|total power load|electric power \(kw\)|total watts|watts?|wattage watt|standard watt|motor power|electrical load|max power required|compressor power|default installed power|power input)$/i, /\d/),
     voltage: find(/^(voltage|supply voltage|voltage \/ wattage|voltage \/ frequency|electricity|power supply|mains connection|electric rating|electrical supply|volt|electrical configurations|current \/ phase|phase|amps)$/i, /\d|phase|ph/i),
     fuel: find(/^(power type|power typw|power source|fuel type|power \(electric\/gas\)|heat system|heating system|operated by|electric)$/i),
@@ -224,7 +224,7 @@ function specSentences(p, f, ty) {
   else if (f.deckSize) s.push("The working area is " + f.deckSize + ".");
   if (f.baskets) s.push(/^\d+$/.test(f.baskets) ? "It comes with " + f.baskets + (f.baskets === "1" ? " basket." : " baskets.") : "Basket set-up: " + lcFirst(f.baskets) + ".");
   if (f.groups) s.push("It is a " + f.groups.replace(/groups?/i, "").trim() + "-group machine.");
-  if (f.iceShape) s.push("It makes " + lcFirst(f.iceShape) + " ice" + (f.bin ? ", with " + f.bin + " of bin storage" : "") + ".");
+  if (f.iceShape) s.push("It makes " + lcFirst(f.iceShape).replace(/^flakes$/i, "flake") + " ice" + (f.bin ? ", with " + f.bin + " of bin storage" : "") + ".");
   else if (f.bin) s.push("Bin storage is " + f.bin + ".");
   if (f.programs) s.push("It stores " + f.programs + " programmes.");
   if (f.filtration) s.push("Oil filtration: " + lcFirst(f.filtration) + ".");
