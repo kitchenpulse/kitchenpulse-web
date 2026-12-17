@@ -9,7 +9,7 @@ export const EQUIPMENT_TO_SHOP: Record<string, { slug: string; label: string }> 
   bakery: { slug: "bakery-dough-equipment", label: "bakery equipment" },
   holding: { slug: "display-heating-equipment", label: "holding & display equipment" },
   "commercial-induction-cooktop": { slug: "inductions", label: "commercial inductions" },
-  "commercial-deep-fryer": { slug: "electric-gas-fryer", label: "fryers" },
+  "commercial-deep-fryer": { slug: "fryers", label: "fryers" },
   "commercial-griddle": { slug: "griddle-crepe-equipments", label: "griddles" },
   "tilting-brat-pan": { slug: "bratt-pans", label: "bratt pans" },
   "commercial-salamander": { slug: "salamander", label: "salamanders" },
