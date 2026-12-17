@@ -72,10 +72,9 @@ const ProcessSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
 
         .pr-section {
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           background: #0f0e0d;
           color: #f2efe9;
           overflow: hidden;
@@ -136,7 +135,7 @@ const ProcessSection = () => {
         .pr-eyebrow-line { width: 32px; height: 1px; background: #f97316; }
 
         .pr-headline {
-          font-family: 'Playfair Display', Georgia, serif;
+          font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
           font-size: clamp(38px, 5vw, 66px);
           font-weight: 900;
           line-height: 1.0;
@@ -167,7 +166,7 @@ const ProcessSection = () => {
         .pr-hstat + .pr-hstat { padding-left: 20px; border-left: 1px solid rgba(255,255,255,0.10); }
 
         .pr-hstat-val {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: clamp(22px, 2.5vw, 32px);
           font-weight: 700;
           color: #f97316;
@@ -273,7 +272,7 @@ const ProcessSection = () => {
         .pr-card-watermark {
           position: absolute;
           top: 16px; right: 20px;
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: 72px;
           font-weight: 900;
           color: #1a1a1a;
@@ -299,7 +298,7 @@ const ProcessSection = () => {
 
         /* Title */
         .pr-card-title {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: clamp(18px, 2vw, 22px);
           font-weight: 700;
           color: #f2efe9;

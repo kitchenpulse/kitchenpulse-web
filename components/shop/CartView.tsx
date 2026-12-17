@@ -1,5 +1,6 @@
 "use client";
 
+import ShopImage from "./ShopImage";
 import Link from "next/link";
 import { useCart } from "@/lib/shop/useCart";
 import { cartTotals, setQty } from "@/lib/shop/cart";
@@ -29,9 +30,8 @@ export default function CartView() {
       <ul className="divide-y divide-[#e8e0d4] border-y border-[#e8e0d4]">
         {items.map((i) => (
           <li key={i.key} className="flex gap-4 py-4">
-            <div className="h-20 w-20 shrink-0 bg-white">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              {i.image && <img src={i.image} alt="" className="h-full w-full object-contain p-1" />}
+            <div className="relative h-20 w-20 shrink-0 bg-white">
+              {i.image && <ShopImage src={i.image} alt="" sizes="80px" loading="lazy" className="object-contain p-1" />}
             </div>
             <div className="flex-1">
               <Link href={`/shop/${i.slug}`} className="text-sm font-medium text-[#171614] no-underline hover:text-orange-500">

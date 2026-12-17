@@ -3,7 +3,7 @@ import { CITIES } from "@/lib/locations";
 import { SERVICE_LABELS, cityPath, cityServicePath } from "@/lib/locations/constants";
 import type { ServiceSlug } from "@/lib/locations/types";
 
-const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
+const playfair = { fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" } as const;
 
 type Props = {
   /** When set, chips link to the service×city page; otherwise to the city hub. */

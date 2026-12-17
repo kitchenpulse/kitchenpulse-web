@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { brandLogoSrc } from "@/lib/shop/storefront";
 
 export function BrandLogo({
@@ -44,7 +45,15 @@ export function BrandLogo({
   }
 
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img src={src} alt={alt ?? name} className={className} />
+    <Image
+      src={src}
+      alt={alt ?? name}
+      width={304}
+      height={80}
+      sizes="(max-width: 640px) 160px, 240px"
+      loading="lazy"
+      unoptimized={src.endsWith(".svg")}
+      className={className}
+    />
   );
 }

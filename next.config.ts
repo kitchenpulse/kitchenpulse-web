@@ -21,6 +21,52 @@ const productSlugRedirects: Record<string, string> = JSON.parse(
 );
 
 const nextConfig: NextConfig = {
+  images: {
+    // Serve AVIF where the browser supports it, otherwise WebP.
+    formats: ["image/avif", "image/webp"],
+    // Cache optimized images for 31 days (sources are not content-hashed).
+    minimumCacheTTL: 2678400,
+    // Fewer candidate widths keeps the srcset that next/image inlines (and
+    // repeats in the RSC payload) much shorter on listing pages with 24 cards.
+    imageSizes: [64, 128, 256, 384],
+    deviceSizes: [640, 828, 1080, 1440, 1920],
+  },
+  async headers() {
+    const assetCache = [
+      { key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=86400" },
+    ];
+    return [
+      { source: "/shop-img/:path*", headers: assetCache },
+      { source: "/assets/:path*", headers: assetCache },
+      { source: "/brands/:path*", headers: assetCache },
+      { source: "/shop/:file(pp-icon[^/]*)", headers: assetCache },
+      // Shop listing pages (/shop, /shop/category/*, /shop/brand/*) read
+      // searchParams for filters, so Next marks them dynamic (no-store). They
+      // only render catalogue data, so let Vercel's CDN cache them for an hour
+      // and serve stale while revalidating. `vercel.json` would override the
+      // header for every visitor, so scope it to CDN responses only.
+      // Product pages (/shop/<slug>) are ISR already and keep their own headers.
+      {
+        source: "/shop",
+        headers: [
+          {
+            key: "Vercel-CDN-Cache-Control",
+            value: "public, s-maxage=3600, stale-while-revalidate=86400",
+          },
+        ],
+      },
+      {
+        source: "/shop/:kind(category|brand)/:slug",
+        headers: [
+          {
+            key: "Vercel-CDN-Cache-Control",
+            value: "public, s-maxage=3600, stale-while-revalidate=86400",
+          },
+        ],
+      },
+    ];
+  },
+
   // Shop catalogue is read from disk at runtime; make sure it ships with the functions.
   outputFileTracingIncludes: {
     "/shop/**": ["./data/shop/**"],

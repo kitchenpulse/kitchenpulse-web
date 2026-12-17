@@ -109,14 +109,13 @@ const WhyChooseSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
       `}</style>
 
       <section
         id="why-choose"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Background image layer — next/image */}
         <div className="absolute inset-0 z-0">
@@ -162,7 +161,7 @@ const WhyChooseSection = () => {
             </div>
             <h2
               className={`text-[clamp(38px,5vw,66px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Why Choose<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>KitchenPulse</em><br />?
@@ -231,7 +230,7 @@ const WhyChooseSection = () => {
                         </div>
                         <h3
                           className="text-[clamp(17px,1.8vw,22px)] font-bold leading-[1.2] text-[#f2efe9]"
-                          style={{ fontFamily: "'Playfair Display', serif" }}
+                          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                         >
                           {item.title}
                         </h3>
@@ -248,7 +247,7 @@ const WhyChooseSection = () => {
                       </span>
                       <span
                         className="text-[28px] font-black leading-none text-orange-500/[0.12] select-none group-hover:text-orange-500/[0.25] transition-colors duration-300"
-                        style={{ fontFamily: "'Playfair Display', serif" }}
+                        style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                       >
                         0{index + 1}
                       </span>
@@ -267,7 +266,7 @@ const WhyChooseSection = () => {
             <div>
               <h3
                 className="text-[clamp(22px,2.5vw,28px)] font-bold text-[#f2efe9]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Let&apos;s build your next outlet together.
               </h3>

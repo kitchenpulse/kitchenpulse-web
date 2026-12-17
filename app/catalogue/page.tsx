@@ -7,7 +7,7 @@ import {
 } from "@/components/ui/CtaButtons";
 
 const PDF_HREF = "/catalogue/Kitchen-Pulse-Product-Catalogue.pdf";
-const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
+const playfair = { fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" } as const;
 
 export const metadata: Metadata = {
   title: "Product Catalogue",

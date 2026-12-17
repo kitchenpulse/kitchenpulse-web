@@ -13,7 +13,7 @@ import { EQUIPMENT_TO_SHOP } from "@/lib/shop/equipmentMap";
 import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
 const SITE = "https://kitchenpulse.in";
-const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
+const playfair = { fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" } as const;
 
 function pathFor(slug: string) {
   return slug === "" ? "/equipment" : `/equipment/${slug}`;

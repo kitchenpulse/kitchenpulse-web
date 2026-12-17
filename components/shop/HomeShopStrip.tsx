@@ -1,3 +1,4 @@
+import ShopImage from "./ShopImage";
 import Link from "next/link";
 import { getCategory } from "@/lib/shop/data";
 import { BULK_COPY, SHOP_QUOTE_MESSAGE, STORE_PRODUCT_COUNT_LABEL } from "@/lib/shop/config";
@@ -37,7 +38,7 @@ export default function HomeShopStrip() {
   return (
     <section
       className="border-y border-[#171614]/10 bg-[#f2efe9] text-[#171614]"
-      style={{ fontFamily: "'DM Sans', sans-serif" }}
+      style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       aria-labelledby="home-shop-heading"
     >
       <div className="mx-auto max-w-7xl px-5 py-14 sm:px-12 sm:py-16 lg:px-20">
@@ -78,12 +79,13 @@ export default function HomeShopStrip() {
               href={t.href}
               className="group overflow-hidden rounded-sm border border-[#171614]/12 bg-[#fff] no-underline transition-colors hover:border-[#171614]/40"
             >
-              <div className="aspect-[4/3] bg-white">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
+              <div className="relative aspect-[4/3] bg-white">
+                <ShopImage
                   src={t.image}
                   alt=""
-                  className="h-full w-full object-contain p-3 transition-transform duration-300 group-hover:scale-[1.04]"
+                  sizes="(max-width: 639px) calc(50vw - 22px), (max-width: 1023px) calc(33vw - 24px), 240px"
+                  loading="lazy"
+                  className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.04]"
                 />
               </div>
               <div className="flex items-baseline justify-between gap-2 bg-[#f2efe9] px-3 py-3">

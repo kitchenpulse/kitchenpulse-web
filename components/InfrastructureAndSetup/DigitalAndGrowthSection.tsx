@@ -82,14 +82,13 @@ const DigitalAndGrowthSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
       `}</style>
 
       <section
         id="digital"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay — matches culinary */}
         <div
@@ -131,7 +130,7 @@ const DigitalAndGrowthSection = () => {
               </div>
               <div
                 className="text-[18px] font-bold leading-[1.2] text-[#f2efe9]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Growth That's Measurable
               </div>
@@ -150,7 +149,7 @@ const DigitalAndGrowthSection = () => {
 
             <h2
               className={`text-[clamp(42px,5.5vw,76px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] mb-7 ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Driving Orders,<br />Reach &amp;{" "}
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Visibility.</em>
@@ -216,7 +215,7 @@ const DigitalAndGrowthSection = () => {
                   {/* Ghost number on image */}
                   <span
                     className="absolute top-2 right-4 text-[56px] font-black leading-none text-white/10 select-none group-hover:text-orange-500/20 transition-colors duration-300 z-[2]"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     0{index + 1}
                   </span>
@@ -229,7 +228,7 @@ const DigitalAndGrowthSection = () => {
                 <div className="px-7 pt-5 pb-8">
                   <h3
                     className="text-[20px] font-bold leading-[1.25] text-[#f2efe9] mb-3"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     {item.title}
                   </h3>

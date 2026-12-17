@@ -81,7 +81,7 @@ export default function ServicesIndexPage() {
         </p>
         <h1
           className="text-4xl font-black tracking-tight md:text-5xl"
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           F&B services built to scale
         </h1>
@@ -117,7 +117,7 @@ export default function ServicesIndexPage() {
                 ) : null}
                 <h3
                   className="text-lg font-semibold text-[#f2efe9]"
-                  style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
                 >
                   {item.title}
                 </h3>
@@ -165,7 +165,7 @@ export default function ServicesIndexPage() {
         <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
           <h2
             className="text-2xl font-bold md:text-3xl"
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+            style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
           >
             Not sure which service you need?
           </h2>

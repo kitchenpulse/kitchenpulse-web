@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useSyncExternalStore } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ShoppingBag } from "lucide-react";
 import StoreHeader from "@/components/shop/StoreHeader";
@@ -112,9 +113,8 @@ function SiteNavbar() {
   };
 
   return (
-    <div style={{ fontFamily: "'DM Sans', sans-serif" }}>
+    <div style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@300;400;500&display=swap');
 
         /* ── Slide in/out ── */
         .kp-nav-root {
@@ -190,7 +190,7 @@ function SiteNavbar() {
           background: #f97316;
           border: 1px solid #f97316;
           color: #fff;
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           font-size: 11px; font-weight: 500;
           letter-spacing: 0.14em;
           text-transform: uppercase;
@@ -214,7 +214,7 @@ function SiteNavbar() {
           background: #f2efe9;
           border: 1px solid #f2efe9;
           color: #171614;
-          font-family: 'Playfair Display', Georgia, serif;
+          font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
           font-size: 15px; font-weight: 700;
           letter-spacing: 0;
           text-transform: none;
@@ -229,7 +229,7 @@ function SiteNavbar() {
           padding: 2px 5px;
           background: #0f766e;
           color: #fff;
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           font-size: 8px; font-weight: 600;
           letter-spacing: 0.1em;
           text-transform: uppercase;
@@ -268,7 +268,7 @@ function SiteNavbar() {
           background: #f2efe9;
           border: 1px solid #f2efe9;
           color: #171614;
-          font-family: 'Playfair Display', Georgia, serif;
+          font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
           font-size: 18px; font-weight: 700;
           letter-spacing: 0;
           text-transform: none;
@@ -286,7 +286,7 @@ function SiteNavbar() {
           padding: 6px 40px 6px 16px;
           background: #f2efe9;
           color: #171614;
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           font-size: 12px;
           line-height: 1.35;
           text-align: center;
@@ -348,7 +348,7 @@ function SiteNavbar() {
           background: #f97316;
           border: 1px solid #f97316;
           color: #fff;
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           font-size: 11px; font-weight: 500;
           letter-spacing: 0.16em;
           text-transform: uppercase;
@@ -391,9 +391,13 @@ function SiteNavbar() {
             className="inline-flex items-center gap-2 no-underline flex-shrink-0"
             aria-label="Kitchen Pulse Home"
           >
-            <img
+            <Image
               src="/assets/bg.png"
               alt="Kitchen Pulse"
+              width={160}
+              height={160}
+              sizes="80px"
+              loading="eager"
               // className="h-20 w-auto -mt-2"
               className="kp-logo-dark h-20 w-auto object-contain"
             />
@@ -422,7 +426,7 @@ function SiteNavbar() {
                 className={`flex items-center gap-1 px-3 py-2 text-[11px] font-medium tracking-[0.12em] uppercase transition-colors duration-200 bg-transparent border-none cursor-pointer ${
                   servicesHover ? "text-[#f2efe9]" : "text-[#a8a29a]"
                 }`}
-                style={{ fontFamily: "'DM Sans', sans-serif" }}
+                style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
                 aria-haspopup="true"
                 aria-expanded={servicesHover}
               >
@@ -514,7 +518,7 @@ function SiteNavbar() {
                       ? "text-[#f2efe9] border-orange-500 bg-orange-500/10"
                       : "text-[#a8a29a] border-transparent"
                   }`}
-                  style={{ fontFamily: "'DM Sans', sans-serif" }}
+                  style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
                   onClick={() => setIsServicesOpen((prev) => !prev)}
                 >
                   Services

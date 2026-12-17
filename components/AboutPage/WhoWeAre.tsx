@@ -89,10 +89,9 @@ const WhoWeAre = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
 
         .ww-section {
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           background: #0f0e0d;
           color: #f2efe9;
           overflow: hidden;
@@ -149,7 +148,7 @@ const WhoWeAre = () => {
         .ww-eyebrow-line { width: 32px; height: 1px; background: #f97316; }
 
         .ww-headline {
-          font-family: 'Playfair Display', Georgia, serif;
+          font-family: var(--font-playfair), 'Playfair Display', Georgia, serif;
           font-size: clamp(38px, 5vw, 66px);
           font-weight: 900;
           line-height: 1.0;
@@ -178,7 +177,7 @@ const WhoWeAre = () => {
         .ww-hstat { flex: 1; padding-right: 20px; }
         .ww-hstat + .ww-hstat { padding-left: 20px; border-left: 1px solid rgba(255,255,255,0.10); }
         .ww-hstat-val {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: clamp(22px, 2.5vw, 32px);
           font-weight: 700;
           color: #f97316;
@@ -259,7 +258,7 @@ const WhoWeAre = () => {
         .ww-mv-wm {
           position: absolute;
           bottom: -20px; right: 24px;
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-style: italic;
           font-size: 120px;
           font-weight: 900;
@@ -290,7 +289,7 @@ const WhoWeAre = () => {
         }
 
         .ww-mv-title {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: clamp(22px, 2.5vw, 30px);
           font-weight: 700;
           color: #f2efe9;
@@ -404,7 +403,7 @@ const WhoWeAre = () => {
           display: flex;
           align-items: center;
           justify-content: center;
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: 22px;
           font-weight: 700;
           color: #f97316;
@@ -424,7 +423,7 @@ const WhoWeAre = () => {
           z-index: 1;
         }
         .ww-founder-stat-val {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: 28px;
           font-weight: 700;
           color: rgba(255,255,255,0.10);
@@ -443,7 +442,7 @@ const WhoWeAre = () => {
         .ww-founder-card:hover .ww-founder-stat-lbl { color: rgba(249,115,22,0.35); }
 
         .ww-founder-name {
-          font-family: 'Playfair Display', serif;
+          font-family: var(--font-playfair), 'Playfair Display', serif;
           font-size: clamp(20px, 2vw, 24px);
           font-weight: 700;
           color: #f2efe9;
@@ -803,7 +802,7 @@ const WhoWeAre = () => {
           <div style={{ marginTop: 40, paddingTop: 36, borderTop: "1px solid rgba(255,255,255,0.10)" }}>
             <h3
               style={{
-                fontFamily: "'Playfair Display', Georgia, serif",
+                fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif",
                 fontSize: "clamp(22px, 2.5vw, 28px)",
                 fontWeight: 700,
                 color: "#f2efe9",

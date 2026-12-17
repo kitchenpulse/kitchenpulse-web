@@ -136,7 +136,7 @@ export default function CommercialKitchenEquipmentPage() {
         </p>
         <h1
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           Commercial kitchen equipment supplier in India
         </h1>
@@ -177,7 +177,7 @@ export default function CommercialKitchenEquipmentPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>What we supply</h2>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>What we supply</h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
           Commercial kitchens fail when equipment is treated as a shopping list.
           Kitchen Pulse treats it as a production system: capacity matched to
@@ -204,7 +204,7 @@ export default function CommercialKitchenEquipmentPage() {
 
       <section className="bg-[#171614]">
         <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>
             How equipment selection works
           </h2>
           <ol className="mt-10 space-y-8">
@@ -226,7 +226,7 @@ export default function CommercialKitchenEquipmentPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>
           New versus refurbished — chosen for duty cycle
         </h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
