@@ -9,7 +9,8 @@ import { citiesByRegion } from "@/lib/locations";
 import ExtraServiceLinks from "./ExtraServiceLinks";
 import NapContact from "./NapContact";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
-import FaqBlock from "@/components/seo/FaqBlock";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { faqPageJsonLd } from "@/lib/schema";
 import { LOCATIONS_FAQS } from "@/lib/faqs";
 import { linkClass, playfair } from "./LocationStyles";
 
@@ -121,7 +122,7 @@ export default function LocationsIndexView() {
           <NapContact />
         </div>
       </section>
-      <FaqBlock faqs={LOCATIONS_FAQS} heading="Questions about where we work" tinted />
+      <JsonLdScript data={faqPageJsonLd(LOCATIONS_FAQS)} />
     </main>
   );
 }

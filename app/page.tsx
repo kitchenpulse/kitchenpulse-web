@@ -4,7 +4,8 @@ import ServicesSection from "@/components/HeroPage/ServicesSection";
 import WhyChooseSection from "@/components/HeroPage/WhyChooseSection";
 import HomeShopStrip from "@/components/shop/HomeShopStrip";
 import HomeExplore from "@/components/internal-links/HomeExplore";
-import FaqBlock from "@/components/seo/FaqBlock";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { faqPageJsonLd } from "@/lib/schema";
 import { HOME_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
@@ -44,7 +45,7 @@ export default function Home() {
       <HomeShopStrip />
       <ServicesSection />
       <WhyChooseSection />
-      <FaqBlock faqs={HOME_FAQS} heading="Kitchen Pulse: frequently asked questions" tinted />
+      <JsonLdScript data={faqPageJsonLd(HOME_FAQS)} />
       <HomeExplore />
     </main>
   );

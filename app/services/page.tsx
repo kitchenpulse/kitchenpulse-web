@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup } from "@/components/ui/CtaButtons";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
-import FaqBlock from "@/components/seo/FaqBlock";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { faqPageJsonLd } from "@/lib/schema";
 import { SERVICES_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
@@ -185,7 +186,7 @@ export default function ServicesIndexPage() {
         </div>
       </section>
 
-      <FaqBlock faqs={SERVICES_FAQS} heading="Questions about Kitchen Pulse services" tinted />
+      <JsonLdScript data={faqPageJsonLd(SERVICES_FAQS)} />
     </main>
   );
 }

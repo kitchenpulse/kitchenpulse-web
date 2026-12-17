@@ -3,7 +3,6 @@ import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
-import FaqBlock from "@/components/seo/FaqBlock";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 
 export const metadata: Metadata = {
@@ -97,7 +96,7 @@ export default function KitchenHvacPage() {
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: FAQ.slice(0, 6).map((item) => ({
+    mainEntity: FAQ.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -274,11 +273,6 @@ export default function KitchenHvacPage() {
         </p>
       </section>
 
-      <FaqBlock
-        faqs={FAQ.slice(0, 6)}
-        heading="Frequently asked questions"
-        schema={false}
-      />
 
       <PopularCities service="kitchen-hvac" tinted />
       <ExtraServiceLinks />
