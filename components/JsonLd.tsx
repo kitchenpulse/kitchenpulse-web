@@ -1,4 +1,15 @@
 import { FOUNDERS } from "@/lib/schema";
+import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
+import { CITIES } from "@/lib/locations";
+
+/** India plus every city that has a /locations page. */
+const AREA_SERVED = [
+  { "@type": "Country", name: "India" },
+  ...CITIES.map((city) => ({
+    "@type": city.slug === "goa" ? "State" : "City",
+    name: city.name,
+  })),
+];
 
 export default function JsonLd() {
   const data = {
@@ -17,7 +28,7 @@ export default function JsonLd() {
           height: 512,
         },
         image: "https://kitchenpulse.in/og-image.jpg",
-        areaServed: { "@type": "Country", name: "India" },
+        areaServed: AREA_SERVED,
         contactPoint: [
           {
             "@type": "ContactPoint",
@@ -38,6 +49,7 @@ export default function JsonLd() {
         ],
         email: "info@kitchenpulse.in",
         telephone: "+91-91676-36653",
+        address: REGISTERED_OFFICE_POSTAL_ADDRESS,
         description:
           "Kitchen Pulse (Kitchen Pulse LLP) is a consulting and build partner for commercial and cloud kitchens across India: kitchen design and layout, turnkey fit-outs and build-outs, commercial kitchen equipment supply, kitchen HVAC and exhaust, and help for F&B brands to find the ideal spot for their outlet.",
         sameAs: [
@@ -56,16 +68,8 @@ export default function JsonLd() {
         logo: "https://kitchenpulse.in/android-chrome-512x512.png",
         telephone: "+91-91676-36653",
         email: "info@kitchenpulse.in",
-        address: {
-          "@type": "PostalAddress",
-          streetAddress:
-            "Flat No. 106, 1st Floor, Sai Kiran, Plot No. 40, Sector 21, Kamothe, Panvel",
-          addressLocality: "Navi Mumbai",
-          addressRegion: "Maharashtra",
-          postalCode: "410206",
-          addressCountry: "IN",
-        },
-        areaServed: { "@type": "Country", name: "India" },
+        address: REGISTERED_OFFICE_POSTAL_ADDRESS,
+        areaServed: AREA_SERVED,
         parentOrganization: { "@id": "https://kitchenpulse.in/#organization" },
       },
       {

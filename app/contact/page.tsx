@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Contact Kitchen Pulse | Get a Quote for Your Kitchen",
     description:
-      "Email info@kitchenpulse.in or call +91 91676 36653. Kamothe, Navi Mumbai — pan-India kitchen setup support.",
+      "Email info@kitchenpulse.in or call +91 91676 36653. Registered office: Kamothe, Panvel, Raigad, Maharashtra — pan-India kitchen setup support.",
     url: "https://kitchenpulse.in/contact",
     images: [
       {

@@ -4,6 +4,7 @@ import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
 import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
+import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
 export const metadata: Metadata = {
   title: "Commercial Kitchen Equipment Supplier in India",
@@ -112,12 +113,7 @@ export default function CommercialKitchenEquipmentPage() {
       "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Navi Mumbai",
-        addressRegion: "Maharashtra",
-        addressCountry: "IN",
-      },
+      address: REGISTERED_OFFICE_POSTAL_ADDRESS,
     },
     areaServed: "India",
     description:
