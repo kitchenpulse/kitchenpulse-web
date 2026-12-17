@@ -1,15 +1,13 @@
 import {
   CONTACT_EMAIL,
   CONTACT_PHONE_DISPLAY,
-  NAP_LOCALITY,
-  NAP_STREET,
-  NAP_POSTAL,
-  NAP_REGION,
+  REGISTERED_OFFICE_ADDRESS,
 } from "@/lib/locations/constants";
 import { linkClass } from "./LocationStyles";
 
-/** The registered office is in Kamothe, Navi Mumbai. Show the street
- *  address only on Mumbai / Navi Mumbai pages and on the locations index. */
+/** The registered office is in Kamothe, Panvel (Raigad). Clients do not visit
+ *  it, so label it as the registered office. Show it only on Mumbai / Navi
+ *  Mumbai pages and on the locations index. */
 const CITIES_WITH_OFFICE = new Set(["mumbai", "navi-mumbai"]);
 
 export default function NapContact({ citySlug }: { citySlug?: string }) {
@@ -29,7 +27,7 @@ export default function NapContact({ citySlug }: { citySlug?: string }) {
       {showAddress ? (
         <>
           <br />
-          {NAP_STREET}, {NAP_LOCALITY} {NAP_POSTAL}, {NAP_REGION}
+          Registered office: {REGISTERED_OFFICE_ADDRESS}
         </>
       ) : null}
     </p>
