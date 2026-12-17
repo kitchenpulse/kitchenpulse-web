@@ -199,6 +199,7 @@ export const locationGuide: Guide = {
       ],
     },
   ],
+  faqSchemaOnly: true,
   faqs: [
     {
       q: "How do I choose a location for a restaurant?",

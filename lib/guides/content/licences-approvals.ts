@@ -185,6 +185,7 @@ export const licencesApprovals: Guide = {
       ],
     },
   ],
+  faqSchemaOnly: true,
   faqs: [
     {
       q: "Is an FSSAI licence mandatory for a restaurant or cloud kitchen?",

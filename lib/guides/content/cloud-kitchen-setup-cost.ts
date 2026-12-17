@@ -182,6 +182,7 @@ export const cloudKitchenSetupCost: Guide = {
       ],
     },
   ],
+  faqSchemaOnly: true,
   faqs: [
     {
       q: "How much does it cost to set up a cloud kitchen in India?",

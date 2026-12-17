@@ -181,6 +181,7 @@ export const commercialRefrigerationGuide: Guide = {
       ],
     },
   ],
+  faqSchemaOnly: true,
   faqs: [
     {
       q: "What refrigeration does a restaurant kitchen need?",

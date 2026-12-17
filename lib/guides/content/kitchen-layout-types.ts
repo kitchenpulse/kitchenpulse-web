@@ -204,6 +204,7 @@ export const kitchenLayoutTypes: Guide = {
       ],
     },
   ],
+  faqSchemaOnly: true,
   faqs: [
     {
       q: "What are the main types of commercial kitchen layout?",
