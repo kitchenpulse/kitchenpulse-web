@@ -164,13 +164,13 @@ const Testimonials: React.FC = () => {
                 Client Testimonials
               </span>
             </div>
-            <h2
+            <h1
               className={`text-[clamp(36px,4.5vw,60px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade(heroVisible, "delay-100")}`}
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Partners Who<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Trust the Pulse.</em>
-            </h2>
+            </h1>
           </div>
 
           <div>

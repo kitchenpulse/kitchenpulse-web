@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import FaqBlock from "@/components/seo/FaqBlock";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 
 export const metadata: Metadata = {
@@ -80,7 +82,7 @@ export default function CommercialKitchenFitOutPage() {
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: FAQ.map((item) => ({
+    mainEntity: FAQ.slice(0, 6).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -93,6 +95,7 @@ export default function CommercialKitchenFitOutPage() {
     name: "Commercial Kitchen Fit-Out",
     provider: {
       "@type": "Organization",
+      "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
       address: {
@@ -110,6 +113,7 @@ export default function CommercialKitchenFitOutPage() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Commercial kitchen fit-out", path: "/services/commercial-kitchen-fit-out" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
@@ -210,6 +214,12 @@ export default function CommercialKitchenFitOutPage() {
           </p>
         </div>
       </section>
+
+      <FaqBlock
+        faqs={FAQ.slice(0, 6)}
+        heading="Frequently asked questions"
+        schema={false}
+      />
 
       <PopularCities service="commercial-kitchen-fit-out" tinted />
       <ExtraServiceLinks />

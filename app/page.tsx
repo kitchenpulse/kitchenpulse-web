@@ -4,6 +4,8 @@ import ServicesSection from "@/components/HeroPage/ServicesSection";
 import WhyChooseSection from "@/components/HeroPage/WhyChooseSection";
 import HomeShopStrip from "@/components/shop/HomeShopStrip";
 import HomeExplore from "@/components/internal-links/HomeExplore";
+import FaqBlock from "@/components/seo/FaqBlock";
+import { HOME_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
   title: {
@@ -42,6 +44,7 @@ export default function Home() {
       <HomeShopStrip />
       <ServicesSection />
       <WhyChooseSection />
+      <FaqBlock faqs={HOME_FAQS} heading="Kitchen Pulse: frequently asked questions" tinted />
       <HomeExplore />
     </main>
   );

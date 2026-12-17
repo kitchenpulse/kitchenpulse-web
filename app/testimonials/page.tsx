@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import LogoStrip from "@/components/Testimonials/logoStrip";
 import Testimonials from "@/components/Testimonials/Testimonials";
 
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 export default function TestimonialsPage() {
   return (
     <main className="w-full">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Testimonials", path: "/testimonials" }]} />
       <LogoStrip />
       <Testimonials />
     </main>

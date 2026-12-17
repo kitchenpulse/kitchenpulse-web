@@ -1,3 +1,5 @@
+import { FOUNDERS } from "@/lib/schema";
+
 export default function JsonLd() {
   const data = {
     "@context": "https://schema.org",
@@ -6,6 +8,7 @@ export default function JsonLd() {
         "@type": "Organization",
         "@id": "https://kitchenpulse.in/#organization",
         name: "Kitchen Pulse",
+        legalName: "Kitchen Pulse LLP",
         url: "https://kitchenpulse.in",
         logo: {
           "@type": "ImageObject",
@@ -36,22 +39,21 @@ export default function JsonLd() {
         email: "info@kitchenpulse.in",
         telephone: "+91-91676-36653",
         description:
-          "End-to-end F&B and D2C growth partner: restaurant real estate, civil and HVAC, commercial kitchen equipment, staffing, culinary innovation, and aggregator digital marketing across India.",
+          "Kitchen Pulse (Kitchen Pulse LLP) is a consulting and build partner for commercial and cloud kitchens across India: kitchen design and layout, turnkey fit-outs and build-outs, commercial kitchen equipment supply, kitchen HVAC and exhaust, and help for F&B brands to find the ideal spot for their outlet.",
         sameAs: [
           "https://www.linkedin.com/company/kitchen-pulse",
           "https://www.instagram.com/kitchenpulse_official/",
         ],
-        founder: [
-          { "@type": "Person", name: "Shubham Gupta", jobTitle: "Director" },
-          { "@type": "Person", name: "Sushant Oundhakar", jobTitle: "Director" },
-        ],
+        founder: FOUNDERS.map(({ "@id": id }) => ({ "@id": id })),
       },
+      ...FOUNDERS,
       {
-        "@type": "LocalBusiness",
+        "@type": ["ProfessionalService", "LocalBusiness"],
         "@id": "https://kitchenpulse.in/#localbusiness",
         name: "Kitchen Pulse",
         url: "https://kitchenpulse.in",
         image: "https://kitchenpulse.in/apple-touch-icon.png",
+        logo: "https://kitchenpulse.in/android-chrome-512x512.png",
         telephone: "+91-91676-36653",
         email: "info@kitchenpulse.in",
         address: {
@@ -71,7 +73,16 @@ export default function JsonLd() {
         "@id": "https://kitchenpulse.in/#website",
         url: "https://kitchenpulse.in",
         name: "Kitchen Pulse",
+        inLanguage: "en-IN",
         publisher: { "@id": "https://kitchenpulse.in/#organization" },
+        potentialAction: {
+          "@type": "SearchAction",
+          target: {
+            "@type": "EntryPoint",
+            urlTemplate: "https://kitchenpulse.in/shop?q={search_term_string}",
+          },
+          "query-input": "required name=search_term_string",
+        },
       },
     ],
   };

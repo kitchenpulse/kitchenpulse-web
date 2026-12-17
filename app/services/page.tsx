@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup } from "@/components/ui/CtaButtons";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import FaqBlock from "@/components/seo/FaqBlock";
+import { SERVICES_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
   title: "F&B Services | Fit-Out, Equipment, HVAC & Launch Consulting",
@@ -75,6 +78,7 @@ const SECONDARY = [
 export default function ServicesIndexPage() {
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }]} />
       <section className="mx-auto max-w-5xl px-6 pb-12 pt-28 md:pt-32 md:pb-16">
         <p className="mb-4 text-xs font-medium uppercase tracking-[0.18em] text-orange-500">
           Services
@@ -180,6 +184,8 @@ export default function ServicesIndexPage() {
           />
         </div>
       </section>
+
+      <FaqBlock faqs={SERVICES_FAQS} heading="Questions about Kitchen Pulse services" tinted />
     </main>
   );
 }

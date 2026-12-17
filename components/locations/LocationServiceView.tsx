@@ -14,6 +14,7 @@ import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath, hasExtraPages } 
 import FaqSection from "./FaqSection";
 import PantryShopBlock from "./PantryShopBlock";
 import JsonLdScript from "./JsonLdScript";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import NapContact from "./NapContact";
 import { linkClass, playfair } from "./LocationStyles";
 
@@ -35,6 +36,14 @@ export default function LocationServiceView({
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Locations", path: "/locations" },
+          { name: city.name, path: cityPath(city.slug) },
+          { name: labels.shortLabel, path: cityServicePath(city.slug, service) },
+        ]}
+      />
       <JsonLdScript data={faqJsonLd(page.faqs)} />
       <JsonLdScript data={cityServiceJsonLd(city, service, page)} />
 

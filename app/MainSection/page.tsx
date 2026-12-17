@@ -1,3 +1,4 @@
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import type { Metadata } from "next";
 import StrategicLocationIntelligenceSection from "@/components/InfrastructureAndSetup/StrategicLocationIntelligenceSection";
 import CulinarySection from "@/components/InfrastructureAndSetup/CulinaryAndOperations";
@@ -37,6 +38,7 @@ export const metadata: Metadata = {
 export default function MainSection() {
   return (
     <main className="w-full">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Find the ideal spot for your outlet", path: "/MainSection" }]} />
       <section id="location">
         <StrategicLocationIntelligenceSection />
       </section>

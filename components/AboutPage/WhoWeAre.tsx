@@ -650,16 +650,18 @@ const WhoWeAre = () => {
                 Who We Are
               </span>
             </div>
-            <h2 className={`ww-headline ww-fade ww-d1 ${heroVisible ? "visible" : ""}`}>
+            <h1 className={`ww-headline ww-fade ww-d1 ${heroVisible ? "visible" : ""}`}>
               Built by<br /><em>Operators,</em><br />for Operators.
-            </h2>
+            </h1>
           </div>
 
           <div>
             <p className={`ww-header-body ww-fade ww-d2 ${heroVisible ? "visible" : ""}`}>
               <strong>Kitchen Pulse</strong> is your complete F&amp;B and D2C success partner —
-              offering end-to-end solutions for seamless launches, optimized operations,
-              and sustained growth across every stage of your business journey.
+              a consulting and build partner for commercial and cloud kitchens across India.
+              We handle kitchen design and layout, turnkey fit-outs, equipment supply and
+              kitchen HVAC and exhaust, and we help F&amp;B brands find the ideal spot for
+              their outlet.
             </p>
             <div className={`ww-header-stats ww-fade ww-d3 ${heroVisible ? "visible" : ""}`}>
               {[

@@ -1,3 +1,4 @@
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import Link from "next/link";
 import {
   ServiceCtaBand,
@@ -82,6 +83,16 @@ export default function EquipmentPageView({ page }: Props) {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Equipment guides", path: "/equipment" },
+          ...(page.kind !== "hub" && clusterRelated
+            ? [{ name: clusterRelated.h1, path: pathFor(clusterRelated.slug) }]
+            : []),
+          ...(page.kind !== "hub" ? [{ name: page.h1, path }] : []),
+        ]}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}

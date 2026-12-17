@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import FaqBlock from "@/components/seo/FaqBlock";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 
 export const metadata: Metadata = {
@@ -107,7 +109,7 @@ export default function FnbLaunchConsultingPage() {
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: FAQ.map((item) => ({
+    mainEntity: FAQ.slice(0, 6).map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -120,6 +122,7 @@ export default function FnbLaunchConsultingPage() {
     name: "F&B Launch Consulting",
     provider: {
       "@type": "Organization",
+      "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
       address: {
@@ -137,6 +140,7 @@ export default function FnbLaunchConsultingPage() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "F&B launch consulting", path: "/services/fnb-launch-consulting" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
@@ -265,6 +269,12 @@ export default function FnbLaunchConsultingPage() {
           and commissioning without starting over with a new vendor set.
         </p>
       </section>
+
+      <FaqBlock
+        faqs={FAQ.slice(0, 6)}
+        heading="Frequently asked questions"
+        schema={false}
+      />
 
       <PopularCities heading="F&B launch support by city" body="Launch consulting sits alongside fit-out, equipment and HVAC in every city we work in. Pick yours to see local detail." tinted />
       <ExtraServiceLinks />
