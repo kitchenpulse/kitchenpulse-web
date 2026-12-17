@@ -34,6 +34,11 @@ export type Guide = {
   intro: string[];
   sections: GuideSection[];
   faqs: GuideFaq[];
+  /**
+   * When true, the FAQs are emitted only as FAQPage JSON-LD: no visible FAQ
+   * section and no FAQ entry in the contents list.
+   */
+  faqSchemaOnly?: boolean;
   ctaHeading: string;
   ctaBody: string;
   whatsappMessage: string;
