@@ -10,6 +10,7 @@ import type { EquipmentPageData } from "@/lib/equipment/types";
 import { getRelatedPages } from "@/lib/equipment/data";
 import PopularCities from "@/components/internal-links/PopularCities";
 import { EQUIPMENT_TO_SHOP } from "@/lib/shop/equipmentMap";
+import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
 const SITE = "https://kitchenpulse.in";
 const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
@@ -48,12 +49,7 @@ export default function EquipmentPageView({ page }: Props) {
       url: SITE,
       email: "info@kitchenpulse.in",
       telephone: "+91-91676-36653",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Navi Mumbai",
-        addressRegion: "Maharashtra",
-        addressCountry: "IN",
-      },
+      address: REGISTERED_OFFICE_POSTAL_ADDRESS,
     },
     areaServed: "India",
     description: page.metaDescription,

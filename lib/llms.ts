@@ -1,6 +1,6 @@
 import { GUIDES, guidePath } from "@/lib/guides";
 import { CITIES } from "@/lib/locations";
-import { SERVICE_LABELS, SITE, cityPath, cityServicePath } from "@/lib/locations/constants";
+import { REGISTERED_OFFICE_ADDRESS, SERVICE_LABELS, SITE, cityPath, cityServicePath } from "@/lib/locations/constants";
 import { EXTRA_CITY_FACTS } from "@/lib/locations/extra/cities";
 import { EXTRA_SERVICES, EXTRA_SERVICE_SLUGS, extraServicePath } from "@/lib/locations/extra";
 import { SERVICE_SLUGS } from "@/lib/locations/types";
@@ -21,6 +21,7 @@ export function buildLlmsTxt(): string {
     "- Coverage: pan-India. City pages exist for Mumbai, Pune, Bengaluru, Delhi NCR, Hyderabad, Chennai, Kolkata, Ahmedabad and Goa, among others.",
     "- Customers: restaurant owners, cloud kitchen and QSR brands, cafés and bakeries, hotels and institutional kitchens.",
     "- Cost note: coordinated execution and bulk purchasing typically deliver 25–30% savings.",
+    `- Registered office: ${REGISTERED_OFFICE_ADDRESS}. Clients do not visit the office; projects are handled on site across India.`,
     "- Contact: info@kitchenpulse.in, +91 91676 36653 (phone and WhatsApp).",
     `- Quote: ${url("/contact")}`,
     "",
@@ -103,6 +104,7 @@ export function buildLlmsFullTxt(): string {
     "## Contact",
     "",
     "- Email: info@kitchenpulse.in",
+    `- Registered office: ${REGISTERED_OFFICE_ADDRESS}`,
     "- Phone / WhatsApp: +91 91676 36653",
     `- Website: ${SITE}`,
     "- LinkedIn: https://www.linkedin.com/company/kitchen-pulse",

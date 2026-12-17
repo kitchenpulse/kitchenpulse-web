@@ -14,6 +14,11 @@ const retiredProducts: string[] = JSON.parse(
 const retiredBrands: string[] = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-brands.json"), "utf8"),
 );
+// Product URLs from the first catalogue import whose duplicate listing was merged
+// into the same model under a new slug on 2 Dec 2026. Old slug -> current slug.
+const productSlugRedirects: Record<string, string> = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "data", "shop", "product-slug-redirects.json"), "utf8"),
+);
 
 const nextConfig: NextConfig = {
   // Shop catalogue is read from disk at runtime; make sure it ships with the functions.
@@ -32,6 +37,11 @@ const nextConfig: NextConfig = {
       ...retiredProducts.map((slug) => ({
         source: `/shop/${slug}`,
         destination: "/shop",
+        permanent: true,
+      })),
+      ...Object.entries(productSlugRedirects).map(([from, to]) => ({
+        source: `/shop/${from}`,
+        destination: `/shop/${to}`,
         permanent: true,
       })),
       ...retiredBrands.map((slug) => ({
@@ -54,6 +64,12 @@ const nextConfig: NextConfig = {
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/products", destination: "/equipment", permanent: true },
       { source: "/locations/index", destination: "/locations", permanent: true },
+      // Old URL seen in Search Console; /services is the closest live page.
+      { source: "/kitchen_pro", destination: "/services", permanent: true },
+      { source: "/kitchen_pro/", destination: "/services", permanent: true },
+      // Favicon sizes requested by crawlers/browsers that the site does not ship.
+      { source: "/favicon-64x64.png", destination: "/favicon-32x32.png", permanent: true },
+      { source: "/favicon-180x180.png", destination: "/apple-touch-icon.png", permanent: true },
     ];
   },
 };
