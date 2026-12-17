@@ -4,6 +4,9 @@ import ServicesSection from "@/components/HeroPage/ServicesSection";
 import WhyChooseSection from "@/components/HeroPage/WhyChooseSection";
 import HomeShopStrip from "@/components/shop/HomeShopStrip";
 import HomeExplore from "@/components/internal-links/HomeExplore";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { faqPageJsonLd } from "@/lib/schema";
+import { HOME_FAQS } from "@/lib/faqs";
 
 export const metadata: Metadata = {
   title: {
@@ -42,6 +45,7 @@ export default function Home() {
       <HomeShopStrip />
       <ServicesSection />
       <WhyChooseSection />
+      <JsonLdScript data={faqPageJsonLd(HOME_FAQS)} />
       <HomeExplore />
     </main>
   );

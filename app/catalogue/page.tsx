@@ -1,3 +1,4 @@
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
@@ -40,6 +41,7 @@ export const metadata: Metadata = {
 export default function CataloguePage() {
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Catalogue", path: "/catalogue" }]} />
       <section className="mx-auto max-w-5xl px-6 pb-10 pt-28 md:pt-32">
         <p className="mb-4 text-xs font-medium uppercase tracking-[0.18em] text-orange-500">
           Product Catalogue

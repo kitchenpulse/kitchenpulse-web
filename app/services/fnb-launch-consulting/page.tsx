@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
@@ -121,6 +122,7 @@ export default function FnbLaunchConsultingPage() {
     name: "F&B Launch Consulting",
     provider: {
       "@type": "Organization",
+      "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
       address: REGISTERED_OFFICE_POSTAL_ADDRESS,
@@ -133,6 +135,7 @@ export default function FnbLaunchConsultingPage() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "F&B launch consulting", path: "/services/fnb-launch-consulting" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
@@ -261,6 +264,7 @@ export default function FnbLaunchConsultingPage() {
           and commissioning without starting over with a new vendor set.
         </p>
       </section>
+
 
       <PopularCities heading="F&B launch support by city" body="Launch consulting sits alongside fit-out, equipment and HVAC in every city we work in. Pick yours to see local detail." tinted />
       <ExtraServiceLinks />

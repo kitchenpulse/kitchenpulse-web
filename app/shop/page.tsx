@@ -1,3 +1,4 @@
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import type { Metadata } from "next";
 import Link from "next/link";
 import ShopListing from "@/components/shop/ShopListing";
@@ -40,6 +41,7 @@ export default async function ShopPage({
   if (isShopListingQuery(query)) {
     return (
       <ShopShell>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "The Pulse Pantry", path: "/shop" }]} />
         <p className="mb-2 text-xs uppercase tracking-[0.14em] text-[#6e6860]">The Pulse Pantry</p>
         <h1 className="mb-6 text-3xl font-black tracking-tight md:text-4xl" style={playfair}>
           {query.q ? `Results for “${query.q}”` : "Shop products"}
@@ -51,6 +53,7 @@ export default async function ShopPage({
 
   return (
     <ShopShell>
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "The Pulse Pantry", path: "/shop" }]} />
       <section className="relative overflow-hidden rounded-sm border border-[#e8e0d4] bg-gradient-to-br from-[#fffdf8] via-[#f6f1e8] to-[#efe6d6] px-5 py-10 sm:px-10 sm:py-14">
         <PulsePantryMark
           as="h1"

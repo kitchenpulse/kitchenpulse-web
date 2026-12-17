@@ -101,8 +101,9 @@ const HeroSection: React.FC = () => {
           }`}
           style={{ fontFamily: "'DM Sans', sans-serif" }}
         >
-          End-to-end solutions across real estate, infrastructure, culinary
-          innovation, staffing, and digital growth — all under one roof.
+          Kitchen Pulse designs, fits out and equips commercial and cloud
+          kitchens across India, with kitchen HVAC and exhaust, and helps F&amp;B
+          brands find the ideal spot for their outlet.
         </p>
 
         {/* CTAs — CtaGroup primary + WhatsApp, ghost to services */}

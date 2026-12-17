@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
@@ -94,6 +95,7 @@ export default function CommercialKitchenFitOutPage() {
     name: "Commercial Kitchen Fit-Out",
     provider: {
       "@type": "Organization",
+      "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
       address: REGISTERED_OFFICE_POSTAL_ADDRESS,
@@ -106,6 +108,7 @@ export default function CommercialKitchenFitOutPage() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Commercial kitchen fit-out", path: "/services/commercial-kitchen-fit-out" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
@@ -206,6 +209,7 @@ export default function CommercialKitchenFitOutPage() {
           </p>
         </div>
       </section>
+
 
       <PopularCities service="commercial-kitchen-fit-out" tinted />
       <ExtraServiceLinks />

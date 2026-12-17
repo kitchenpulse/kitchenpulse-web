@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
 import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
@@ -109,6 +110,7 @@ export default function KitchenHvacPage() {
     name: "Commercial Kitchen HVAC",
     provider: {
       "@type": "Organization",
+      "@id": "https://kitchenpulse.in/#organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
       address: REGISTERED_OFFICE_POSTAL_ADDRESS,
@@ -121,6 +123,7 @@ export default function KitchenHvacPage() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Kitchen HVAC & exhaust", path: "/services/kitchen-hvac" }]} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
@@ -265,6 +268,7 @@ export default function KitchenHvacPage() {
           .
         </p>
       </section>
+
 
       <PopularCities service="kitchen-hvac" tinted />
       <ExtraServiceLinks />

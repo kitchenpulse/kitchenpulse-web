@@ -200,14 +200,14 @@ ${formData.message}
                 Contact Us
               </span>
             </div>
-            <h2
+            <h1
               className={`text-[clamp(38px,5vw,66px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade("delay-100")}`}
               style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
             >
               Let's Build<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Something</em><br />
               Together.
-            </h2>
+            </h1>
           </div>
 
           <div>
@@ -215,6 +215,9 @@ ${formData.message}
               Whether you're launching a new F&amp;B concept, scaling an existing brand, or exploring{" "}
               <strong className="text-orange-500 font-medium">D2C growth</strong>{" "}
               — we're ready to partner with you across every stage of the journey.
+              Kitchen Pulse provides commercial and cloud kitchen consulting, fit-outs,
+              equipment supply and kitchen HVAC across India. Share your city, concept
+              and timeline here to request a quote.
             </p>
            
           </div>

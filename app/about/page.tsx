@@ -1,5 +1,19 @@
 import type { Metadata } from "next";
 import WhoWeAre from "@/components/AboutPage/WhoWeAre";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { FOUNDERS, ORG_ID, SITE_URL } from "@/lib/schema";
+
+const aboutLd = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": `${SITE_URL}/about#webpage`,
+  url: `${SITE_URL}/about`,
+  name: "About Kitchen Pulse",
+  about: { "@id": ORG_ID },
+  mainEntity: { "@id": ORG_ID },
+  mentions: FOUNDERS.map(({ "@id": id }) => ({ "@id": id })),
+};
 
 export const metadata: Metadata = {
   title: "About Kitchen Pulse | Commercial Kitchen Fit-Out & Equipment",
@@ -32,6 +46,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <main className="w-full">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "About", path: "/about" }]} />
+      <JsonLdScript data={aboutLd} />
       <WhoWeAre />
     </main>
   );

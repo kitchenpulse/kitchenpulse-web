@@ -8,6 +8,10 @@ import {
 import { citiesByRegion } from "@/lib/locations";
 import ExtraServiceLinks from "./ExtraServiceLinks";
 import NapContact from "./NapContact";
+import BreadcrumbJsonLd from "@/components/seo/BreadcrumbJsonLd";
+import JsonLdScript from "@/components/locations/JsonLdScript";
+import { faqPageJsonLd } from "@/lib/schema";
+import { LOCATIONS_FAQS } from "@/lib/faqs";
 import { linkClass, playfair } from "./LocationStyles";
 
 export default function LocationsIndexView() {
@@ -15,6 +19,7 @@ export default function LocationsIndexView() {
 
   return (
     <main className="w-full bg-[#0f0e0d] text-[#f2efe9]">
+      <BreadcrumbJsonLd items={[{ name: "Home", path: "/" }, { name: "Locations", path: "/locations" }]} />
       <section className="mx-auto max-w-5xl px-6 pb-16 pt-28 md:pt-32 md:pb-20">
         <p className="mb-4 text-xs font-medium uppercase tracking-[0.18em] text-orange-500">
           Locations
@@ -117,6 +122,7 @@ export default function LocationsIndexView() {
           <NapContact />
         </div>
       </section>
+      <JsonLdScript data={faqPageJsonLd(LOCATIONS_FAQS)} />
     </main>
   );
 }
