@@ -107,8 +107,8 @@ export default function ShopListing({
           <p className="text-[#4a453f]">No products match. Try another search or clear the filters.</p>
         ) : (
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
-            {items.map((p) => (
-              <ProductCard key={p.slug} p={p} />
+            {items.map((p, i) => (
+              <ProductCard key={p.slug} p={p} priority={i < 2} />
             ))}
           </div>
         )}

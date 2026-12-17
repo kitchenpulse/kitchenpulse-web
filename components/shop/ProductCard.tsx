@@ -5,17 +5,28 @@ import { inr } from "@/lib/shop/format";
 import { brandToSlug } from "@/lib/shop/storefront";
 import { productQuoteMessage } from "@/lib/shop/config";
 import CardAddToCart from "./CardAddToCart";
+import ShopImage from "./ShopImage";
 import FabricatedQuote from "./FabricatedQuote";
 
-export default function ProductCard({ p }: { p: ShopProduct }) {
+// Cards sit in 2 / 3 / 4 column grids inside a max-w-7xl container.
+const CARD_SIZES =
+  "(max-width: 639px) calc(50vw - 22px), (max-width: 1023px) calc(33vw - 24px), (max-width: 1279px) calc(25vw - 24px), 300px";
+
+export default function ProductCard({ p, priority = false }: { p: ShopProduct; priority?: boolean }) {
   const img = p.images[0];
   return (
     <article className="group flex flex-col overflow-hidden rounded-sm border border-[#e8e0d4] bg-white shadow-[0_1px_0_rgba(23,22,20,0.04)]">
       <Link href={`/shop/${p.slug}`} className="no-underline">
         <div className="relative aspect-square w-full bg-[#fbfaf6]">
           {img ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={img} alt={p.name} loading="lazy" className="h-full w-full object-contain p-3" />
+            <ShopImage
+              src={img}
+              alt={p.name}
+              sizes={CARD_SIZES}
+              priority={priority}
+              loading={priority ? undefined : "lazy"}
+              className="object-contain p-3"
+            />
           ) : (
             <div className="flex h-full items-center justify-center px-4 text-center text-xs text-[#8c8680]">
               Photo on request

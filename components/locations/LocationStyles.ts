@@ -1,5 +1,5 @@
 export const playfair = {
-  fontFamily: "'Playfair Display', Georgia, serif",
+  fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif",
 } as const;
 
 export const linkClass =

@@ -24,7 +24,6 @@ const LogoStrip: React.FC = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap');
 
         @keyframes marquee-ltr {
           0%   { transform: translateX(0); }
@@ -60,7 +59,7 @@ const LogoStrip: React.FC = () => {
 
       <section
         className="relative bg-[#0f0e0d] overflow-hidden border-y border-white/[0.10]"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -107,7 +106,7 @@ const LogoStrip: React.FC = () => {
                   ) : (
                     <span
                       className="text-[13px] font-bold text-orange-500"
-                      style={{ fontFamily: "'Playfair Display', serif" }}
+                      style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                     >
                       {logo.initials}
                     </span>
@@ -141,7 +140,7 @@ const LogoStrip: React.FC = () => {
                   ) : (
                     <span
                       className="text-[13px] font-bold text-orange-500"
-                      style={{ fontFamily: "'Playfair Display', serif" }}
+                      style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                     >
                       {logo.initials}
                     </span>

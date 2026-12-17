@@ -148,7 +148,7 @@ export default function FnbLaunchConsultingPage() {
         </p>
         <h1
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           F&B launch consulting — idea to first order
         </h1>
@@ -191,7 +191,7 @@ export default function FnbLaunchConsultingPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>What the engagement covers</h2>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>What the engagement covers</h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
           Built for founders who need more than a deck — operating help from
           concept to first order across F&B formats, with optional brand
@@ -214,7 +214,7 @@ export default function FnbLaunchConsultingPage() {
 
       <section className="bg-[#171614]">
         <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>How a launch engagement runs</h2>
+          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>How a launch engagement runs</h2>
           <ol className="mt-10 space-y-8">
             {PHASES.map((phase, i) => (
               <li key={phase.title} className="flex gap-5">
@@ -232,7 +232,7 @@ export default function FnbLaunchConsultingPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>
           From consulting to a service-ready kitchen
         </h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">

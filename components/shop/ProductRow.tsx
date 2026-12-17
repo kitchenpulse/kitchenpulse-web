@@ -7,10 +7,13 @@ export default function ProductRow({
   title,
   href,
   products,
+  priorityCount = 0,
 }: {
   title: string;
   href?: string;
   products: ShopProduct[];
+  /** Number of leading cards to load eagerly (above the fold on mobile). */
+  priorityCount?: number;
 }) {
   if (!products.length) return null;
   return (
@@ -26,8 +29,8 @@ export default function ProductRow({
         )}
       </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
-        {products.map((p) => (
-          <ProductCard key={p.slug} p={p} />
+        {products.map((p, i) => (
+          <ProductCard key={p.slug} p={p} priority={i < priorityCount} />
         ))}
       </div>
     </section>

@@ -137,7 +137,6 @@ const InfrastructureSetupSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
 
         @keyframes inf-ken-burns {
           from { transform: scale(1); }
@@ -173,7 +172,7 @@ const InfrastructureSetupSection = () => {
          id="infrastructure"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
 
         {/* ── HERO SPLIT ── */}
@@ -191,7 +190,7 @@ const InfrastructureSetupSection = () => {
 
             <h2
               className={`text-[clamp(40px,5.5vw,74px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] mb-7 ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Built to{" "}
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Cook.</em>
@@ -267,7 +266,7 @@ const InfrastructureSetupSection = () => {
               </div>
               <div
                 className="text-[17px] font-bold leading-[1.25] text-[#f2efe9]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Shell to Operational in 21 Days
               </div>
@@ -304,7 +303,7 @@ const InfrastructureSetupSection = () => {
                 >
                   <span
                     className="text-[40px] font-black leading-none text-white/[0.07] group-hover:text-orange-500/[0.12] transition-colors duration-300 select-none"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     {step.number}
                   </span>
@@ -313,7 +312,7 @@ const InfrastructureSetupSection = () => {
 
                 <h3
                   className="text-[18px] font-bold leading-[1.25] text-[#f2efe9] mb-3"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                 >
                   {step.title}
                 </h3>
@@ -338,7 +337,7 @@ const InfrastructureSetupSection = () => {
             </p>
             <h3
               className="text-[clamp(24px,2.5vw,34px)] font-bold leading-[1.2] text-[#f2efe9] mb-4"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
             >
               Infrastructure That{" "}
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Performs</em>{" "}
@@ -381,7 +380,7 @@ const InfrastructureSetupSection = () => {
             <div className="absolute top-8 right-8 z-[3] bg-[#171614]/90 border border-white/[0.09] backdrop-blur-md px-5 py-4 text-center">
               <div
                 className="text-[32px] font-black leading-none text-orange-500 mb-1"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 21
               </div>

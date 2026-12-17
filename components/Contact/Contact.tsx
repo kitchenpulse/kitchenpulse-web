@@ -129,13 +129,12 @@ ${formData.message}
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
 
         .ct-input {
           background: #171614;
           border: 1px solid rgba(255,255,255,0.12);
           color: #f2efe9;
-          font-family: 'DM Sans', sans-serif;
+          font-family: var(--font-dm-sans), 'DM Sans', sans-serif;
           font-size: 13px;
           font-weight: 300;
           padding: 13px 15px;
@@ -177,7 +176,7 @@ ${formData.message}
         id="contact"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -202,7 +201,7 @@ ${formData.message}
             </div>
             <h2
               className={`text-[clamp(38px,5vw,66px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade("delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Let's Build<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Something</em><br />
@@ -317,7 +316,7 @@ ${formData.message}
                   </svg>
                 </div>
                 <p className="text-[26px] font-bold text-[#f2efe9]"
-                  style={{ fontFamily: "'Playfair Display', serif" }}>
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}>
                   Message{" "}
                   <em className="text-orange-500" style={{ fontStyle: "italic" }}>Received.</em>
                 </p>
@@ -329,7 +328,7 @@ ${formData.message}
               <>
                 <h3
                   className="text-[clamp(22px,2.5vw,30px)] font-bold leading-[1.2] text-[#f2efe9] mb-2"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                 >
                   Start the{" "}
                   <em className="text-orange-500" style={{ fontStyle: "italic" }}>Conversation</em>

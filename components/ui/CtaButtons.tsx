@@ -79,7 +79,7 @@ export function ServiceCtaBand({
       <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
         <h2
           className="text-2xl font-bold md:text-3xl text-[#f2efe9]"
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           {heading}
         </h2>

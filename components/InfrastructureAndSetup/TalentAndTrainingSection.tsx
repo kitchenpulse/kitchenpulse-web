@@ -86,14 +86,13 @@ const TalentAndTrainingSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
       `}</style>
 
       <section
         id="talent"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -117,7 +116,7 @@ const TalentAndTrainingSection = () => {
             </div>
             <h2
               className={`text-[clamp(40px,5vw,68px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               People Who<br />Make Your<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Brand Deliver.</em>
@@ -173,7 +172,7 @@ const TalentAndTrainingSection = () => {
                     </div>
                     <span
                       className="text-[48px] font-black leading-none text-white/[0.06] select-none group-hover:text-orange-500/[0.08] transition-colors duration-300"
-                      style={{ fontFamily: "'Playfair Display', serif" }}
+                      style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                     >
                       0{index + 1}
                     </span>
@@ -181,7 +180,7 @@ const TalentAndTrainingSection = () => {
 
                   <h3
                     className="text-[19px] font-bold leading-[1.25] text-[#f2efe9] mb-2.5"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     {item.title}
                   </h3>
@@ -198,7 +197,7 @@ const TalentAndTrainingSection = () => {
             <div className="sticky top-8">
               <h3
                 className={`text-[clamp(20px,2vw,26px)] font-bold leading-[1.25] text-[#f2efe9] mb-2 ${fade(heroVisible)}`}
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Roles We Help<br />You{" "}
                 <em className="text-orange-500" style={{ fontStyle: "italic" }}>Build</em>

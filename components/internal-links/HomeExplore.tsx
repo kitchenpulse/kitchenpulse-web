@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PopularCities from "./PopularCities";
 
-const playfair = { fontFamily: "'Playfair Display', Georgia, serif" } as const;
+const playfair = { fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" } as const;
 const card =
   "rounded-md border border-white/[0.12] bg-[#171614] p-5 no-underline transition-colors hover:border-orange-500/40";
 
