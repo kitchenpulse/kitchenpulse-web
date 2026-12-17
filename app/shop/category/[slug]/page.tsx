@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import ShopListing from "@/components/shop/ShopListing";
 import ShopShell from "@/components/shop/ShopShell";
 import { categoryTrail, childCategories, getCategory } from "@/lib/shop/data";
@@ -29,7 +29,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function CategoryPage({ params, searchParams }: Props) {
   const { slug } = await params;
   const c = getCategory(slug);
-  if (!c || c.count === 0) notFound();
+  // Empty categories (no products) are not listed anywhere, but their URLs were
+  // reachable before. Send them permanently to the nearest parent that has products.
+  if (c && c.count === 0) {
+    let parent = c.parent ? getCategory(c.parent) : undefined;
+    while (parent && parent.count === 0) {
+      parent = parent.parent ? getCategory(parent.parent) : undefined;
+    }
+    permanentRedirect(parent ? `/shop/category/${parent.slug}` : "/shop");
+  }
+  if (!c) notFound();
   const query = { ...(await searchParams), category: slug };
   const trail = categoryTrail(slug);
   const subs = childCategories(slug);

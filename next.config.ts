@@ -14,6 +14,11 @@ const retiredProducts: string[] = JSON.parse(
 const retiredBrands: string[] = JSON.parse(
   fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-brands.json"), "utf8"),
 );
+// Product URLs from the first catalogue import whose duplicate listing was merged
+// into the same model under a new slug on 2 Dec 2026. Old slug -> current slug.
+const productSlugRedirects: Record<string, string> = JSON.parse(
+  fs.readFileSync(path.join(process.cwd(), "data", "shop", "product-slug-redirects.json"), "utf8"),
+);
 
 const nextConfig: NextConfig = {
   // Shop catalogue is read from disk at runtime; make sure it ships with the functions.
@@ -32,6 +37,11 @@ const nextConfig: NextConfig = {
       ...retiredProducts.map((slug) => ({
         source: `/shop/${slug}`,
         destination: "/shop",
+        permanent: true,
+      })),
+      ...Object.entries(productSlugRedirects).map(([from, to]) => ({
+        source: `/shop/${from}`,
+        destination: `/shop/${to}`,
         permanent: true,
       })),
       ...retiredBrands.map((slug) => ({
