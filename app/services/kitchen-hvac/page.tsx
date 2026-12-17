@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CtaGroup, ServiceCtaBand } from "@/components/ui/CtaButtons";
 import PopularCities from "@/components/internal-links/PopularCities";
 import ExtraServiceLinks from "@/components/locations/ExtraServiceLinks";
+import { REGISTERED_OFFICE_POSTAL_ADDRESS } from "@/lib/locations/constants";
 
 export const metadata: Metadata = {
   title: "Commercial Kitchen HVAC & Exhaust Contractor",
@@ -110,12 +111,7 @@ export default function KitchenHvacPage() {
       "@type": "Organization",
       name: "Kitchen Pulse",
       url: "https://kitchenpulse.in",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Navi Mumbai",
-        addressRegion: "Maharashtra",
-        addressCountry: "IN",
-      },
+      address: REGISTERED_OFFICE_POSTAL_ADDRESS,
     },
     areaServed: "India",
     description:

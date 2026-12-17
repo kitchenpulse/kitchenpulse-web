@@ -5,12 +5,27 @@ export const SITE = "https://kitchenpulse.in";
 export const CONTACT_EMAIL = "info@kitchenpulse.in";
 export const CONTACT_PHONE_DISPLAY = "+91 91676 36653";
 
-export const NAP_LOCALITY = "Navi Mumbai";
+// Registered office as on the GST certificate (clients do not visit it).
+export const NAP_STREET =
+  "Flat No. 106, 1st Floor, Sai Kiran, Plot No. 40, Sector 21, Kamothe";
+export const NAP_LOCALITY = "Panvel";
+export const NAP_DISTRICT = "Raigad";
 export const NAP_REGION = "Maharashtra";
 export const NAP_COUNTRY = "IN";
 export const NAP_POSTAL = "410206";
-export const NAP_STREET =
-  "Flat No. 106, 1st Floor, Sai Kiran, Plot No. 40, Sector 21, Kamothe, Panvel";
+
+/** Full registered office address, one line. */
+export const REGISTERED_OFFICE_ADDRESS = `${NAP_STREET}, ${NAP_LOCALITY}, ${NAP_DISTRICT}, ${NAP_REGION} ${NAP_POSTAL}`;
+
+/** schema.org PostalAddress for the registered office. */
+export const REGISTERED_OFFICE_POSTAL_ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: NAP_STREET,
+  addressLocality: NAP_LOCALITY,
+  addressRegion: NAP_REGION,
+  postalCode: NAP_POSTAL,
+  addressCountry: NAP_COUNTRY,
+} as const;
 
 export const SERVICE_LABELS: Record<
   ServiceSlug,
