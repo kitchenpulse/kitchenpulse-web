@@ -11,6 +11,7 @@ import { playfair } from "@/components/shop/styles";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 import PriceMatchGuarantee from "@/components/shop/PriceMatchGuarantee";
 import ShopShell from "@/components/shop/ShopShell";
+import { getProductCopy } from "@/lib/shop/productCopy";
 import { BULK_COPY, productPriceMatchMessage, productQuoteMessage } from "@/lib/shop/config";
 
 export const revalidate = 86400;
@@ -26,12 +27,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) return {};
-  const desc = (p.short || p.name).slice(0, 155);
+  const copy = getProductCopy(slug);
+  const desc = copy ? copy.metaDescription : (p.short || p.name).slice(0, 155);
   return {
-    title: p.name.length > 60 ? p.name.slice(0, 57) + "…" : p.name,
+    title: copy ? { absolute: copy.metaTitle } : p.name.length > 60 ? p.name.slice(0, 57) + "…" : p.name,
     description: desc,
     alternates: { canonical: `/shop/${p.slug}` },
-    openGraph: { title: p.name, description: desc, url: `${SITE}/shop/${p.slug}`, images: p.images.slice(0, 1) },
+    openGraph: { title: copy ? copy.metaTitle : p.name, description: desc, url: `${SITE}/shop/${p.slug}`, images: p.images.slice(0, 1) },
   };
 }
 
@@ -39,6 +41,7 @@ export default async function ProductPage({ params }: Props) {
   const { slug } = await params;
   const p = getProduct(slug);
   if (!p) notFound();
+  const copy = getProductCopy(p.slug);
   const trail = categoryTrail(p.category);
   const also = secondaryCategories(p);
   const trailText = (slug: string) => categoryTrail(slug).map((t) => t.name).join(" > ");
@@ -77,7 +80,7 @@ export default async function ProductPage({ params }: Props) {
     mpn: p.model ?? undefined,
     brand: { "@type": "Brand", name: p.brand },
     image: p.images,
-    description: p.short || p.name,
+    description: copy ? copy.paragraphs[0] : p.short || p.name,
     category: also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category),
   };
   if (offers) ld.offers = offers;
@@ -90,8 +93,17 @@ export default async function ProductPage({ params }: Props) {
       { "@type": "ListItem", position: trail.length + 2, name: p.name, item: `${SITE}/shop/${p.slug}` },
     ],
   };
+  const faqLd = copy?.faqs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: copy.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      }
+    : null;
+  const intro = copy ? copy.intro : p.short;
   return (
     <ShopShell>
+      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
         <nav className="mb-6 text-xs text-[#6e6860]" aria-label="Breadcrumb">
@@ -114,7 +126,7 @@ export default async function ProductPage({ params }: Props) {
               {p.sku ? `SKU: ${p.sku}` : ""}
               {p.model ? ` · Model: ${p.model}` : ""}
             </p>
-            {p.short && <p className="mt-4 text-[#4a453f]">{p.short}</p>}
+            {intro && <p className="mt-4 text-[#4a453f]">{intro}</p>}
             {also.length > 0 && (
               <p className="mt-3 text-xs text-[#6e6860]">
                 Also listed in:{" "}
@@ -176,7 +188,28 @@ export default async function ProductPage({ params }: Props) {
             )}
           </div>
         </div>
-        {p.descriptionHtml && (
+        {copy ? (
+          <div className="mt-12 max-w-4xl">
+            <h2 className="mb-4 text-2xl font-bold" style={playfair}>About the {copy.type}</h2>
+            <div className="space-y-4 text-[#4a453f]">
+              {copy.paragraphs.map((para, i) => (
+                <p key={i}>{para}</p>
+              ))}
+            </div>
+            <h2 className="mb-4 mt-10 text-2xl font-bold" style={playfair}>Frequently asked questions</h2>
+            <div className="divide-y divide-[#e8e0d4] border-y border-[#e8e0d4]">
+              {copy.faqs.map((f) => (
+                <details key={f.q} className="group py-4">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-semibold text-[#171614]">
+                    <span>{f.q}</span>
+                    <span aria-hidden="true" className="text-orange-600 transition group-open:rotate-45">+</span>
+                  </summary>
+                  <p className="mt-3 text-[#4a453f]">{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        ) : p.descriptionHtml && (
           <div className="mt-12 max-w-4xl">
             <h2 className="mb-4 text-2xl font-bold" style={playfair}>Description</h2>
             <div
