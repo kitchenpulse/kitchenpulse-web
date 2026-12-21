@@ -136,7 +136,7 @@ export default function KitchenHvacPage() {
         </p>
         <h1
           className="max-w-3xl text-4xl font-black leading-tight tracking-tight md:text-5xl"
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           Commercial kitchen HVAC &amp; exhaust contractor in India
         </h1>
@@ -177,7 +177,7 @@ export default function KitchenHvacPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>
           What kitchen HVAC includes
         </h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">
@@ -205,7 +205,7 @@ export default function KitchenHvacPage() {
 
       <section className="bg-[#171614]">
         <div className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>How a Kitchen Pulse HVAC project runs</h2>
+          <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>How a Kitchen Pulse HVAC project runs</h2>
           <ol className="mt-10 space-y-8">
             {STEPS.map((step, i) => (
               <li key={step.title} className="flex gap-5">
@@ -225,7 +225,7 @@ export default function KitchenHvacPage() {
       </section>
 
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-20">
-        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "'Playfair Display', Georgia, serif" }}>
+        <h2 className="text-2xl font-bold md:text-3xl" style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}>
           Built for new kitchens and live upgrades
         </h2>
         <p className="mt-4 max-w-3xl text-[#b0aaa2] leading-relaxed">

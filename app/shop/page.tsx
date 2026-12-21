@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import ShopImage from "@/components/shop/ShopImage";
 import ShopListing from "@/components/shop/ShopListing";
 import ShopShell from "@/components/shop/ShopShell";
 import ShopSearch from "@/components/shop/ShopSearch";
@@ -79,15 +80,20 @@ export default async function ShopPage({
           </Link>
         </div>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-          {SHOP_DEPARTMENTS.map((d) => (
+          {SHOP_DEPARTMENTS.map((d, index) => (
             <Link
               key={d.slug}
               href={`/shop/category/${d.slug}`}
               className="group overflow-hidden rounded-sm border border-[#e8e0d4] bg-white no-underline transition-colors hover:border-[#171614]"
             >
-              <div className="aspect-[4/3] bg-[#fbfaf6]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={d.image} alt="" className="h-full w-full object-contain p-3 transition-transform duration-300 group-hover:scale-[1.04]" />
+              <div className="relative aspect-[4/3] bg-[#fbfaf6]">
+                <ShopImage
+                  src={d.image}
+                  alt=""
+                  sizes="(max-width: 639px) calc(50vw - 22px), (max-width: 1023px) calc(33vw - 24px), 240px"
+                  priority={index < 4}
+                  className="object-contain p-3 transition-transform duration-300 group-hover:scale-[1.04]"
+                />
               </div>
               <div className="border-t border-[#efe8dc] px-3 py-2.5">
                 <p className="font-medium text-[#171614]">{d.label}</p>

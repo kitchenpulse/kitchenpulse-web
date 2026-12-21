@@ -107,7 +107,6 @@ const StrategicLocationIntelligenceSection = () => {
     <>
       {/* Google Fonts only — cannot be expressed in Tailwind */}
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
         @keyframes sli-ken-burns {
           from { transform: scale(1); }
           to   { transform: scale(1.06); }
@@ -126,7 +125,7 @@ const StrategicLocationIntelligenceSection = () => {
         id="location"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -152,7 +151,7 @@ const StrategicLocationIntelligenceSection = () => {
 
             <h2
               className={`text-[clamp(42px,5.5vw,76px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] mb-7 ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Where{" "}
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Location</em>
@@ -229,7 +228,7 @@ const StrategicLocationIntelligenceSection = () => {
               </div>
               <div
                 className="text-[17px] font-bold leading-[1.25] text-[#f2efe9]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Prime Real Estate, Placed Right
               </div>
@@ -263,7 +262,7 @@ const StrategicLocationIntelligenceSection = () => {
                 {/* Ghost number */}
                 <span
                   className="absolute top-4 right-5 text-[72px] font-black leading-none text-white/[0.06] select-none group-hover:text-orange-500/[0.07] transition-colors duration-300"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                 >
                   0{index + 1}
                 </span>
@@ -271,7 +270,7 @@ const StrategicLocationIntelligenceSection = () => {
                 <span className="text-[26px] mb-5 block">{item.icon}</span>
                 <h3
                   className="text-[19px] font-bold leading-[1.25] text-[#f2efe9] mb-3"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                 >
                   {item.label}
                 </h3>
@@ -293,7 +292,7 @@ const StrategicLocationIntelligenceSection = () => {
             </p>
             <h3
               className="text-[clamp(24px,2.5vw,34px)] font-bold leading-[1.2] text-[#f2efe9] mb-4"
-              style={{ fontFamily: "'Playfair Display', serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
             >
               Sourcing That Goes{" "}
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Beyond</em>{" "}

@@ -31,7 +31,6 @@ const Footer = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap');
 
         .kp-footer-text {
           font-size: 13px;
@@ -57,14 +56,14 @@ const Footer = () => {
       <footer
         ref={footerRef}
         className={isShop ? "border-t border-[#e0d8cc] bg-[#efe8dc] text-[#171614]" : "border-t border-white/[0.10] bg-[#0f0e0d] text-[#f2efe9]"}
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         <div className={`px-5 sm:px-12 lg:px-20 py-16 sm:py-20 ${fade()}`}>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-14">
             <div>
               <h3
                 className={`text-[28px] sm:text-[32px] leading-[1.25] max-w-[280px] ${isShop ? "text-[#171614]" : "text-[#f2efe9]"}`}
-                style={{ fontFamily: "'Playfair Display', serif", fontWeight: 700 }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif", fontWeight: 700 }}
               >
                 Built to help F&amp;B brands scale with clarity and confidence.
               </h3>

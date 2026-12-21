@@ -92,7 +92,7 @@ const LogoBadge = ({
   return (
     <div
       className={`${baseClass} ${sizeClass} ${textClass}`}
-      style={{ fontFamily: "'Playfair Display', serif" }}
+      style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
     >
       {initials}
     </div>
@@ -138,13 +138,12 @@ const Testimonials: React.FC = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
       `}</style>
 
       <section
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
         ref={sectionRef}
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -166,7 +165,7 @@ const Testimonials: React.FC = () => {
             </div>
             <h2
               className={`text-[clamp(36px,4.5vw,60px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Partners Who<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Trust the Pulse.</em>
@@ -214,7 +213,7 @@ const Testimonials: React.FC = () => {
               <div>
                 <div
                   className="text-[64px] font-black leading-[0.8] text-orange-500 opacity-30 mb-3.5 select-none"
-                  style={{ fontFamily: "'Playfair Display', serif" }}
+                  style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                 >
                   "
                 </div>
@@ -249,7 +248,7 @@ const Testimonials: React.FC = () => {
                 <div>
                   <div
                     className="text-[36px] font-black leading-none text-orange-500 opacity-30 mb-2.5 select-none"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     "
                   </div>

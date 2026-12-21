@@ -153,14 +153,13 @@ const ServicesSection = () => {
   return (
     <>
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
       `}</style>
 
       <section
         id="services"
         ref={sectionRef}
         className="relative bg-[#0f0e0d] text-[#f2efe9] overflow-hidden"
-        style={{ fontFamily: "'DM Sans', sans-serif" }}
+        style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
       >
         {/* Grain overlay */}
         <div
@@ -190,7 +189,7 @@ const ServicesSection = () => {
             </div>
             <h2
               className={`text-[clamp(38px,5vw,66px)] font-black leading-none tracking-[-0.02em] text-[#f2efe9] ${fade(heroVisible, "delay-100")}`}
-              style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+              style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
             >
               Our Complete<br />
               <em className="text-orange-500" style={{ fontStyle: "italic" }}>Solution</em><br />
@@ -234,7 +233,7 @@ const ServicesSection = () => {
                     </div>
                     <span
                       className="text-[44px] font-black leading-none text-white/[0.08] select-none group-hover:text-orange-100 transition-colors duration-300"
-                      style={{ fontFamily: "'Playfair Display', serif" }}
+                      style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                     >
                       0{i + 1}
                     </span>
@@ -245,7 +244,7 @@ const ServicesSection = () => {
                   </p>
                   <h3
                     className="text-[16px] font-bold leading-[1.25] text-[#f2efe9] mb-2.5"
-                    style={{ fontFamily: "'Playfair Display', serif" }}
+                    style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
                   >
                     {service.title}
                   </h3>
@@ -271,7 +270,7 @@ const ServicesSection = () => {
             <div>
               <h3
                 className="text-[clamp(22px,2.5vw,28px)] font-bold text-[#f2efe9]"
-                style={{ fontFamily: "'Playfair Display', serif" }}
+                style={{ fontFamily: "var(--font-playfair), 'Playfair Display', serif" }}
               >
                 Ready to map your next kitchen?
               </h3>

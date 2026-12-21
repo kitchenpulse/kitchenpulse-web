@@ -22,6 +22,7 @@ const HeroSection: React.FC = () => {
           alt="Chef plating dishes in a commercial kitchen"
           fill
           priority
+          fetchPriority="high"
           sizes="100vw"
           className="object-cover"
           style={{ filter: "brightness(0.55) saturate(0.75)" }}
@@ -82,7 +83,7 @@ const HeroSection: React.FC = () => {
           className={`text-[clamp(44px,6.5vw,90px)] font-black leading-none tracking-[-0.025em] text-[#f2efe9] max-w-[780px] mb-7 transition-all duration-[750ms] ease-out delay-[150ms] ${
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-5"
           }`}
-          style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
+          style={{ fontFamily: "var(--font-playfair), 'Playfair Display', Georgia, serif" }}
         >
           Powering Brands
           <br />
@@ -99,7 +100,7 @@ const HeroSection: React.FC = () => {
           className={`text-[clamp(15px,1.6vw,18px)] font-light leading-[1.75] text-[#b0aaa2] max-w-[520px] mb-11 transition-all duration-700 ease-out delay-[280ms] ${
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-[18px]"
           }`}
-          style={{ fontFamily: "'DM Sans', sans-serif" }}
+          style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
         >
           End-to-end solutions across real estate, infrastructure, culinary
           innovation, staffing, and digital growth — all under one roof.
@@ -127,7 +128,7 @@ const HeroSection: React.FC = () => {
           className={`inline-flex max-w-full items-center gap-2.5 rounded-full border border-white/20 bg-[#f2efe9]/95 px-3.5 py-2 text-[13px] leading-snug text-[#171614] no-underline shadow-[0_6px_20px_rgba(0,0,0,0.25)] transition-all duration-700 ease-out delay-[480ms] hover:bg-white mb-20 md:mb-0 ${
             visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
           }`}
-          style={{ fontFamily: "'DM Sans', sans-serif" }}
+          style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
         >
           <span className="inline-flex shrink-0 items-center rounded-full bg-[#0f766e] px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-[0.12em] text-white">
             New
@@ -141,7 +142,6 @@ const HeroSection: React.FC = () => {
       </div>
 
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap');
         @keyframes heroZoom {
           from { transform: scale(1.04); }
           to   { transform: scale(1.0); }
