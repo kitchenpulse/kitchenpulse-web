@@ -21,5 +21,5 @@ export function PulsePantryMark({
 }
 
 export function PulsePantrySubline({ className = "" }: { className?: string }) {
-  return <p className={className}>Equipment and smallware store by Kitchen Pulse</p>;
+  return <p className={className}>Commercial kitchen equipment store by Kitchen Pulse</p>;
 }

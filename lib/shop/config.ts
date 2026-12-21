@@ -19,14 +19,14 @@ export const SHOP_PAGE_SIZE = 24;
 /** Public name of the e-store. Product schema brand/seller stay "Kitchen Pulse". */
 export const STORE_NAME = "The Pulse Pantry";
 export const STORE_NAME_BY = "The Pulse Pantry by Kitchen Pulse";
-export const STORE_SUBLINE = "Equipment and smallware store by Kitchen Pulse";
-export const STORE_META_TITLE = "The Pulse Pantry – Equipment & Smallware Store by Kitchen Pulse";
+export const STORE_SUBLINE = "Commercial kitchen equipment store by Kitchen Pulse";
+export const STORE_META_TITLE = "The Pulse Pantry – Commercial Kitchen Equipment Store by Kitchen Pulse";
 export const STORE_META_DESCRIPTION =
-  "Buy commercial kitchen equipment, refrigeration, cookware, smallwares, tableware, packaging and hotel supplies online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery.";
+  "Buy commercial kitchen equipment, refrigeration and hotel supplies online from The Pulse Pantry by Kitchen Pulse. GST invoice, pan-India delivery.";
 export const STORE_FROM_EMAIL = "The Pulse Pantry by Kitchen Pulse <onboarding@resend.dev>";
 
-export const STORE_PRODUCT_COUNT = 3542;
-export const STORE_PRODUCT_COUNT_LABEL = "3,500+";
+export const STORE_PRODUCT_COUNT = 1692;
+export const STORE_PRODUCT_COUNT_LABEL = "1,600+";
 export const SHIPS_ON_ORDER_NOTE = "Ships on order, dispatch time confirmed on call";
 /** Shown on fabricated / made-to-order products that have no listed price. */
 export const FABRICATED_COPY = "Ping us for the price.";

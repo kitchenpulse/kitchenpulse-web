@@ -59,7 +59,7 @@ export default async function ShopPage({
         />
         <PulsePantrySubline className="mt-3 text-[15px] font-medium tracking-wide text-[#3f3a36]" />
         <p className="mt-4 max-w-2xl text-[#4a453f]">
-          Shop {STORE_PRODUCT_COUNT_LABEL} commercial equipment and smallwares. Prices exclude GST. Pay by bank
+          Shop {STORE_PRODUCT_COUNT_LABEL} commercial kitchen equipment. Prices exclude GST. Pay by bank
           transfer after checkout — our team will call to confirm the order and logistics.
         </p>
         <div className="mt-6">

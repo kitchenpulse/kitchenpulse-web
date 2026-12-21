@@ -25,10 +25,10 @@ const TILES = [
     image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
-    slug: "cookware-smallwares-tableware",
-    label: "Cookware, Smallwares & Tableware",
-    href: "/shop/category/cookware-smallwares-tableware",
-    image: "/shop-img/avon-premium-tri-ply-frying-pan-24-cm-even-heating-durable-induction-safe/0.webp",
+    slug: "fabricated-products",
+    label: "Fabricated products",
+    href: "/shop/category/fabricated-products",
+    image: "/shop-img/ss-work-table-cross-braced/0.webp",
   },
 ] as const;
 

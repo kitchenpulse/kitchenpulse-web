@@ -134,7 +134,7 @@ const HeroSection: React.FC = () => {
             New
           </span>
           <span className="min-w-0">
-            The Pulse Pantry – shop 3,500+ equipment &amp; smallwares
+            The Pulse Pantry – shop 1,600+ commercial kitchen equipment
             <span aria-hidden="true"> →</span>
           </span>
         </Link>
