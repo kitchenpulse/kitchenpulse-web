@@ -48,7 +48,7 @@ export default function EquipmentPageView({ page }: Props) {
       name: "Kitchen Pulse",
       url: SITE,
       email: "info@kitchenpulse.in",
-      telephone: "+91-91676-36653",
+      telephone: "+91-90827-36776",
       address: REGISTERED_OFFICE_POSTAL_ADDRESS,
     },
     areaServed: "India",

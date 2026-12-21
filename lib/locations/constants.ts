@@ -3,7 +3,7 @@ import type { LocationRegion, ServiceSlug } from "./types";
 export const SITE = "https://kitchenpulse.in";
 
 export const CONTACT_EMAIL = "info@kitchenpulse.in";
-export const CONTACT_PHONE_DISPLAY = "+91 91676 36653";
+export const CONTACT_PHONE_DISPLAY = "+91 90827 36776";
 
 // Registered office as on the GST certificate (clients do not visit it).
 export const NAP_STREET =

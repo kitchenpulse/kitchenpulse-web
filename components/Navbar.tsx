@@ -7,7 +7,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, ChevronDown, ShoppingBag } from "lucide-react";
 import StoreHeader from "@/components/shop/StoreHeader";
 
-const WHATSAPP_NUMBER = "919167636653";
+const WHATSAPP_NUMBER = "919082736776";
 const WHATSAPP_MESSAGE = "Hi! I'd like to book a consultation with Kitchen Pulse.";
 const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 

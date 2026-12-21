@@ -31,7 +31,7 @@ export default function JsonLd() {
           {
             "@type": "ContactPoint",
             contactType: "sales",
-            telephone: "+91-91676-36653",
+            telephone: "+91-90827-36776",
             email: "info@kitchenpulse.in",
             areaServed: "IN",
             availableLanguage: ["English", "Hindi"],
@@ -46,7 +46,7 @@ export default function JsonLd() {
           "LPG gas bank and gas pipeline installation",
         ],
         email: "info@kitchenpulse.in",
-        telephone: "+91-91676-36653",
+        telephone: "+91-90827-36776",
         address: REGISTERED_OFFICE_POSTAL_ADDRESS,
         description:
           "End-to-end F&B and D2C growth partner: restaurant real estate, civil and HVAC, commercial kitchen equipment, staffing, culinary innovation, and aggregator digital marketing across India.",
@@ -65,7 +65,7 @@ export default function JsonLd() {
         name: "Kitchen Pulse",
         url: "https://kitchenpulse.in",
         image: "https://kitchenpulse.in/apple-touch-icon.png",
-        telephone: "+91-91676-36653",
+        telephone: "+91-90827-36776",
         email: "info@kitchenpulse.in",
         address: REGISTERED_OFFICE_POSTAL_ADDRESS,
         areaServed: AREA_SERVED,

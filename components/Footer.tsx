@@ -97,10 +97,10 @@ const Footer = () => {
             <div>
               <p className="kp-footer-heading">Phone</p>
               <a
-                href="tel:+919167636653"
+                href="tel:+919082736776"
                 className={`mt-3 inline-block font-medium no-underline hover:underline min-h-[44px] leading-[44px] ${isShop ? "text-[#c2410c]" : "kp-footer-text text-[#f97316]"}`}
               >
-                +91 91676 36653
+                +91 90827 36776
               </a>
             </div>
           </div>
