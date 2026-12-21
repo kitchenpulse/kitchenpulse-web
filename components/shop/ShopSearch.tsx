@@ -15,7 +15,7 @@ export default function ShopSearch({
         id={hero ? "shop-hero-q" : "shop-header-q"}
         name="q"
         defaultValue={defaultValue}
-        placeholder="Search equipment, tableware, brands…"
+        placeholder="Search equipment, brands…"
         className={`min-w-0 flex-1 border border-[#e0d8cc] bg-white text-[#171614] placeholder:text-[#8c8680] focus:border-orange-500 focus:outline-none ${
           hero ? "rounded-sm sm:rounded-l-sm sm:rounded-r-none px-4 py-3.5 text-base" : "rounded-l-sm px-3 py-2 text-sm"
         }`}

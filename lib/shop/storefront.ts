@@ -60,11 +60,6 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/mukunda-foods-chip-dump-warmx/0.webp",
   },
   {
-    slug: "tableware",
-    label: "Tableware",
-    image: "/shop-img/arcoroc-broadway-coupe-cocktail-glass-25-cl-carton-of-12-pc/0.webp",
-  },
-  {
     slug: "hotel-supplies",
     label: "Hotel supplies",
     image: "/shop-img/walthr-ird-room-service-trolley-stainless-frame-1050-x-280-x-190-mm/0.webp",
@@ -83,7 +78,6 @@ export const SHOP_TOP_BRANDS = [
   "Vitamix",
   "Spar",
   "Voltas",
-  "Arcoroc",
   "Polair Opus",
   "Radax",
 ] as const;
@@ -101,7 +95,6 @@ export const SHOP_BRAND_LOGOS: Record<(typeof SHOP_TOP_BRANDS)[number], string> 
   Vitamix: "/brands/vitamix.svg",
   Spar: "/brands/spar.png",
   Voltas: "/brands/voltas.png",
-  Arcoroc: "/brands/arcoroc.png",
   "Polair Opus": "/brands/polair-opus.png",
   Radax: "/brands/radax.png",
 };
@@ -118,7 +111,6 @@ const POPULAR_SLUGS = [
   "sirman-eldorado-8-electric-fryer-8-liter-capacity",
   "spar-sp-25ma-planetary-mixer",
   "celfrost-b20-glasswasher-30-racks-hr-compact-stainless-steel-design",
-  "arcoroc-copa-glass-cocktail-serving-24-pc-carton",
 ];
 
 export function brandToSlug(brand: string) {

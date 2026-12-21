@@ -25,10 +25,10 @@ const TILES = [
     image: "/shop-img/sirman-eldorado-8-electric-fryer-8-liter-capacity/0.webp",
   },
   {
-    slug: "tableware",
-    label: "Tableware",
-    href: "/shop/category/tableware",
-    image: "/shop-img/arcoroc-broadway-coupe-cocktail-glass-25-cl-carton-of-12-pc/0.webp",
+    slug: "fabricated-products",
+    label: "Fabricated products",
+    href: "/shop/category/fabricated-products",
+    image: "/shop-img/ss-work-table-cross-braced/0.webp",
   },
 ] as const;
 

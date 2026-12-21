@@ -298,10 +298,10 @@ add(r"\btin\b|\bcans?\b|canned", "canned-products", cur=["sauces-condiments-mari
 add(r"cheese sauce|cheeze sauce", "sauces-condiments-marinades", ["dairy-chilled-ingredients"], cur=["dairy-chilled-ingredients"])
 add(r"bread ?crumb", "bakery-ingredients", cur=["frozen-ingredients-iqf-products"])
 
-# Smallwares (incl. cookware) and Food Packaging are retired from the store,
-# the same way as Food and Beverage. Their category URLs redirect to /shop;
-# the former combined department redirects to Tableware.
-RETIRED_ROOTS = ["smallwares", "food-packaging"]
+# Smallwares (incl. cookware), Tableware and Food Packaging are retired from
+# the store, the same way as Food and Beverage. Their category URLs and the
+# former combined department URL redirect to /shop.
+RETIRED_ROOTS = ["smallwares", "tableware", "food-packaging"]
 RETIRED_CATEGORY_SLUGS = [
     "202-gn-pans-lids",
     "304-gn-pans-lids",
@@ -399,6 +399,26 @@ RETIRED_CATEGORY_SLUGS = [
     "wrap-box",
     "wrapping-sealing-materials",
     "wraps-and-rolls",
+    "beer-pilsner-glasses",
+    "bowls",
+    "carafes-jugs-decanters",
+    "chafing-dishes-buffet-displays",
+    "cocktail-martini-glasses",
+    "cups-mugs-saucers",
+    "cutlery-flatware",
+    "dessert-specialty-glasses",
+    "drinking-glasses",
+    "plates",
+    "serving-bowls-shared-dishes",
+    "serving-platters-board",
+    "serving-trays",
+    "shot-liqueur-glasses",
+    "table-accessories",
+    "tableware",
+    "tea-coffee-ware-sets",
+    "tumblers-highballs",
+    "water-juice-glasses",
+    "wine-stemware",
     "cookware-smallwares-tableware",
 ]
 
@@ -540,8 +560,8 @@ def main():
             cats.remove(cm.pop(slug))
 
     # Drop the Smallwares category (every subcategory under it, including
-    # cookware) and the Food Packaging department, with every product in them.
-    # Tableware becomes its own top-level department.
+    # cookware), the Tableware department and the Food Packaging department,
+    # with every product in them.
     def descendants(slug):
         out = {slug} if slug in cm else set()
         changed = True
@@ -559,8 +579,6 @@ def main():
     prods = [p for p in prods if p["category"] not in gone]
     for slug in gone:
         cats.remove(cm.pop(slug))
-    if "tableware" in cm:
-        cm["tableware"]["parent"] = None
     if "cookware-smallwares-tableware" in cm:
         cats.remove(cm.pop("cookware-smallwares-tableware"))
         gone.add("cookware-smallwares-tableware")
@@ -579,10 +597,7 @@ def main():
     for slug in FOOD_CATEGORIES:
         redirects.setdefault(slug, None)
     for slug in RETIRED_CATEGORY_SLUGS:
-        if slug == "cookware-smallwares-tableware":
-            redirects.setdefault(slug, "tableware")
-        else:
-            redirects.setdefault(slug, None)
+        redirects.setdefault(slug, None)
     for slug in list(redirects):
         if slug in cm:
             dest = redirects[slug]
