@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { categoryTrail, getProduct, secondaryCategories } from "@/lib/shop/data";
+import { retiredProductDestination } from "@/lib/shop/retired-redirects";
 import { isQuoteOnly } from "@/lib/shop/types";
 import { brandToSlug } from "@/lib/shop/storefront";
 import Gallery from "@/components/shop/Gallery";
@@ -37,6 +38,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ProductPage({ params }: Props) {
   const { slug } = await params;
+  // Retired products and merged duplicate slugs.
+  const retiredTo = retiredProductDestination(slug);
+  if (retiredTo) permanentRedirect(retiredTo);
   const p = getProduct(slug);
   if (!p) notFound();
   const trail = categoryTrail(p.category);

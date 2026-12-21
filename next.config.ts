@@ -1,24 +1,4 @@
-import fs from "node:fs";
-import path from "node:path";
 import type { NextConfig } from "next";
-
-// Shop categories that were merged into another one when the catalogue was re-mapped.
-// slug -> destination category slug (null = the store home).
-const categoryRedirects: Record<string, string | null> = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), "data", "shop", "category-redirects.json"), "utf8"),
-);
-// Retired food products and brands that no longer have any products in the store.
-const retiredProducts: string[] = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-products.json"), "utf8"),
-);
-const retiredBrands: string[] = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), "data", "shop", "retired-brands.json"), "utf8"),
-);
-// Product URLs from the first catalogue import whose duplicate listing was merged
-// into the same model under a new slug on 2 Dec 2026. Old slug -> current slug.
-const productSlugRedirects: Record<string, string> = JSON.parse(
-  fs.readFileSync(path.join(process.cwd(), "data", "shop", "product-slug-redirects.json"), "utf8"),
-);
 
 const nextConfig: NextConfig = {
   images: {
@@ -75,26 +55,6 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      ...Object.entries(categoryRedirects).map(([from, to]) => ({
-        source: `/shop/category/${from}`,
-        destination: to ? `/shop/category/${to}` : "/shop",
-        permanent: true,
-      })),
-      ...retiredProducts.map((slug) => ({
-        source: `/shop/${slug}`,
-        destination: "/shop",
-        permanent: true,
-      })),
-      ...Object.entries(productSlugRedirects).map(([from, to]) => ({
-        source: `/shop/${from}`,
-        destination: `/shop/${to}`,
-        permanent: true,
-      })),
-      ...retiredBrands.map((slug) => ({
-        source: `/shop/brand/${slug}`,
-        destination: "/shop",
-        permanent: true,
-      })),
       // Page renamed when the consulting service was broadened; the old URL
       // was in an earlier sitemap and now returns 404.
       {

@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import ShopListing from "@/components/shop/ShopListing";
 import ShopShell from "@/components/shop/ShopShell";
 import { BrandLogo } from "@/components/shop/BrandLogo";
 import type { ShopQuery } from "@/lib/shop/data";
 import { brandLogoSrc, getBrandBySlug } from "@/lib/shop/storefront";
+import { isRetiredBrand } from "@/lib/shop/retired-redirects";
 import { playfair } from "@/components/shop/styles";
 import { STORE_NAME, listingQuoteMessage } from "@/lib/shop/config";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
@@ -25,6 +26,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function BrandPage({ params, searchParams }: Props) {
   const { slug } = await params;
+  // Brands that no longer have any products in the store.
+  if (isRetiredBrand(slug)) permanentRedirect("/shop");
   const b = getBrandBySlug(slug);
   if (!b || b.count === 0) notFound();
   const query = { ...(await searchParams), brand: b.name };

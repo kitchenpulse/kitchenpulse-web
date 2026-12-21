@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import ShopListing from "@/components/shop/ShopListing";
 import ShopShell from "@/components/shop/ShopShell";
 import { categoryTrail, childCategories, getCategory } from "@/lib/shop/data";
+import { retiredCategoryDestination } from "@/lib/shop/retired-redirects";
 import type { ShopQuery } from "@/lib/shop/data";
 import { playfair } from "@/components/shop/styles";
 import { FABRICATED_COPY, FABRICATED_SIZE_NOTE, listingQuoteMessage } from "@/lib/shop/config";
@@ -28,6 +29,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CategoryPage({ params, searchParams }: Props) {
   const { slug } = await params;
+  // Categories removed or merged in earlier catalogue clean-ups.
+  const retiredTo = retiredCategoryDestination(slug);
+  if (retiredTo) permanentRedirect(retiredTo);
   const c = getCategory(slug);
   // Empty categories (no products) are not listed anywhere, but their URLs were
   // reachable before. Send them permanently to the nearest parent that has products.
