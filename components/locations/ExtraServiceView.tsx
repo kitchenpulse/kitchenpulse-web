@@ -190,7 +190,7 @@ export default function ExtraServiceView({ page }: { page: ExtraPage }) {
               {CONTACT_EMAIL}
             </a>
             {" · "}
-            <a href="tel:+919167636653" className={linkClass}>
+            <a href="tel:+919082736776" className={linkClass}>
               {CONTACT_PHONE_DISPLAY}
             </a>
           </p>

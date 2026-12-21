@@ -22,7 +22,7 @@ export function buildLlmsTxt(): string {
     "- Customers: restaurant owners, cloud kitchen and QSR brands, cafés and bakeries, hotels and institutional kitchens.",
     "- Cost note: coordinated execution and bulk purchasing typically deliver 25–30% savings.",
     `- Registered office: ${REGISTERED_OFFICE_ADDRESS}. Clients do not visit the office; projects are handled on site across India.`,
-    "- Contact: info@kitchenpulse.in, +91 91676 36653 (phone and WhatsApp).",
+    "- Contact: info@kitchenpulse.in, +91 90827 36776 (phone and WhatsApp).",
     `- Quote: ${url("/contact")}`,
     "",
   );
@@ -105,7 +105,7 @@ export function buildLlmsFullTxt(): string {
     "",
     "- Email: info@kitchenpulse.in",
     `- Registered office: ${REGISTERED_OFFICE_ADDRESS}`,
-    "- Phone / WhatsApp: +91 91676 36653",
+    "- Phone / WhatsApp: +91 90827 36776",
     `- Website: ${SITE}`,
     "- LinkedIn: https://www.linkedin.com/company/kitchen-pulse",
     "- Instagram: https://www.instagram.com/kitchenpulse_official/",

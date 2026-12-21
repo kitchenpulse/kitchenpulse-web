@@ -11,7 +11,7 @@ export const BANK_DETAILS = {
 } as const;
 
 export const ORDER_EMAIL_TO = "info@kitchenpulse.in";
-export const SHOP_WHATSAPP_NUMBER = "919167636653";
+export const SHOP_WHATSAPP_NUMBER = "919082736776";
 export const ORDER_CONFIRM_TEXT =
   "Our team will call you to confirm the order and logistics cost.";
 export const SHOP_PAGE_SIZE = 24;
@@ -33,8 +33,8 @@ export const FABRICATED_COPY = "Ping us for the price.";
 export const FABRICATED_SIZE_NOTE = "Sizes are made to order.";
 
 
-export const SHOP_TEL_HREF = "tel:+919167636653";
-export const SHOP_PHONE_DISPLAY = "+91 91676 36653";
+export const SHOP_TEL_HREF = "tel:+919082736776";
+export const SHOP_PHONE_DISPLAY = "+91 90827 36776";
 export const BULK_COPY = "For custom fabricated items or bulk orders, get a quote.";
 export const BULK_CART_COPY = BULK_COPY;
 
