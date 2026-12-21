@@ -298,6 +298,110 @@ add(r"\btin\b|\bcans?\b|canned", "canned-products", cur=["sauces-condiments-mari
 add(r"cheese sauce|cheeze sauce", "sauces-condiments-marinades", ["dairy-chilled-ingredients"], cur=["dairy-chilled-ingredients"])
 add(r"bread ?crumb", "bakery-ingredients", cur=["frozen-ingredients-iqf-products"])
 
+# Smallwares (incl. cookware) and Food Packaging are retired from the store,
+# the same way as Food and Beverage. Their category URLs redirect to /shop;
+# the former combined department redirects to Tableware.
+RETIRED_ROOTS = ["smallwares", "food-packaging"]
+RETIRED_CATEGORY_SLUGS = [
+    "202-gn-pans-lids",
+    "304-gn-pans-lids",
+    "acrylic-containers",
+    "acrylic-packaging-and-tin-boxes",
+    "aluminium-container",
+    "areca-leaf-plates",
+    "bagasse-containers",
+    "bagasse-plates-meal-trays",
+    "bags-pouches",
+    "baking-equipments-tools",
+    "baking-tools-pastry-accessories",
+    "bamboo-baskets",
+    "bar-beverage-tools",
+    "beverage-cereal-dispensers",
+    "bottles",
+    "bread-bags",
+    "burger-box",
+    "cake-box",
+    "clamshell-boxes",
+    "coffee-tea-tools",
+    "coffee-tools-press",
+    "compostable-bags",
+    "cookware",
+    "cup-carriers",
+    "cup-dispensers-lid-organizers",
+    "cups-lids-beverage-packaging",
+    "customized-branded-packaging",
+    "cutlery-straws",
+    "dispensers-condiment-tools",
+    "disposable-tableware",
+    "food-box",
+    "food-containers-carriers",
+    "food-packaging",
+    "fries-pouch",
+    "glass-jar",
+    "gloves-food-safety-consumables",
+    "gn-pans-trays-hotel-pans",
+    "jars-bottles-rigid-containers",
+    "kitchen-storage-tools",
+    "kitchen-utensils-hand-tools",
+    "kitchen-utensils-tools",
+    "knives-cutting-tools",
+    "knives-tools",
+    "kot-rolls-holders",
+    "lids",
+    "lids-pot-accessories",
+    "matcha-specialty-tea-tools",
+    "meal-trays",
+    "measuring-mixing-tools",
+    "measuring-portioning-tools",
+    "mixing-bowls-colanders",
+    "mixing-bowls-food-prep-containers",
+    "non-woven-bags",
+    "noodle-wok-box",
+    "paper-and-corrugated-boxes",
+    "paper-bags",
+    "paper-cups",
+    "paper-tray",
+    "paper-tubs-and-bowls",
+    "pet-glasses",
+    "pet-jars",
+    "pizza-accessories",
+    "pizza-box",
+    "plastic-containers",
+    "plastic-food-pans",
+    "plastic-paper-bagasse-containers",
+    "pocket-thermometers",
+    "polycarbonate-gn-pans-lids",
+    "pots-pans-cookware",
+    "reusable-glasses",
+    "salt-pepper-mills",
+    "sandwich-box",
+    "sauce-pans-milk-pans",
+    "sealing-cans",
+    "smallwares",
+    "squeeze-bottles-dispensers",
+    "stand-up-pouches",
+    "steamers",
+    "stock-pots-casseroles",
+    "storage-organisation-tools",
+    "straws",
+    "sushi-mats",
+    "tamper-proof-containers",
+    "tea-coffee-urns",
+    "thermometers-food-safety-tools",
+    "tin-boxes",
+    "tissue-napkins-hygiene-paper",
+    "tissue-paper",
+    "toilet-roll",
+    "trays",
+    "weighing-scale",
+    "woks-kadai-pans",
+    "wooden-cutlery",
+    "wrap-box",
+    "wrapping-sealing-materials",
+    "wraps-and-rolls",
+    "cookware-smallwares-tableware",
+]
+
 # ---------------------------------------------------------------- secondary-only rules
 # (regex, extra slug, current top-level gate). Applied after the primary is chosen.
 ALSO = [
@@ -324,7 +428,8 @@ def main():
             c = {"slug": slug, "name": name, "parent": parent, "image": None, "count": 0}
             cats.append(c); cm[slug] = c
     for slug, parent in REPARENT.items():
-        cm[slug]["parent"] = parent
+        if slug in cm and (parent is None or parent in cm):
+            cm[slug]["parent"] = parent
     for slug, name in RENAME.items():
         if slug in cm: cm[slug]["name"] = name
 
@@ -434,12 +539,50 @@ def main():
         if slug in cm:
             cats.remove(cm.pop(slug))
 
+    # Drop the Smallwares category (every subcategory under it, including
+    # cookware) and the Food Packaging department, with every product in them.
+    # Tableware becomes its own top-level department.
+    def descendants(slug):
+        out = {slug} if slug in cm else set()
+        changed = True
+        while changed:
+            changed = False
+            for c in cats:
+                if c["parent"] in out and c["slug"] not in out:
+                    out.add(c["slug"]); changed = True
+        return out
+
+    gone = set()
+    for root in RETIRED_ROOTS:
+        gone |= descendants(root)
+    retired_more = [p for p in prods if p["category"] in gone]
+    prods = [p for p in prods if p["category"] not in gone]
+    for slug in gone:
+        cats.remove(cm.pop(slug))
+    if "tableware" in cm:
+        cm["tableware"]["parent"] = None
+    if "cookware-smallwares-tableware" in cm:
+        cats.remove(cm.pop("cookware-smallwares-tableware"))
+        gone.add("cookware-smallwares-tableware")
+    if retired_more:
+        left = {brand_to_slug(p["brand"]) for p in prods}
+        retired_brands = sorted(set(retired_brands) | {
+            brand_to_slug(p["brand"]) for p in retired_more if brand_to_slug(p["brand"]) not in left
+        })
+        retired_products = sorted(set(retired_products) | {p["slug"] for p in retired_more})
+        newly_retired = newly_retired + retired_more
+
     # retire merged categories (their URLs redirect, see category-redirects.json)
     # FOOD_CATEGORIES is always written so a later re-run (when those
     # categories are already gone from the tree) cannot drop the redirects.
     redirects = {k: v for k, v in MERGED.items()}
     for slug in FOOD_CATEGORIES:
         redirects.setdefault(slug, None)
+    for slug in RETIRED_CATEGORY_SLUGS:
+        if slug == "cookware-smallwares-tableware":
+            redirects.setdefault(slug, "tableware")
+        else:
+            redirects.setdefault(slug, None)
     for slug in list(redirects):
         if slug in cm:
             dest = redirects[slug]

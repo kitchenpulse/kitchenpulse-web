@@ -370,8 +370,8 @@ function SiteNavbar() {
         {barOpen && (
           <div className="kp-announce" role="region" aria-label="The Pulse Pantry announcement">
             <Link href="/shop" onClick={closeMobileMenu}>
-              <span className="hidden sm:inline">The Pulse Pantry is live – shop commercial kitchen equipment &amp; smallwares</span>
-              <span className="sm:hidden">The Pulse Pantry is live – shop equipment &amp; smallwares</span>
+              <span className="hidden sm:inline">The Pulse Pantry is live – shop commercial kitchen equipment &amp; tableware</span>
+              <span className="sm:hidden">The Pulse Pantry is live – shop equipment &amp; tableware</span>
             </Link>
             <button
               type="button"

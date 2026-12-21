@@ -34,8 +34,8 @@ export function buildLlmsTxt(): string {
   lines.push(`- [F&B launch consulting](${url("/services/fnb-launch-consulting")}): concept, menu, location support and launch planning.`);
   lines.push(`- [All services](${url("/services")})`, "");
 
-  lines.push("## The Pulse Pantry (equipment and smallware store)", "");
-  lines.push(`- [The Pulse Pantry by Kitchen Pulse](${url("/shop")}): online store for commercial kitchen equipment and smallware. Orders are confirmed by phone with our team; payment is by bank transfer. For custom fabricated items or bulk orders, get a quote.`, "");
+  lines.push("## The Pulse Pantry (equipment and tableware store)", "");
+  lines.push(`- [The Pulse Pantry by Kitchen Pulse](${url("/shop")}): online store for commercial kitchen equipment and tableware. Orders are confirmed by phone with our team; payment is by bank transfer. For custom fabricated items or bulk orders, get a quote.`, "");
 
   lines.push("## City pages", "");
   lines.push(`- [All locations](${url("/locations")})`);

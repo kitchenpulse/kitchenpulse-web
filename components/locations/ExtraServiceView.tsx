@@ -178,7 +178,7 @@ export default function ExtraServiceView({ page }: { page: ExtraPage }) {
             <Link href="/guides" className={linkClass}>
               buyer guides
             </Link>
-            , or browse kitchen and smallware supplies in{" "}
+            , or browse kitchen equipment and tableware in{" "}
             <Link href="/shop" className={linkClass}>
               The Pulse Pantry
             </Link>

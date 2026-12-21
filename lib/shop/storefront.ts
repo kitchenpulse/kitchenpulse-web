@@ -60,14 +60,9 @@ export const SHOP_DEPARTMENTS: { slug: string; label: string; image: string }[] 
     image: "/shop-img/mukunda-foods-chip-dump-warmx/0.webp",
   },
   {
-    slug: "cookware-smallwares-tableware",
-    label: "Cookware, Smallwares & Tableware",
-    image: "/shop-img/avon-premium-tri-ply-frying-pan-24-cm-even-heating-durable-induction-safe/0.webp",
-  },
-  {
-    slug: "food-packaging",
-    label: "Packaging",
-    image: "/shop-img/white-bagasse-3-compartment-square-meal-tray-with-lid-biodegradable-meal-tray/0.webp",
+    slug: "tableware",
+    label: "Tableware",
+    image: "/shop-img/arcoroc-broadway-coupe-cocktail-glass-25-cl-carton-of-12-pc/0.webp",
   },
   {
     slug: "hotel-supplies",

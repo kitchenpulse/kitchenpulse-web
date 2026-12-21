@@ -1,7 +1,7 @@
 import { FileText, Phone, Truck, Wrench } from "lucide-react";
 
 const BADGES = [
-  { icon: Truck, title: "Pan-India delivery", body: "We ship equipment and smallwares across India." },
+  { icon: Truck, title: "Pan-India delivery", body: "We ship equipment and tableware across India." },
   { icon: FileText, title: "GST invoice", body: "Every order is billed with a GST invoice." },
   { icon: Phone, title: "Order confirmed on a call", body: "Our team calls to confirm the order and logistics." },
   { icon: Wrench, title: "Installation available", body: "Ask us to arrange installation where the equipment needs it." },

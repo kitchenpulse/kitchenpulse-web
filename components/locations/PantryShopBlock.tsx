@@ -7,7 +7,7 @@ export const PANTRY_CATEGORY_LINKS = [
   { href: "/shop/category/refrigeration", label: "Refrigeration" },
   { href: "/shop/category/cooking-equipments", label: "Cooking" },
   { href: "/shop/category/food-preparation-machines", label: "Food prep" },
-  { href: "/shop/category/smallwares", label: "Smallwares" },
+  { href: "/shop/category/tableware", label: "Tableware" },
 ] as const;
 
 /**
@@ -40,10 +40,10 @@ export default function PantryShopBlock({ cityName }: { cityName: string }) {
           className="mt-5 max-w-3xl text-2xl font-bold leading-tight md:text-3xl"
           style={playfair}
         >
-          Shop equipment and smallwares online at The Pulse Pantry by Kitchen Pulse
+          Shop equipment and tableware online at The Pulse Pantry by Kitchen Pulse
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-[#3f3a36]">
-          Browse prices and order cooking, refrigeration, prep and smallwares for
+          Browse prices and order cooking, refrigeration, prep and tableware for
           your {cityName} kitchen. For a specified line, install or a full
           fit-out, use the quote button on this page — our team will handle it
           on site.
