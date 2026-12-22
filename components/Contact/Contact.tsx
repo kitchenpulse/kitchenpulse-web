@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState } from "react";
+import Link from "next/link";
 
 const contactDetails = [
   
@@ -269,6 +270,25 @@ ${formData.message}
                     </Wrapper>
                   );
                 })}
+                <Link
+                  href="/support"
+                  className="ct-info-item-w group relative flex items-start gap-4 px-5 py-5 min-h-[72px] bg-[#171614] border border-white/[0.10] no-underline cursor-pointer transition-all duration-300 hover:border-orange-500/30 hover:bg-[#1c1916] overflow-hidden"
+                >
+                  <div className="ct-info-bar" />
+                  <div className="w-[38px] h-[38px] flex-shrink-0 flex items-center justify-center bg-[#24211e] border border-white/[0.10] text-[#8c8680] transition-all duration-300 group-hover:border-orange-500/30 group-hover:text-orange-500 group-hover:bg-orange-500/10">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ width: 18, height: 18 }}>
+                      <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-[9px] font-medium tracking-[0.2em] uppercase text-[#6e6860] mb-1.5 transition-colors duration-300 group-hover:text-orange-500">
+                      Existing Client Support
+                    </p>
+                    <p className="text-[13px] font-light leading-[1.75] text-[#b0aaa2] transition-colors duration-300 group-hover:text-[#f2efe9]">
+                      Raise an issue or track ticket status →
+                    </p>
+                  </div>
+                </Link>
               </div>
             </div>
 

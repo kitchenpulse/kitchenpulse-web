@@ -65,6 +65,7 @@ const nextConfig: NextConfig = {
       // Common legacy / guessed aliases that would otherwise 404.
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/contact-us", destination: "/contact", permanent: true },
+      { source: "/raise-issue", destination: "/support", permanent: true },
       { source: "/home", destination: "/", permanent: true },
       { source: "/index", destination: "/", permanent: true },
       { source: "/index.html", destination: "/", permanent: true },

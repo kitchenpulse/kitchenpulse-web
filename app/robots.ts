@@ -26,11 +26,11 @@ const AI_AND_SEARCH_BOTS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/api/"] },
+      { userAgent: "*", allow: "/", disallow: ["/api/", "/support/admin"] },
       ...AI_AND_SEARCH_BOTS.map((userAgent) => ({
         userAgent,
         allow: "/",
-        disallow: ["/api/"],
+        disallow: ["/api/", "/support/admin"],
       })),
     ],
     sitemap: "https://kitchenpulse.in/sitemap.xml",
