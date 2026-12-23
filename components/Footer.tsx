@@ -131,6 +131,9 @@ const Footer = () => {
               <Link href="/contact" className="no-underline hover:text-orange-500">
                 Contact
               </Link>
+              <Link href="/support" className="no-underline hover:text-orange-500">
+                Support / Raise an Issue
+              </Link>
             </div>
             <div className="mt-6 text-center">
               <p className={`text-[12px] font-light tracking-[0.05em] ${isShop ? "text-[#5c564e]" : "text-[#8c8680]"}`}>

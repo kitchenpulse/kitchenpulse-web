@@ -43,3 +43,7 @@ next-env.d.ts
 # python
 __pycache__/
 *.pyc
+
+# local support dev storage
+.local-tickets/
+/public/uploads-dev/
