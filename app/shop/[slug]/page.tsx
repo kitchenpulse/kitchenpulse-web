@@ -4,6 +4,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { categoryTrail, getProduct, secondaryCategories } from "@/lib/shop/data";
 import { retiredProductDestination } from "@/lib/shop/retired-redirects";
 import { isQuoteOnly } from "@/lib/shop/types";
+import { productJsonLd } from "@/lib/shop/product-schema";
 import { brandToSlug } from "@/lib/shop/storefront";
 import Gallery from "@/components/shop/Gallery";
 import AddToCart from "@/components/shop/AddToCart";
@@ -47,44 +48,9 @@ export default async function ProductPage({ params }: Props) {
   const also = secondaryCategories(p);
   const trailText = (slug: string) => categoryTrail(slug).map((t) => t.name).join(" > ");
   const quoteOnly = isQuoteOnly(p);
-  const offers = quoteOnly
-    ? undefined
-    : p.variants.length > 1
-      ? {
-          "@type": "AggregateOffer",
-          priceCurrency: "INR",
-          lowPrice: Math.min(...p.variants.map((v) => v.price ?? 0)),
-          highPrice: Math.max(...p.variants.map((v) => v.price ?? 0)),
-          offerCount: p.variants.length,
-          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/BackOrder",
-        }
-      : {
-          "@type": "Offer",
-          url: `${SITE}/shop/${p.slug}`,
-          priceCurrency: "INR",
-          price: p.price,
-          priceSpecification: {
-            "@type": "UnitPriceSpecification",
-            price: p.price,
-            priceCurrency: "INR",
-            valueAddedTaxIncluded: false,
-          },
-          availability: p.inStock ? "https://schema.org/InStock" : "https://schema.org/BackOrder",
-          itemCondition: "https://schema.org/NewCondition",
-          seller: { "@type": "Organization", name: "Kitchen Pulse" },
-        };
-  const ld: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: p.name,
-    sku: p.sku ?? undefined,
-    mpn: p.model ?? undefined,
-    brand: { "@type": "Brand", name: p.brand },
-    image: p.images,
-    description: p.short || p.name,
-    category: also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category),
-  };
-  if (offers) ld.offers = offers;
+  const category = also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category);
+  // null for quote-only products and products without a real photo (see lib/shop/product-schema.ts).
+  const ld = productJsonLd(p, category);
   const crumbs = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -96,7 +62,7 @@ export default async function ProductPage({ params }: Props) {
   };
   return (
     <ShopShell>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      {ld && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
         <nav className="mb-6 text-xs text-[#6e6860]" aria-label="Breadcrumb">
             <Link href="/shop" className="no-underline hover:text-orange-600">The Pulse Pantry</Link>
