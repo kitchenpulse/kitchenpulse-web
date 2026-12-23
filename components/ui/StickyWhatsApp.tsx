@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { whatsappUrl } from "@/components/ui/CtaButtons";
 
 const MESSAGE = "Hi! I'd like to book a consultation with Kitchen Pulse.";
@@ -9,6 +10,10 @@ const MESSAGE = "Hi! I'd like to book a consultation with Kitchen Pulse.";
  * (bottom-right, above typical footer bands; 44px+ tap target).
  */
 export default function StickyWhatsApp() {
+  const pathname = usePathname();
+  // On phones the floating button overlaps the "Submit Issue Ticket" button on
+  // /support, so a tap there opens WhatsApp instead of submitting the ticket.
+  if (pathname === "/support" || pathname?.startsWith("/support/")) return null;
   return (
     <a
       href={whatsappUrl(MESSAGE)}

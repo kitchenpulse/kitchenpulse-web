@@ -18,7 +18,6 @@ import {
 } from "lucide-react";
 import {
   MAX_PHOTOS,
-  MAX_PHOTO_BYTES,
   SUPPORT_PHONE_DISPLAY,
   formatIst,
   normalizeIndianMobile,
@@ -26,6 +25,18 @@ import {
   type PublicTicketView,
 } from "@/lib/tickets/types";
 import { StatusBadge } from "@/components/Support/StatusBadge";
+import {
+  looksLikeImage,
+  preparePhotosForUpload,
+} from "@/lib/tickets/compressPhotos";
+
+type FieldId = "contactNumber" | "brandName" | "outletLocation" | "email" | "issueDescription";
+
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function formatMb(bytes: number): string {
+  return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+}
 
 type Tab = "raise" | "track";
 
@@ -62,10 +73,19 @@ export default function SupportPortal() {
   const [photos, setPhotos] = useState<LocalPhoto[]>([]);
   const [dragActive, setDragActive] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [preparingPhotos, setPreparingPhotos] = useState(false);
   const [formError, setFormError] = useState<string | null>(null);
+  const [photoError, setPhotoError] = useState<string | null>(null);
+  const [invalidField, setInvalidField] = useState<FieldId | null>(null);
+  // Bumped on every failed attempt so the error scrolls into view even if the message repeats.
+  const [errorNonce, setErrorNonce] = useState(0);
   const [created, setCreated] = useState<CreatedResponse | null>(null);
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const submitErrorRef = useRef<HTMLDivElement>(null);
+  const photoErrorRef = useRef<HTMLDivElement>(null);
+  const successRef = useRef<HTMLDivElement>(null);
+  const submitLockRef = useRef(false);
 
   // Track status state
   const [lookupId, setLookupId] = useState(initialTicketParam);
@@ -121,23 +141,21 @@ export default function SupportPortal() {
   }, [initialTicketParam, fetchTicketStatus]);
 
   function addFiles(fileList: FileList | File[]) {
-    setFormError(null);
+    setPhotoError(null);
     const incoming = Array.from(fileList);
     const next: LocalPhoto[] = [...photos];
+    const problems: string[] = [];
 
     for (const file of incoming) {
       if (next.length >= MAX_PHOTOS) {
-        setFormError(`You can attach up to ${MAX_PHOTOS} photos.`);
+        problems.push(`You can attach up to ${MAX_PHOTOS} photos. Extra photos were not added.`);
         break;
       }
-      if (!file.type.startsWith("image/")) {
-        setFormError(`"${file.name}" is not an image file.`);
+      if (!looksLikeImage(file)) {
+        problems.push(`"${file.name}" is not an image file.`);
         continue;
       }
-      if (file.size > MAX_PHOTO_BYTES) {
-        setFormError(`"${file.name}" is larger than 5 MB. Please choose a smaller photo.`);
-        continue;
-      }
+      // No size rejection here: large photos are compressed in the browser on submit.
       next.push({
         id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
         file,
@@ -145,6 +163,12 @@ export default function SupportPortal() {
       });
     }
     setPhotos(next);
+    if (problems.length) {
+      setPhotoError(problems.join(" "));
+      requestAnimationFrame(() => {
+        photoErrorRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
   }
 
   function removePhoto(id: string) {
@@ -155,50 +179,158 @@ export default function SupportPortal() {
     });
   }
 
+  function showSubmitError(message: string, field: FieldId | null = null) {
+    setFormError(message);
+    setInvalidField(field);
+    setErrorNonce((n) => n + 1);
+  }
+
+  // After a failed submit, bring the error next to the Submit button into view.
+  useEffect(() => {
+    if (!formError || errorNonce === 0) return;
+    const t = window.setTimeout(() => {
+      submitErrorRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 50);
+    return () => window.clearTimeout(t);
+  }, [formError, errorNonce]);
+
+  // Bring the success screen (ticket number) into view.
+  useEffect(() => {
+    if (!created) return;
+    const t = window.setTimeout(() => {
+      successRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 50);
+    return () => window.clearTimeout(t);
+  }, [created]);
+
+  function clearFieldError(field: FieldId) {
+    if (invalidField === field) {
+      setInvalidField(null);
+      setFormError(null);
+    }
+  }
+
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (submitLockRef.current) return;
     setFormError(null);
+    setInvalidField(null);
 
+    if (!contactNumber.trim()) {
+      showSubmitError("Please enter your contact number.", "contactNumber");
+      return;
+    }
     if (!normalizeIndianMobile(contactNumber)) {
-      setFormError("Please enter a valid 10-digit Indian mobile number (e.g. 98765 43210).");
+      showSubmitError(
+        "Please enter a valid 10-digit Indian mobile number (e.g. 98765 43210).",
+        "contactNumber",
+      );
       return;
     }
     if (brandName.trim().length < 2) {
-      setFormError("Please enter your brand name.");
+      showSubmitError("Please enter your brand name.", "brandName");
       return;
     }
     if (outletLocation.trim().length < 2) {
-      setFormError("Please enter the outlet location.");
+      showSubmitError("Please enter the outlet location.", "outletLocation");
+      return;
+    }
+    if (email.trim() && !EMAIL_RE.test(email.trim())) {
+      showSubmitError(
+        "Please enter a valid email address, or leave the email field blank.",
+        "email",
+      );
       return;
     }
     if (issueDescription.trim().length < 5) {
-      setFormError("Please describe the issue in a bit more detail.");
+      showSubmitError(
+        "Please describe the issue in a bit more detail (at least 5 characters).",
+        "issueDescription",
+      );
       return;
     }
 
+    submitLockRef.current = true;
     setSubmitting(true);
     try {
+      // Compress photos in the browser so the upload stays under the hosting limit.
+      let uploadPhotos: File[] = photos.map((p) => p.file);
+      if (photos.length > 0) {
+        setPreparingPhotos(true);
+        try {
+          const prepared = await preparePhotosForUpload(uploadPhotos);
+          if (prepared.error) {
+            setPhotoError(prepared.error);
+            showSubmitError(prepared.error);
+            return;
+          }
+          uploadPhotos = prepared.files;
+        } catch {
+          const msg =
+            "We couldn't prepare your photos for upload. Please remove them and try again, or submit without photos.";
+          setPhotoError(msg);
+          showSubmitError(msg);
+          return;
+        } finally {
+          setPreparingPhotos(false);
+        }
+      }
+
       const fd = new FormData();
       fd.set("contactNumber", contactNumber.trim());
       fd.set("brandName", brandName.trim());
       fd.set("outletLocation", outletLocation.trim());
       fd.set("issueDescription", issueDescription.trim());
       if (email.trim()) fd.set("email", email.trim());
-      for (const p of photos) {
-        fd.append("photos", p.file, p.file.name);
-      }
-
-      const res = await fetch("/api/support/tickets", {
-        method: "POST",
-        body: fd,
+      uploadPhotos.forEach((file, i) => {
+        fd.append("photos", file, file.name || `photo-${i + 1}.jpg`);
       });
-      const data = (await res.json()) as CreatedResponse & { error?: string };
-      if (!res.ok || !data.ticket) {
-        setFormError(data.error || "Could not submit your ticket. Please try again.");
+
+      let res: Response;
+      try {
+        res = await fetch("/api/support/tickets", {
+          method: "POST",
+          body: fd,
+        });
+      } catch {
+        showSubmitError(
+          "Could not reach the server. Please check your internet connection and try again, or WhatsApp us.",
+        );
         return;
       }
 
-      setCreated(data);
+      // Parse safely: errors from the hosting layer (e.g. 413) are plain text, not JSON.
+      const raw = await res.text().catch(() => "");
+      let data: (Partial<CreatedResponse> & { error?: string }) | null = null;
+      try {
+        data = raw ? (JSON.parse(raw) as Partial<CreatedResponse> & { error?: string }) : null;
+      } catch {
+        data = null;
+      }
+
+      if (!res.ok || !data?.ticket) {
+        if (data?.error) {
+          showSubmitError(data.error);
+        } else if (res.status === 413) {
+          showSubmitError(
+            "Your photos are too large to upload. Please remove a photo or try smaller photos, then submit again.",
+          );
+        } else if (res.status === 429) {
+          showSubmitError("Too many attempts. Please wait a minute and try again, or WhatsApp us.");
+        } else if (res.status >= 500) {
+          showSubmitError(
+            `The server couldn't save your ticket (error ${res.status}). Please try again in a moment, or WhatsApp us.`,
+          );
+        } else {
+          showSubmitError(
+            `Could not submit your ticket (error ${res.status}). Please try again, or WhatsApp us.`,
+          );
+        }
+        return;
+      }
+
+      setCreated(data as CreatedResponse);
+      setPhotoError(null);
       // Clear form
       setContactNumber("");
       setBrandName("");
@@ -208,9 +340,13 @@ export default function SupportPortal() {
       photos.forEach((p) => URL.revokeObjectURL(p.previewUrl));
       setPhotos([]);
     } catch {
-      setFormError("Network error while submitting. Please try again or WhatsApp us.");
+      showSubmitError(
+        "Something went wrong while submitting. Please try again, or WhatsApp us.",
+      );
     } finally {
+      submitLockRef.current = false;
       setSubmitting(false);
+      setPreparingPhotos(false);
     }
   }
 
@@ -229,6 +365,12 @@ export default function SupportPortal() {
     void fetchTicketStatus(ticketId, true);
   }
 
+  const fieldClass = (field: FieldId) =>
+    `${inputClass} ${
+      invalidField === field
+        ? "!border-red-500 ring-1 ring-red-500/60"
+        : ""
+    }`;
   const inputClass =
     "w-full bg-[#171614] border border-white/[0.12] px-4 py-3 text-[14px] text-[#f2efe9] placeholder:text-[#6e6860] focus:border-orange-500/60 focus:bg-[#1c1916] focus:outline-none transition-colors";
   const labelClass =
@@ -236,7 +378,7 @@ export default function SupportPortal() {
 
   return (
     <section
-      className="relative min-h-screen bg-[#0f0e0d] text-[#f2efe9] pt-[96px] pb-24"
+      className="relative min-h-screen bg-[#0f0e0d] text-[#f2efe9] pt-[96px] pb-44 sm:pb-24"
       style={{ fontFamily: "var(--font-dm-sans), 'DM Sans', sans-serif" }}
     >
       {/* Subtle warm radial glow */}
@@ -304,7 +446,12 @@ export default function SupportPortal() {
         {tab === "raise" && (
           <div className="mt-8">
             {created ? (
-              <div className="border border-orange-500/30 bg-[#171614] p-6 sm:p-10">
+              <div
+                ref={successRef}
+                role="status"
+                aria-live="polite"
+                className="scroll-mt-32 border border-orange-500/30 bg-[#171614] p-6 sm:p-10"
+              >
                 <div className="flex items-start gap-4">
                   <div className="w-11 h-11 flex-shrink-0 flex items-center justify-center bg-emerald-500/15 border border-emerald-400/30 text-emerald-300">
                     <CheckCircle2 className="w-6 h-6" />
@@ -416,14 +563,9 @@ export default function SupportPortal() {
             ) : (
               <form
                 onSubmit={handleSubmit}
+                noValidate
                 className="border border-white/[0.10] bg-[#171614] p-6 sm:p-10 space-y-6"
               >
-                {formError && (
-                  <div className="flex items-start gap-3 p-4 border border-red-500/40 bg-red-500/10 text-red-200 text-[13px]">
-                    <AlertCircle className="w-4 h-4 mt-0.5 flex-shrink-0 text-red-400" />
-                    <span>{formError}</span>
-                  </div>
-                )}
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                   <div>
@@ -434,11 +576,16 @@ export default function SupportPortal() {
                       id="contactNumber"
                       type="tel"
                       inputMode="tel"
+                      autoComplete="tel"
                       required
+                      aria-invalid={invalidField === "contactNumber" || undefined}
                       value={contactNumber}
-                      onChange={(e) => setContactNumber(e.target.value)}
+                      onChange={(e) => {
+                        setContactNumber(e.target.value);
+                        clearFieldError("contactNumber");
+                      }}
                       placeholder="e.g. 98765 43210"
-                      className={inputClass}
+                      className={fieldClass("contactNumber")}
                     />
                     <p className="mt-1.5 text-[11px] text-[#8c8680]">
                       10-digit Indian mobile number (for WhatsApp &amp; call updates)
@@ -454,10 +601,14 @@ export default function SupportPortal() {
                       type="text"
                       required
                       maxLength={120}
+                      aria-invalid={invalidField === "brandName" || undefined}
                       value={brandName}
-                      onChange={(e) => setBrandName(e.target.value)}
+                      onChange={(e) => {
+                        setBrandName(e.target.value);
+                        clearFieldError("brandName");
+                      }}
                       placeholder="e.g. Presto, Urban Tadka"
-                      className={inputClass}
+                      className={fieldClass("brandName")}
                     />
                   </div>
                 </div>
@@ -472,10 +623,14 @@ export default function SupportPortal() {
                       type="text"
                       required
                       maxLength={200}
+                      aria-invalid={invalidField === "outletLocation" || undefined}
                       value={outletLocation}
-                      onChange={(e) => setOutletLocation(e.target.value)}
+                      onChange={(e) => {
+                        setOutletLocation(e.target.value);
+                        clearFieldError("outletLocation");
+                      }}
                       placeholder="e.g. Koramangala, Bengaluru"
-                      className={inputClass}
+                      className={fieldClass("outletLocation")}
                     />
                   </div>
 
@@ -486,11 +641,17 @@ export default function SupportPortal() {
                     <input
                       id="email"
                       type="email"
+                      inputMode="email"
+                      autoComplete="email"
                       maxLength={160}
+                      aria-invalid={invalidField === "email" || undefined}
                       value={email}
-                      onChange={(e) => setEmail(e.target.value)}
+                      onChange={(e) => {
+                        setEmail(e.target.value);
+                        clearFieldError("email");
+                      }}
                       placeholder="you@yourbrand.com"
-                      className={inputClass}
+                      className={fieldClass("email")}
                     />
                   </div>
                 </div>
@@ -504,10 +665,14 @@ export default function SupportPortal() {
                     rows={5}
                     required
                     maxLength={3000}
+                    aria-invalid={invalidField === "issueDescription" || undefined}
                     value={issueDescription}
-                    onChange={(e) => setIssueDescription(e.target.value)}
+                    onChange={(e) => {
+                      setIssueDescription(e.target.value);
+                      clearFieldError("issueDescription");
+                    }}
                     placeholder="Describe the equipment, HVAC, electrical, or fit-out issue, when it started, and any error codes..."
-                    className={`${inputClass} resize-y`}
+                    className={`${fieldClass("issueDescription")} resize-y`}
                   />
                 </div>
 
@@ -516,7 +681,7 @@ export default function SupportPortal() {
                   <label className={labelClass}>
                     Photos of the Issue{" "}
                     <span className="text-[#6e6860] normal-case tracking-normal">
-                      (Optional — up to {MAX_PHOTOS} photos, max 5 MB each)
+                      (Optional — up to {MAX_PHOTOS} photos; large photos are compressed automatically)
                     </span>
                   </label>
 
@@ -586,7 +751,54 @@ export default function SupportPortal() {
                       ))}
                     </div>
                   )}
+                  {photos.length > 0 && (
+                    <p className="mt-2 text-[11px] text-[#8c8680]">
+                      {photos.length} photo{photos.length === 1 ? "" : "s"} attached (
+                      {formatMb(photos.reduce((s, p) => s + p.file.size, 0))} before compression).
+                      Large photos are compressed automatically when you submit.
+                    </p>
+                  )}
+                  {photoError && (
+                    <div
+                      ref={photoErrorRef}
+                      role="alert"
+                      className="mt-3 flex items-start gap-2.5 p-3 border border-red-500/40 bg-red-500/10 text-red-200 text-[13px]"
+                    >
+                      <AlertCircle className="w-4 h-4 mt-0.5 flex-shrink-0 text-red-400" />
+                      <span>{photoError}</span>
+                    </div>
+                  )}
                 </div>
+
+                {/* Submit error: shown right above the Submit button so it is visible on phones */}
+                {formError && (
+                  <div
+                    ref={submitErrorRef}
+                    role="alert"
+                    aria-live="assertive"
+                    data-testid="support-submit-error"
+                    className="flex items-start gap-3 p-4 border border-red-500/50 bg-red-500/10 text-red-200 text-[14px] leading-relaxed"
+                  >
+                    <AlertCircle className="w-4 h-4 mt-1 flex-shrink-0 text-red-400" />
+                    <span>
+                      <strong className="font-semibold text-red-100">Ticket not submitted. </strong>
+                      {formError}
+                      {invalidField && (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const el = document.getElementById(invalidField);
+                            el?.scrollIntoView({ behavior: "smooth", block: "center" });
+                            (el as HTMLElement | null)?.focus({ preventScroll: true });
+                          }}
+                          className="ml-2 underline text-red-100 cursor-pointer"
+                        >
+                          Go to field
+                        </button>
+                      )}
+                    </span>
+                  </div>
+                )}
 
                 <div className="pt-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-white/[0.08]">
                   <p className="text-[12px] text-[#8c8680]">
@@ -606,7 +818,7 @@ export default function SupportPortal() {
                     {submitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        Submitting Ticket...
+                        {preparingPhotos ? "Preparing Photos..." : "Submitting Ticket..."}
                       </>
                     ) : (
                       "Submit Issue Ticket"
