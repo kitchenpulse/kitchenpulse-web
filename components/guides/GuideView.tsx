@@ -123,11 +123,13 @@ export default function GuideView({ guide }: { guide: Guide }) {
                 </a>
               </li>
             ))}
-            <li>
-              <a href="#faq" className="no-underline hover:text-orange-500">
-                Frequently asked questions
-              </a>
-            </li>
+            {guide.faqSchemaOnly ? null : (
+              <li>
+                <a href="#faq" className="no-underline hover:text-orange-500">
+                  Frequently asked questions
+                </a>
+              </li>
+            )}
           </ol>
         </div>
       </section>
@@ -199,6 +201,7 @@ export default function GuideView({ guide }: { guide: Guide }) {
         ))}
       </article>
 
+      {guide.faqSchemaOnly ? null : (
       <section id="faq" className="scroll-mt-28 border-t border-white/[0.10] bg-[#171614]">
         <div className="mx-auto max-w-3xl px-6 py-14 md:py-16">
           <h2 className="text-2xl font-bold md:text-3xl" style={playfair}>
@@ -216,6 +219,7 @@ export default function GuideView({ guide }: { guide: Guide }) {
           </dl>
         </div>
       </section>
+      )}
 
       <section className="border-t border-white/[0.10]">
         <div className="mx-auto max-w-3xl px-6 py-12">
