@@ -134,5 +134,10 @@
  "tumblers-highballs": null,
  "water-juice-glasses": null,
  "wine-stemware": null,
- "cookware-smallwares-tableware": null
+ "cookware-smallwares-tableware": null,
+ "wall-shelves": "storage-racking",
+ "shelving-racking-systems": "storage-racking",
+ "dustbin": "waste-recycling-systems",
+ "cleaning-janitorial-storage": "storage-handling",
+ "ingredient-storage-bins": "storage-handling"
 }
