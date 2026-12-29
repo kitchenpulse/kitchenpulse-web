@@ -2,11 +2,17 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { addToCart } from "@/lib/shop/cart";
 import { inr, withGst } from "@/lib/shop/format";
+import { lineDeliveryCharge } from "@/lib/shop/pricing";
 import type { ShopVariant } from "@/lib/shop/types";
 import { inputClass } from "./styles";
-import { SHIPS_ON_ORDER_NOTE } from "@/lib/shop/config";
+import {
+  DELIVERY_ESTIMATE_DAYS,
+  SHIPS_ON_ORDER_NOTE,
+  isOnlineOrdersUiEnabled,
+} from "@/lib/shop/config";
 
 type Props = {
   slug: string;
@@ -20,12 +26,31 @@ type Props = {
 };
 
 export default function AddToCart(props: Props) {
+  const router = useRouter();
   const [vid, setVid] = useState(props.variants[0]?.id ?? "");
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
+  const onlineOrders = isOnlineOrdersUiEnabled();
+
   const v = props.variants.find((x) => x.id === vid);
   const price = v?.price ?? props.price;
   const mrp = v ? v.mrp : props.mrp;
+  const deliveryEst = onlineOrders ? lineDeliveryCharge(price * qty) : 0;
+
+  function addCurrentItem() {
+    addToCart({
+      slug: props.slug,
+      variantId: v?.id ?? null,
+      name: props.name,
+      variantName: v && props.variants.length > 1 ? v.name : null,
+      image: v?.image ?? props.image,
+      price,
+      gstRate: props.gstRate,
+      qty,
+      shipsOnOrder: !props.inStock,
+    });
+  }
+
   return (
     <div className="space-y-4">
       <div>
@@ -34,7 +59,10 @@ export default function AddToCart(props: Props) {
           {mrp && mrp > price ? <span className="text-sm text-[#8c8680] line-through">{inr(mrp)}</span> : null}
         </div>
         <p className="text-sm text-[#8c8680]">
-          {props.gstRate ? `+ ${props.gstRate}% GST · ${inr(withGst(price, props.gstRate))} incl. GST` : "No GST"} · Logistics confirmed on call
+          {props.gstRate ? `+ ${props.gstRate}% GST · ${inr(withGst(price, props.gstRate))} incl. GST` : "No GST"}
+          {onlineOrders
+            ? ` · Delivery ${inr(deliveryEst)} (ships within ${DELIVERY_ESTIMATE_DAYS} days)`
+            : " · Logistics confirmed on call"}
         </p>
       </div>
       {props.variants.length > 1 && (
@@ -64,23 +92,25 @@ export default function AddToCart(props: Props) {
         <button
           type="button"
           onClick={() => {
-            addToCart({
-              slug: props.slug,
-              variantId: v?.id ?? null,
-              name: props.name,
-              variantName: v && props.variants.length > 1 ? v.name : null,
-              image: v?.image ?? props.image,
-              price,
-              gstRate: props.gstRate,
-              qty,
-              shipsOnOrder: !props.inStock,
-            });
+            addCurrentItem();
             setAdded(true);
           }}
           className="min-h-[44px] rounded-sm bg-orange-500 px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-white hover:bg-orange-600"
         >
           Add to cart
         </button>
+        {onlineOrders && (
+          <button
+            type="button"
+            onClick={() => {
+              addCurrentItem();
+              router.push("/shop/checkout");
+            }}
+            className="min-h-[44px] rounded-sm border border-[#171614] bg-[#171614] px-6 py-3 text-[12px] font-medium uppercase tracking-[0.14em] text-white hover:bg-[#2a2724]"
+          >
+            Buy now
+          </button>
+        )}
         {added && (
           <Link href="/shop/cart" className="text-sm text-orange-500">
             Added — view cart →
