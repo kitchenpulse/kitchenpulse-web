@@ -54,10 +54,16 @@ export default async function BrandPage({ params, searchParams }: Props) {
           {b.name}
         </h1>
       )}
-      <p className="mb-3 max-w-3xl text-sm leading-relaxed text-[#4a453f]">
-        {b.name} equipment and supplies from Kitchen Pulse for restaurants, cloud kitchens, QSRs, cafés and hotel kitchens.
-        Prices exclude GST. We can include these products in a pan-India fit-out, with HVAC and stainless fabrication planned on the same job.
-      </p>
+      {b.slug === "western" ? (
+        <p className="mb-3 max-w-3xl text-sm leading-relaxed text-[#4a453f]">
+          Find Western Refrigeration chest freezers, scooping parlour and eutectic freezers, combi coolers and visi coolers at Kitchen Pulse. Open any product to check its listed capacity and dimensions, and our team can include it in a kitchen fit-out if you are planning one.
+        </p>
+      ) : (
+          <p className="mb-3 max-w-3xl text-sm leading-relaxed text-[#4a453f]">
+            {b.name} equipment and supplies from Kitchen Pulse for restaurants, cloud kitchens, QSRs, cafés and hotel kitchens.
+            Prices exclude GST. We can include these products in a pan-India fit-out, with HVAC and stainless fabrication planned on the same job.
+          </p>
+      )}
       <p className="mb-4 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
       <BulkDiscountCallout
         message={listingQuoteMessage(b.name)}

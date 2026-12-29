@@ -20,5 +20,6 @@ All marks below were copied from each brand’s official website or Wikimedia Co
 | `arcoroc.png` | Arcoroc | Official Arc International site, [arc-intl.com](https://www.arc-intl.com/en/) (`/files/uploads/2023/07/arcoroc-arcintl.png`) |
 | `polair-opus.png` | Polair Opus | Wordmark cut from the Polair Opus product catalogue supplied for the store (vector artwork rendered at 600 dpi, charcoal on transparent ground) |
 | `radax.png` | Radax | Wordmark cut from the Radax Speed Oven brochure supplied for the store (rendered at 600 dpi, charcoal on transparent ground) |
+| `western.png` | Western | Official site header logo, [westernequipments.com](https://westernequipments.com/) (`/wp-content/uploads/2025/01/western-head-logo-2025.png`) |
 
 The Pulse Pantry store header uses the ‘PP’ monogram at `/shop/pp-icon.svg` (the main site logo at `/assets/bg.png` is unchanged).
