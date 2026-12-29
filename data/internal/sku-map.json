@@ -17253,6 +17253,366 @@
       "brand": "Kitchen Pulse",
       "model": "KP-MS3T28",
       "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1022",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-bain-marie",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1023",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-with-valve-4-pan",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1024",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-with-valve-6-pan",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1025",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1026",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1027",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1028",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1029",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1030",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1031",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1032",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1033",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1034",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-crusher-electric-double-blade-dlx",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1035",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-crusher-electric-single-blade-eco",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1036",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-electric-power-550w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1037",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-electric-power-chicken-grill-machine-4-7-kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1038",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-gas-power-chicken-grill-machine-190w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1039",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-tilting-braising-pan-40-l",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1040",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-bread-slicer-31-slice-for-jumbo-bread",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0404",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cake-display-counter",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0405",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-132-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 132",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0406",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-192-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 192",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0407",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-232-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 232",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0408",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-332-ltrs-sd",
+      "brand": "Celfrost",
+      "model": "CF 332",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0409",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-60-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0410",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-210-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 210",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0411",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-310-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 310",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0412",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-410-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 410",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0413",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-111-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 111",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0414",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-311-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 311",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0415",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-411-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 411",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0416",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-511-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 511",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0417",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-60-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0418",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-611-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 611",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0419",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-332-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 332",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0420",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-432-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 432",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0421",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-532-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 532",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0422",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-half-freezer-half-cooler-ppgi-inside-cfcc-335-ltrs",
+      "brand": "Celfrost",
+      "model": "CFCC 335",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0423",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-half-freezer-half-cooler-cfcc-400-ltrs",
+      "brand": "Celfrost",
+      "model": "CFCC 400",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1041",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-fountain-semi-commercial-5-layer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
     }
   ]
 }
