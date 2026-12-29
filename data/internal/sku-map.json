@@ -16598,6 +16598,4360 @@
       "name": "Western D340H222 Hard Top Chest Freezer, 320L",
       "variants": [],
       "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0886",
+      "oldSlug": null,
+      "newSlug": "gold-medal-2195-popcorn-topping-dispenser",
+      "brand": "Gold Medal",
+      "model": "2195"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0887",
+      "oldSlug": null,
+      "newSlug": "gold-medal-3030-00-000-the-breeze-cotton-candy-machine",
+      "brand": "Gold Medal",
+      "model": "3030-00-000"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0888",
+      "oldSlug": null,
+      "newSlug": "gold-medal-3017-00-010-econo-floss-cotton-candy-machine",
+      "brand": "Gold Medal",
+      "model": "3017-00-010"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0889",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5025-four-round-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5025"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0890",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5024ex-four-square-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5024EX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0891",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5042ex-removable-grid-round-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5042EX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0892",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5020etx-giant-waffle-cone-baker",
+      "brand": "Gold Medal",
+      "model": "5020ETX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0893",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5055et-non-stick-puff-popper-baker",
+      "brand": "Gold Medal",
+      "model": "5055ET"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0894",
+      "oldSlug": null,
+      "newSlug": "gold-medal-8561-00-000-heated-standard-bun-cabinet",
+      "brand": "Gold Medal",
+      "model": "8561-00-000"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0895",
+      "oldSlug": null,
+      "newSlug": "fimar-mx42-commercial-immersion-blender",
+      "brand": "Fimar",
+      "model": "MX42"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0896",
+      "oldSlug": null,
+      "newSlug": "fimar-cl8n-8-litre-commercial-food-cutter",
+      "brand": "Fimar",
+      "model": "CL8N"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0897",
+      "oldSlug": null,
+      "newSlug": "fimar-pe35nl-cast-iron-electric-contact-grill",
+      "brand": "Fimar",
+      "model": "PE35NL"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0898",
+      "oldSlug": null,
+      "newSlug": "fimar-pe35-cast-iron-electric-ribbed-panini-grill",
+      "brand": "Fimar",
+      "model": "PE35"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0899",
+      "oldSlug": null,
+      "newSlug": "fimar-se2020a-anodized-commercial-bone-bandsaw",
+      "brand": "Fimar",
+      "model": "SE2020A"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0900",
+      "oldSlug": null,
+      "newSlug": "hallde-rg-50-vegetable-preparation-machine",
+      "brand": "Hallde",
+      "model": "RG-50"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0901",
+      "oldSlug": null,
+      "newSlug": "hallde-rg-100-vegetable-preparation-machine",
+      "brand": "Hallde",
+      "model": "RG-100"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0902",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-300-s-low-temperature-holding-cabinet",
+      "brand": "Alto-Shaam",
+      "model": "300-S"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0903",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-500-s-low-temperature-holding-cabinet",
+      "brand": "Alto-Shaam",
+      "model": "500-S"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0904",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-500-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "500-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0905",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-750-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "750-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0906",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-1200-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "1200-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0907",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-1750-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "1750-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0908",
+      "oldSlug": null,
+      "newSlug": "unox-evereo-hot-food-preservation-holding-cabinet",
+      "brand": "Unox",
+      "model": "EVEREO"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0909",
+      "oldSlug": null,
+      "newSlug": "unox-speed-x-digital-id-combi-speed-oven",
+      "brand": "Unox",
+      "model": "SPEED-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0910",
+      "oldSlug": null,
+      "newSlug": "unox-speed-pro-high-speed-baking-oven",
+      "brand": "Unox",
+      "model": "SPEED.Pro"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0911",
+      "oldSlug": null,
+      "newSlug": "unox-bakerlux-shop-pro-commercial-convection-oven",
+      "brand": "Unox",
+      "model": "BAKERLUX SHOP.Pro"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0912",
+      "oldSlug": null,
+      "newSlug": "unox-bakertop-x-digital-id-combi-oven",
+      "brand": "Unox",
+      "model": "BAKERTOP-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0913",
+      "oldSlug": null,
+      "newSlug": "unox-cheftop-mind-maps-commercial-combi-oven",
+      "brand": "Unox",
+      "model": "CHEFTOP MIND.Maps"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0914",
+      "oldSlug": null,
+      "newSlug": "unox-cheftop-x-digital-id-combi-oven",
+      "brand": "Unox",
+      "model": "CHEFTOP-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0977",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-griddle-18ft-flat",
+      "brand": "Kitchen Pulse",
+      "model": "KP-EG18F",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0978",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-microwave-25l-1550w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MW25",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0979",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-ice-crusher-200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IC200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0980",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cotton-candy-machine-1000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CC1000",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0981",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-juicer-mixer-grinder-1000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-JMG1000",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-STG-0018",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-insulated-food-transport-barrel",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IFB",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-STG-0019",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-insulated-beverage-barrel-15l-tap",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IBB15T",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0982",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-vegetable-chopper-1hp",
+      "brand": "Kitchen Pulse",
+      "model": "KP-VC50",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0983",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-display-warmer-50l-horizontal",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW50H",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0984",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-display-warmer-75l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW75",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0985",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-warmer-display-50l-vertical",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW50V",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0986",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mixer-grinder-1500w-2-jars",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG1500-2J",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0987",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mixer-grinder-1000w-3-jars",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG1000-3J",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0988",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-professional-blender-1500w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PB1500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0989",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-personal-blender-500w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-NB500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0990",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-smart-blender-2500w-sound-enclosure",
+      "brand": "Kitchen Pulse",
+      "model": "KP-SB2500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0991",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-blender-2200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CB2200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0992",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-meat-grinder-850w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG850",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0993",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-13l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF13",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0994",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-electric-deep-fryer-6l-6l-ms",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DFD12M",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0995",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-single",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6S",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0996",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-electric-deep-fryer-6l-6l-ss",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DFD12S",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0997",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6A",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0998",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-8l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF8",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0999",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-ms",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6M",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1000",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-10l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF10",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1001",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-deck-pizza-oven-16x16",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PO2D16",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1002",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-single-deck-pizza-oven-16x16-2000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PO1D16",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1003",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-25",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP25",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1004",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-taiyaki-fish-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-TFW",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1005",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-corn-dog-waffle-maker-6",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CD6",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1006",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ufo-burger-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-UFO",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1007",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-griddle-half-grooved",
+      "brand": "Kitchen Pulse",
+      "model": "KP-EG30HG",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1008",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-belgian-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BWM",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1009",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-25-lid",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP25L",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1010",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotary-belgian-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-RBW1300",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1011",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-biscuit-waffle-maker-10",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BW10",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1012",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-christmas-tree-waffle-maker-4",
+      "brand": "Kitchen Pulse",
+      "model": "KP-TW4",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1013",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-jumbo-sandwich-griller-2200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-SG2200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1014",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-biscuit-waffle-maker-6",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BW6",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1015",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-waffle-cone-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-WCM",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1016",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-9",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP9",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1017",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-induction-cooktop-3500w-touch",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IC3500T",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1018",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-induction-cooktop-3500w-wok",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IW3500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1019",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-melter-2-pan",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CM2P",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1020",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-melter-3-pan",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CM3P",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1021",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-momo-steamer-3-tier-28cm",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MS3T28",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1022",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-bain-marie",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1023",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-with-valve-4-pan",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1024",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-with-valve-6-pan",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1025",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1026",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1027",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-1-pan-1-1-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.1.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1028",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1029",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1030",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-2-pan-1-2-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.2.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1031",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-100",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1032",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-150",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.150",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1033",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-bain-marie-3-pan-1-3-65",
+      "brand": "Kitchen Pulse",
+      "model": "1.3.65",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1034",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-crusher-electric-double-blade-dlx",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1035",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-crusher-electric-single-blade-eco",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1036",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-electric-power-550w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1037",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-electric-power-chicken-grill-machine-4-7-kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1038",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotisserie-gas-power-chicken-grill-machine-190w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1039",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-tilting-braising-pan-40-l",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1040",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-bread-slicer-31-slice-for-jumbo-bread",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0404",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cake-display-counter",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0405",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-132-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 132",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0406",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-192-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 192",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0407",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-232-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 232",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0408",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-332-ltrs-sd",
+      "brand": "Celfrost",
+      "model": "CF 332",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0409",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-lid-hard-top-chest-freezer-cooler-cf-60-ltrs",
+      "brand": "Celfrost",
+      "model": "CF 60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0410",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-210-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 210",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0411",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-310-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 310",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0412",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-curved-glass-top-freezer-ikg-410-ltrs-c",
+      "brand": "Celfrost",
+      "model": "IKG 410",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0413",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-111-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 111",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0414",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-311-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 311",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0415",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-411-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 411",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0416",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-511-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 511",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0417",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-60-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0418",
+      "oldSlug": null,
+      "newSlug": "celfrost-sliding-lid-flat-glass-top-freezer-ikg-611-ltrs",
+      "brand": "Celfrost",
+      "model": "IKG 611",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0419",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-332-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 332",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0420",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-432-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 432",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0421",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-chest-freezer-cooler-cf-532-ltrs-dd",
+      "brand": "Celfrost",
+      "model": "CF 532",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0422",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-half-freezer-half-cooler-ppgi-inside-cfcc-335-ltrs",
+      "brand": "Celfrost",
+      "model": "CFCC 335",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0423",
+      "oldSlug": null,
+      "newSlug": "celfrost-two-lid-hard-top-half-freezer-half-cooler-cfcc-400-ltrs",
+      "brand": "Celfrost",
+      "model": "CFCC 400",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1041",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-fountain-semi-commercial-5-layer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1042",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-fountain-stainless-steel-commercial-4-layer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1043",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-fountain-stainless-steel-commercial-5-layer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1044",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-warmer-digital",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1045",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-warmers-1-2-ltr-300w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1046",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-warmers-3-ltr-600w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1047",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-warmers-3-5-ltr-600w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1048",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-warmers-7-ltr-1200w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1049",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hot-chocolate-dispenser-machine-10-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1050",
+      "oldSlug": null,
+      "newSlug": "astoria-greta-4-ltr-1-gr-coffee-machine",
+      "brand": "Astoria",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1051",
+      "oldSlug": null,
+      "newSlug": "astoria-tanya-10-5-ltr-2-gr-coffee-machine",
+      "brand": "Astoria",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1052",
+      "oldSlug": null,
+      "newSlug": "expobar-control-2-group-11-5-ltr-coffee-machine",
+      "brand": "Expobar",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1053",
+      "oldSlug": null,
+      "newSlug": "expobar-mini-control-1-gr-6-ltr-coffee-machine",
+      "brand": "Expobar",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1054",
+      "oldSlug": null,
+      "newSlug": "expobar-mini-control-1-gr-6-ltr-with-inbuilt-grinder-coffee-machine",
+      "brand": "Expobar",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1055",
+      "oldSlug": null,
+      "newSlug": "expobar-mini-control-2-group-6-ltr-coffee-machine",
+      "brand": "Expobar",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1056",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-blender-100-ltr-single-motion",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1057",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-blender-150-ltr-single-motion",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1058",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-blender-200-ltr-single-motion",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1059",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-stick-blender-imported",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1060",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-stick-blender-with-whisk",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1061",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-milk-shakes-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1062",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-churros-maker-machine-5-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1063",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-churros-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1064",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-fish-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1065",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-heart-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1066",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pancake-pie-maker-25-pie",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1067",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-round-waffle-maker-double",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1068",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-square-2-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1069",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-square-rotary-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1070",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-square-rotary-waffle-maker-digital",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1071",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-square-waffle-cone-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1072",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ufo-burger-maker-sealing-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1073",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-conveyor-pizza-oven-12-inch-belt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1074",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-conveyor-pizza-oven-18-inch-belt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1075",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-impinger-gas-conveyor-pizza-oven-20-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1076",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-candy-floss-machine-with-trolley-cart",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1077",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-candy-floss-machine-table-top",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1078",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-candy-floss-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1079",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-ebo-12-1-deck-2-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBO 12",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1080",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-ebo-22-2-deck-2-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBO 22",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1081",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-ebo-24-2-deck-4-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBO 24",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1082",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-ebo-36-3-deck-6-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBO 36",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1083",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-ebo-39-3-deck-9-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBO 39",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1084",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-baking-oven-with-proofer-ebop-24-2-deck-4-tray",
+      "brand": "Kitchen Pulse",
+      "model": "EBOP 24",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1085",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-convection-baking-oven-4-trays-2-6kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1086",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-11-1-deck-1-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 11",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1087",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-12-1-deck-2-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 12",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1088",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-13-1-deck-3-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 13",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1089",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-24-2-deck-4-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 24",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1090",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-26-2-deck-6-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 26",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1091",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-36-3-deck-6-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 36",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1092",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-gbo-39-3-deck-9-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBO 39",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1093",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-baking-oven-with-proofer-gbop-24-2-deck-4-tray",
+      "brand": "Kitchen Pulse",
+      "model": "GBOP 24",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1094",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-food-dehydrator-10-tray-stainless-steel",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1095",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-food-dehydrator-machine-with-5-tray",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0136",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-dish-landing-table-with-garbage-chute-48x24x34-6",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0137",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chapati-plate-with-puffer-48x24x34",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0138",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-range-dosa-bhatti-powder-coated-34x18-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0139",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-range-dosa-bhatti-stainless-steel-34x18-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1096",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-atta-flour-kneading-machine-powder-coated-covers",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1097",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-dough-sheeter-lsp-380a-1100w-floor-standing",
+      "brand": "Kitchen Pulse",
+      "model": "LSP-380A",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1098",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-dough-sheeter-lsp-520-1100w-table-top",
+      "brand": "Kitchen Pulse",
+      "model": "LSP-520",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1099",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-dough-sheeter-lsp-520a-1100w-floor-standing",
+      "brand": "Kitchen Pulse",
+      "model": "LSP-520A",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1100",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-dough-sheeter-tsp-380-1100w-table-top",
+      "brand": "Kitchen Pulse",
+      "model": "TSP-380",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1101",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pizza-roller-dough-sheeter",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0140",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-kitchen-hood-chimney",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0141",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-s-s-exhaust-hood-as-per-dimension",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0142",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chinese-cooking-range-66x36x34-18",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0143",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-halwai-burner-bhatti-cooking-range-gas-range-powder-coated",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0144",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-four-burner-continental-cooking-range-bhatti-with-oven-36x36x34-6",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0145",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stock-pot-stove-chinese-burner-bhatti-cooking-range",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0146",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stock-pot-stove-double-burner-bhatti-cooking-range-48x24x32",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0147",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stock-pot-stove-single-burner-bhatti-cooking-range-24x24x24",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0148",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stock-pot-stove-triple-burner-bhatti-cooking-range-72x24x32",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0149",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-cooking-range-square-bhatti-powder-coated-for-live-cooking",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0150",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-cooking-range-square-bhatti-stainless-steel-for-live-cooking",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0151",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-range-chapati-puffer-powder-coated-34x18-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0152",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-range-chapati-puffer-stainless-steel-34x18-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0153",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-range-chapati-puffer-stainless-steel-43-x18-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0154",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-gas-cooking-range-round-bhatti-stainless-steel-for-live-cooking",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0155",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-single-burner-range",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0156",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-three-burner-cooking-range-66x24x34",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0157",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-bulk-cooker-150-l",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0158",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-barbeque-counter-10-by-20",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0159",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-classic-barbeque-griller-with-gas-fitting-12-by-24",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0160",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-coal-barbeque-4-feet-rotisserie-motor-14watt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0161",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-barbeque-counter-steel-12-by-24-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0162",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-tandoor-big-commercial-for-22-chapati",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0163",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-tandoor-small-domestic",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0164",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-char-grill-gas-barbeque-lava-rock-grill",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0165",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-drum-tandoor-mild-steel-eco",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0166",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ss-commercial-barbeque-steel-12-by-18",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0167",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-tandoor-30x30x32-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1102",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-curved-glass-hot-case-24x18x21",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1103",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-french-fry-warmer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1104",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hot-case-tiffin-for-offices-and-schools",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1105",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-straight-glass-fancy-hot-case-24x18x21",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1106",
+      "oldSlug": null,
+      "newSlug": "kalsi-motor-pista-cutter-with-0-25-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1107",
+      "oldSlug": null,
+      "newSlug": "kalsi-motorized-tukda-machine-with-0-25-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1108",
+      "oldSlug": null,
+      "newSlug": "kalsi-vegetable-chopping-machine-5kg-used-for-chinese-food",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1109",
+      "oldSlug": null,
+      "newSlug": "kalsi-vegetable-cutting-machine-cubing-slicing-grating",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1110",
+      "oldSlug": null,
+      "newSlug": "kalsi-vegetable-cutting-machine-grating-and-slicing",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1111",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-deep-fryer-gas-with-thermostat-16-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1112",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-deep-gas-fryer-6-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1113",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-10-litre-x-2-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1114",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-12-litre-big-size-for-long-fries-and-potato-spiral",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1115",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-5-5-litre-x-2",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1116",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6-litre-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1117",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-8-litre-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1118",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-8-litre-x-2-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1119",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-with-tap-10-litre-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1120",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-with-tap-13-litre-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1121",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-with-tap-16-litre-with-safety-switch-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1122",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-floor-standing-gas-deep-fryer-with-thermostat-2-basket-26-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1123",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-718b-gas-griddle-plate-plain-groove-2-feet",
+      "brand": "Kitchen Pulse",
+      "model": "718B",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1124",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-722-gas-griddle-plate-plain-groove-2-5-feet",
+      "brand": "Kitchen Pulse",
+      "model": "722",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1125",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-818h-electric-griddle-plate-full-groove-2-feet",
+      "brand": "Kitchen Pulse",
+      "model": "818H",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1126",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-820-electric-griddle-plate-plain-2-5-feet",
+      "brand": "Kitchen Pulse",
+      "model": "820",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1127",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-822-electric-griddle-plate-plain-groove-2-5-feet",
+      "brand": "Kitchen Pulse",
+      "model": "822",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1128",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-822h-electric-griddle-plate-full-groove-2-5-feet",
+      "brand": "Kitchen Pulse",
+      "model": "822H",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1129",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-grill-semi-commercial-griddle",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1130",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-2-head-food-warmer-lamp-with-top-and-bottom-heat-premium",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1131",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-2-head-food-warming-lamp-top-heat",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1132",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-warming-lamp-adjustable-height-black",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1133",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-warming-lamp-adjustable-height-silver",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1134",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-plate-food-warmer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1135",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-luxury-2-lamp-food-warmer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1136",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-idli-dhokla-steamer-gas-electric",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1137",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-idli-steamer-gas-electric",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1138",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-induction-for-wok-deluxe-5kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1139",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-induction-for-wok-3-5kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1140",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-induction-for-wok-5kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1141",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-induction-3-5kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1142",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-induction-5kw",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1143",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-induction-cooker-hot-plate-sunk-in",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1144",
+      "oldSlug": null,
+      "newSlug": "kalsi-automatic-juicer-machine-12-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1145",
+      "oldSlug": null,
+      "newSlug": "kalsi-automatic-juicer-machine-18-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1146",
+      "oldSlug": null,
+      "newSlug": "kalsi-automatic-juicer-machine-21-with-1hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1147",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-carrot-juicer-big",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1148",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-carrot-juicer-medium-size",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1149",
+      "oldSlug": null,
+      "newSlug": "kalsi-semi-automatic-juicer-machine-10-with-0-25hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1150",
+      "oldSlug": null,
+      "newSlug": "kalsi-v-belt-drive-juicer-machine-12-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1151",
+      "oldSlug": null,
+      "newSlug": "kalsi-v-belt-drive-juicer-machine-18-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1152",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-0-3-5-ltr-ms-parts",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1153",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-1-3-5-ltr-ss-parts",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1154",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-2-5-ltr",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1155",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-20ltr-optional-tap",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1156",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-3-5-ltr-double-pillar",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1157",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-4-5-ltr-each",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1158",
+      "oldSlug": null,
+      "newSlug": "kalsi-commercial-lassi-machine-40ltr-optional-tap",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1159",
+      "oldSlug": null,
+      "newSlug": "kalsi-double-gadwa-double-motor-3-5ltr-lassi-machine",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1160",
+      "oldSlug": null,
+      "newSlug": "kalsi-double-gadwa-double-motor-5ltr-lassi-machine",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1161",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-meat-salting-machine-tumbler-without-vacuum-pump",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1162",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-vacuum-tumbler-meat-salting-machine-100-litre-50-kg",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1163",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-128",
+      "brand": "Kalsi",
+      "model": "128",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1164",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-22",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1165",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-22-ss-body-fitted-on-frame-0-5hp-kalsi-fitted",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1166",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-32",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1167",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-32-ss-body",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1168",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-32-ss-body-fitted-on-frame-1-hp-kalsi-fitted",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1169",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-32-ss-body-with-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1170",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-64",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1171",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-64-ss-body",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1172",
+      "oldSlug": null,
+      "newSlug": "kalsi-power-meat-mincer-64-ss-body-fitted-on-frame-2hp",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1173",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-meat-mincer-machine-ss-body-12",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1174",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-meat-mincer-machine-ss-body-22",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1175",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-meat-mincer-ss-304-body-12",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1176",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-meat-mincer-ss-304-body-22",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1177",
+      "oldSlug": null,
+      "newSlug": "sirman-katana-6-bowl-chopper-40793052",
+      "brand": "Sirman",
+      "model": "40793052",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1178",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-milk-boiler-and-water-boiler-15-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1179",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-water-boiler-10-ltr",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1180",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-water-boiler-15-ltr",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1181",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-water-boiler-20-ltr",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1182",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-water-boiler-30-ltr",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1183",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-pasta-noodle-machine-big",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1184",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-large-1-deck-2-stone-rh12-stone-size-18x24-inch-x-2",
+      "brand": "Kitchen Pulse",
+      "model": "RH12",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1185",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-large-2-deck-rh22-stone-size-18x24-inch-x-2",
+      "brand": "Kitchen Pulse",
+      "model": "RH22",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1186",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-medium-2-deck-1-stone-ams02-stone-size-20x20-inch",
+      "brand": "Kitchen Pulse",
+      "model": "AMS02",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1187",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-medium-2-deck-2-stone-ams02-stone-size-20x20-inch",
+      "brand": "Kitchen Pulse",
+      "model": "AMS02",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1188",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-small-1-deck-ep01-stone-size-16x16-inch",
+      "brand": "Kitchen Pulse",
+      "model": "EP01",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1189",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-stone-pizza-oven-small-2-deck-ep02-stone-size-16x16-inch-x-2",
+      "brand": "Kitchen Pulse",
+      "model": "EP02",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1190",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b10-kneading-cap-1-5-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B10",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1191",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b30-kneading-cap-8-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B30",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1192",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b40-kneading-cap-12-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B40",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1193",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b5-kneading-cap-0-5-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B5",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1194",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b60-kneading-cap-18-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1195",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-planetary-mixer-b7-kneading-cap-1-kg",
+      "brand": "Kitchen Pulse",
+      "model": "B7",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1196",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-gas-popcorn-machine-stainless-steel",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1197",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-popcorn-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1198",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-popcorn-machine-stainless-steel",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1199",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-cart-trolley-for-pop-corn-machine-8-oz-size",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1200",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-machine-big",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1201",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-machine-deluxe",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1202",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-machine-jumbo",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0424",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-salad-counter-cold-72x36x34",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0425",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-salad-counters-display-counter",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1203",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-sausage-filler-machine-10-litre-ss-304",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1204",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-manual-sausage-filler-machine-5-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1205",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-manual-sausage-filler-machine-7-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1206",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-shawarma-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1207",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-range-shawarma-machine-2-burner",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1208",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-range-shawarma-machine-3-burner",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1209",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-gas-range-shawarma-machine-4-burner",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1210",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-big-size-gas-shawarma-machine-with-stand-and-1-rod",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1211",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-big-size-gas-shawarma-machine-with-stand-and-2-rod",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1212",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-shawarma-machine-gas-2-burner-400-290-500-mm",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0168",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-sink-unit-44x24x34",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0169",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-commercial-double-sink-unit",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0170",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-commercial-hand-wash-sink-unit-5-feet",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0171",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-commercial-hand-wash-sink-unit-7-feet",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0172",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-commercial-single-sink-unit",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0173",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-commercial-triple-sink-unit",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0426",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-softy-ice-cream-machine-with-double-compressor",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0427",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-table-top-softy-ice-cream-machine-with-double-compressor",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1213",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h10-10-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H10",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1214",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h20-20-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H20",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1215",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h30-30-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H30",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1216",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h40-40-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H40",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1217",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h50-50-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H50",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1218",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-spiral-mixer-h60-60-litre",
+      "brand": "Kitchen Pulse",
+      "model": "H60",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0174",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pot-rack-04-shelves-36x18x66",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0175",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-s-s-05-shelves-rack-36x18x66",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0176",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-tray-rack-carrier-36x22x72",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1219",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-conveyor-toaster-2-slice-tt-300",
+      "brand": "Kitchen Pulse",
+      "model": "TT-300",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0177",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-snacks-trolley-1-3-3-pans-with-wooden-covering",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0178",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-snacks-trolley-1-4-4-pans-wooden-covering",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0179",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-snacks-trolley-1-6-6-pan-customisable",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1220",
+      "oldSlug": null,
+      "newSlug": "kalsi-onion-potato-peeler-deluxe-model-10-kg-cap",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1221",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-potato-peeler-imported-8kg-and-15kg",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1222",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-potato-peeler-machine-10-kg",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1223",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-potato-peeler-with-emery",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0428",
+      "oldSlug": null,
+      "newSlug": "celfrost-double-door-upright-showcase-cooler-fkg-600-ltr-dd",
+      "brand": "Celfrost",
+      "model": "FKG 600",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0429",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-door-upright-showcase-cooler-fkg-525-ltr",
+      "brand": "Celfrost",
+      "model": "FKG-525",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0430",
+      "oldSlug": null,
+      "newSlug": "celfrost-single-door-upright-showcase-cooler-fkg-235-ltr",
+      "brand": "Celfrost",
+      "model": "FKG 235",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0431",
+      "oldSlug": null,
+      "newSlug": "celfrost-three-door-upright-showcase-cooler-fkg-1400-ltr-td",
+      "brand": "Celfrost",
+      "model": "FKG 1400",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0432",
+      "oldSlug": null,
+      "newSlug": "celfrost-storage-water-coolers-20-ltrs-cooling-hr-and-20-ltrs-storage-100-glass-hr",
+      "brand": "Celfrost",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0433",
+      "oldSlug": null,
+      "newSlug": "celfrost-storage-water-coolers-20-ltrs-cooling-hr-and-40-ltrs-storage-100-glass-hr",
+      "brand": "Celfrost",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0434",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-water-cooler-150-l",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1224",
+      "oldSlug": null,
+      "newSlug": "kalsi-junior-pithi-grinding-mill-without-1-hp-motor-and-stand",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1225",
+      "oldSlug": null,
+      "newSlug": "kalsi-junior-pithi-grinding-mill-with-1-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1226",
+      "oldSlug": null,
+      "newSlug": "kalsi-junior-pithi-grinding-mill-with-1-hp-motor-and-stand-local-fitting",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1227",
+      "oldSlug": null,
+      "newSlug": "kalsi-mini-pithi-grinding-mill-new-model",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1228",
+      "oldSlug": null,
+      "newSlug": "kalsi-mini-pithi-grinding-mill-old-model",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1229",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-with-2-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1230",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-with-2-5-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1231",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-with-3-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1232",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-with-5-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1233",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-two-in-one-special-with-2-hp-motor-atta-chakki",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1234",
+      "oldSlug": null,
+      "newSlug": "kalsi-pulverizer-two-in-one-special-with-3-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1235",
+      "oldSlug": null,
+      "newSlug": "kalsi-senior-pithi-grinding-mill-without-motor-and-stand",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1236",
+      "oldSlug": null,
+      "newSlug": "kalsi-senior-pithi-grinding-mill-with-1-5-hp-motor-and-stand-kalsi-fitting",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1237",
+      "oldSlug": null,
+      "newSlug": "kalsi-senior-pithi-grinding-mill-with-1-5-hp-motor-and-stand-local-fitting",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1238",
+      "oldSlug": null,
+      "newSlug": "kalsi-senior-pithi-grinding-mill-with-ss-cover",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1239",
+      "oldSlug": null,
+      "newSlug": "kalsi-super-supreme-pithi-grinding-mill-without-motor-and-stand",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1240",
+      "oldSlug": null,
+      "newSlug": "kalsi-supreme-pithi-grinding-mill-without-motor-and-stand",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1241",
+      "oldSlug": null,
+      "newSlug": "kalsi-supreme-pithi-grinding-mill-with-2-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0435",
+      "oldSlug": null,
+      "newSlug": "celfrost-wine-cooler-srw-18-s",
+      "brand": "Celfrost",
+      "model": "SRW 18 S",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0180",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-work-table-plain-with-under-shelf-48x24x32",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0181",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-work-table-with-backsplash-under-shelf-48x24x32",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0436",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pastry-display-counter-display-showcase",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1242",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-small-chocolate-fountain",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1243",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-steam-coffee-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1244",
+      "oldSlug": null,
+      "newSlug": "nuova-simonelli-lavazza-nuova-simonelli-appia-with-grinder-coffee-machine",
+      "brand": "Nuova Simonelli",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1245",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-bar-blender-for-shakes-imported",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1246",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-milk-shakes-machine-single",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1247",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pancake-maker-heart-shape-25-heart",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1248",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pizza-pie-maker",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1249",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-atta-kneading-covered-bowl",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1250",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-atta-kneading-open-bowl",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1251",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hotdog-warmer-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1252",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-slant-glass-hot-case-24x18x21",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1253",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-blooming-onion-cutter-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1254",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chilly-cutting-fine-chopping-machine-0-5-hp-indian",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1255",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-fine-chopper-imported",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1256",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-vegetable-cutting-machine-8-blade",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1257",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-stainless-steel-spiral-potato-cutter-twister-motorised",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1258",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-vegetable-chopper-imported",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1259",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-indian-vegetable-cutting-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1260",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-vegetable-cutting-machine-imported-2-in-1",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1261",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-deep-fryer-gas-with-thermostat-double-16-litre-x-2",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1262",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-deep-gas-fryer-double-6-ltr-x-2",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1263",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-30-litre-single-basket-big-size",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1264",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-floor-standing-electric-deep-fryer-28-litre-2-basket",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1265",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-crepe-maker-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1266",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-jumbo-contact-grill-sandwich-griller-double-813e",
+      "brand": "Kitchen Pulse",
+      "model": "813E",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1267",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-jumbo-panini-grill-plain-sandwich-griller-811eb",
+      "brand": "Kitchen Pulse",
+      "model": "811EB",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1268",
+      "oldSlug": null,
+      "newSlug": "astoria-coffee-grinder",
+      "brand": "Astoria",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1269",
+      "oldSlug": null,
+      "newSlug": "expobar-coffee-grinder",
+      "brand": "Expobar",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1270",
+      "oldSlug": null,
+      "newSlug": "fns-catering-lamp-bdalp101",
+      "brand": "FnS",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1271",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-1-head-food-warming-lamp-top-heat",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1272",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-3-head-food-warmer-lamp-with-top-and-bottom-heat-premium",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1273",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-3-head-food-warming-lamp-top-heat",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0437",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-cream-counter",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0438",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-cube-machine-mq-40",
+      "brand": "Kitchen Pulse",
+      "model": "MQ 40",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0439",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-portable-semi-commercial-domestic-ice-cube-machine-15kg-24hr",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1274",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-display-steamer-1000-watt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1275",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-momo-steamer-electric-steamer-with-glass-display-for-live-steaming",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1276",
+      "oldSlug": null,
+      "newSlug": "pradeep-corn-steamer-4000-ml",
+      "brand": "Pradeep",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1277",
+      "oldSlug": null,
+      "newSlug": "fns-counterfit-induction-plate-01inp-350c",
+      "brand": "FnS",
+      "model": "01INP-350C",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1278",
+      "oldSlug": null,
+      "newSlug": "fns-induction-plate-01cdsqinpc",
+      "brand": "FnS",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1279",
+      "oldSlug": null,
+      "newSlug": "fns-round-induction-plate",
+      "brand": "FnS",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1280",
+      "oldSlug": null,
+      "newSlug": "piping-hot-phdt22e-commercial-induction-plate-drop-in-table-top-with-external-control-panel",
+      "brand": "Piping Hot",
+      "model": "PHDT22E",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1281",
+      "oldSlug": null,
+      "newSlug": "piping-hot-phdt22ib-commercial-induction-plate-drop-in-table-top-with-inbuilt-control-panel",
+      "brand": "Piping Hot",
+      "model": "PHDT22IB",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1282",
+      "oldSlug": null,
+      "newSlug": "piping-hot-phdt35e-commercial-induction-plate-drop-in-table-top-with-external-control-panel",
+      "brand": "Piping Hot",
+      "model": "PHDT35E",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1283",
+      "oldSlug": null,
+      "newSlug": "butler-cpj-600-commercial-slow-cold-press-juicer",
+      "brand": "Butler",
+      "model": "CPJ-600",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1284",
+      "oldSlug": null,
+      "newSlug": "kalsi-semi-automatic-juicer-machine-12-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1285",
+      "oldSlug": null,
+      "newSlug": "kalsi-semi-automatic-juicer-machine-18-with-0-5hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1286",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-cold-press-wheatgrass-juicer-ss-304-0-5-hp-motor",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1287",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-cold-press-wheatgrass-juicer-with-1-hp-motor",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1288",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-imported-sugarcane-juicer-with-3-roller",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1289",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-portable-sugarcane-juicer-machine-table-top",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1290",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-sugarcane-juicer-indian-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1291",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hamburger-patty-press",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1292",
+      "oldSlug": null,
+      "newSlug": "pradeep-induction-boiler-10-l-9230-10",
+      "brand": "Pradeep",
+      "model": "9230/10",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1293",
+      "oldSlug": null,
+      "newSlug": "pradeep-induction-boiler-5-l-9230-5",
+      "brand": "Pradeep",
+      "model": "9230/5",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1294",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-machine-eco",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1295",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-popcorn-showcase",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0440",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-pizza-prep-under-counter-with-ohs-72x27x34-12-12",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1296",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-proofer-13-tray-epo13",
+      "brand": "Kitchen Pulse",
+      "model": "EPO13",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1297",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-proofer-16-tray-epo16",
+      "brand": "Kitchen Pulse",
+      "model": "EPO16",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1298",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-proofer-26-tray-epo26",
+      "brand": "Kitchen Pulse",
+      "model": "EPO26",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0441",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-2-door-refrigerator-32x32x84",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0442",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-4-door-refrigerator-54x32x84",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1299",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rapid-hydraulic-sausage-filler-machine-15-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1300",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-sausage-knotting-tying-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0443",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cold-display-showcase",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0182",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-display-counter-cold-60x27x48",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1301",
+      "oldSlug": null,
+      "newSlug": "antunes-vct-35-vertical-contact-bun-toaster",
+      "brand": "Antunes",
+      "model": "VCT-35",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1302",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hamburger-bun-warmer-toaster",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1303",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-vertical-bun-toaster-burger-warmer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0183",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss101",
+      "brand": "FnS",
+      "model": "TRSS101",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0184",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss102",
+      "brand": "FnS",
+      "model": "TRSS102",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0185",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss103",
+      "brand": "FnS",
+      "model": "TRSS103",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0186",
+      "oldSlug": null,
+      "newSlug": "venus-cooking-cart-double-cc-8526-1240-x-520-x-870-mm",
+      "brand": "Venus",
+      "model": "CC – 8526",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1304",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-2-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1305",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-3-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1306",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-4-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1307",
+      "oldSlug": null,
+      "newSlug": "atlantis-select-7-beverage-option-tea-and-coffee-vending-machine",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0444",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-cold-bottle-fridge-refrigerator",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1308",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-soyabean-grinder",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1309",
+      "oldSlug": null,
+      "newSlug": "krishna-pulveriser-wet-s-s-gravy-machine-3-hp-2800-rpm-50hz-230-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1310",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-1-5-gravy-machine",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1311",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-gravy-machine-2-hp-2800-rpm-50hz-230-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1312",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-gravy-machine-5-hp-2800-rpm-50hz-440-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1313",
+      "oldSlug": null,
+      "newSlug": "shri-ganesh-wet-grinder",
+      "brand": "Shri Ganesh",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1314",
+      "oldSlug": null,
+      "newSlug": "anthem-bm-0111-lc-bain-marie",
+      "brand": "Anthem",
+      "model": "BM 0111 LC",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1315",
+      "oldSlug": null,
+      "newSlug": "kalsi-motorized-ice-cutter-jumbo-with-0-33-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1316",
+      "oldSlug": null,
+      "newSlug": "kalsi-motorized-ice-cutter-heavy-duty-with-1-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1317",
+      "oldSlug": null,
+      "newSlug": "kalsi-motorized-ice-cutter-light-duty-with-0-5-hp-motor",
+      "brand": "Kalsi",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1318",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-premium-coffee-machine-single-group",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1319",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-cotton-candy-floss-machine-3-holder",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1320",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-manual-candy-floss-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0187",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-barbeque-hut-ms-with-roof-12-by-24-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0188",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-barbeque-with-hut-12-by-24-inch",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1321",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-tiffin-hot-case-indian",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1322",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-coffee-bean-grinder-180-watt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1323",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-coffee-bean-grinder-350-watt",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1324",
+      "oldSlug": null,
+      "newSlug": "krishna-heavy-duty-mixer-1-5-hp",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1325",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-1-head-food-warmer-lamp-with-top-and-bottom-heat-premium",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1326",
+      "oldSlug": null,
+      "newSlug": "venus-food-warmer-double-lamp-fw-700",
+      "brand": "Venus",
+      "model": "FW – 700",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0445",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ice-flaker-1800w",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1327",
+      "oldSlug": null,
+      "newSlug": "fns-induction-cook-top-01inp-350ct",
+      "brand": "FnS",
+      "model": "01INP-350CT",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1328",
+      "oldSlug": null,
+      "newSlug": "venus-induction-plate-ip-9100",
+      "brand": "Venus",
+      "model": "IP-9100",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0189",
+      "oldSlug": null,
+      "newSlug": "anthem-cold-display-01",
+      "brand": "Anthem",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0190",
+      "oldSlug": null,
+      "newSlug": "anthem-cold-display-02-all-ss",
+      "brand": "Anthem",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0191",
+      "oldSlug": null,
+      "newSlug": "anthem-hot-cold-display-03",
+      "brand": "Anthem",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0192",
+      "oldSlug": null,
+      "newSlug": "anthem-hot-cold-display-02",
+      "brand": "Anthem",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0193",
+      "oldSlug": null,
+      "newSlug": "anthem-live-counter-with-grill-top-and-burner",
+      "brand": "Anthem",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1329",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-fire-tower-charcoal-barbeque-shawarma-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0194",
+      "oldSlug": null,
+      "newSlug": "pnb-steel-sink-tank-foot-operated-big",
+      "brand": "PNB",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0195",
+      "oldSlug": null,
+      "newSlug": "pnb-steel-sink-tank-foot-operated-small",
+      "brand": "PNB",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0196",
+      "oldSlug": null,
+      "newSlug": "venus-cooking-cart-single-cc-8525-1240-x-520-x-870-mm",
+      "brand": "Venus",
+      "model": "CC – 8525",
+      "note": "Added 29 Dec 2026 from held catalogue"
     }
   ]
 }
