@@ -13,7 +13,8 @@ import { playfair } from "@/components/shop/styles";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 import PriceMatchGuarantee from "@/components/shop/PriceMatchGuarantee";
 import ShopShell from "@/components/shop/ShopShell";
-import { BULK_COPY, productPriceMatchMessage, productQuoteMessage } from "@/lib/shop/config";
+import { BULK_COPY, isOnlineOrdersUiEnabled, productPriceMatchMessage, productQuoteMessage } from "@/lib/shop/config";
+import { productJsonLd } from "@/lib/shop/product-schema";
 
 export const revalidate = 86400;
 export const dynamicParams = true;
@@ -62,6 +63,9 @@ export default async function ProductPage({ params }: Props) {
   const trailText = (slug: string) => categoryTrail(slug).map((t) => t.name).join(" > ");
   const quoteOnly = isQuoteOnly(p);
   const alt = p.imageAlt || p.name;
+  const categoryForSchema = also.length
+    ? [trailText(p.category), ...also.map((c) => trailText(c.slug))]
+    : trailText(p.category);
   const offers = quoteOnly
     ? undefined
     : p.variants.length > 1
@@ -88,7 +92,7 @@ export default async function ProductPage({ params }: Props) {
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@type": "Organization", name: "Kitchen Pulse" },
         };
-  const ld: Record<string, unknown> = {
+  const legacyLd: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Product",
     name: p.name,
@@ -97,9 +101,10 @@ export default async function ProductPage({ params }: Props) {
     brand: { "@type": "Brand", name: p.brand },
     image: p.images,
     description: p.short || p.name,
-    category: also.length ? [trailText(p.category), ...also.map((c) => trailText(c.slug))] : trailText(p.category),
+    category: categoryForSchema,
   };
-  if (offers) ld.offers = offers;
+  if (offers) legacyLd.offers = offers;
+  const ld = isOnlineOrdersUiEnabled() ? productJsonLd(p, categoryForSchema) : legacyLd;
   const crumbs = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -123,7 +128,7 @@ export default async function ProductPage({ params }: Props) {
       : null;
   return (
     <ShopShell>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      {ld ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} /> : null}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(crumbs) }} />
       {faqLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} /> : null}
         <nav className="mb-6 text-xs text-[#6e6860]" aria-label="Breadcrumb">

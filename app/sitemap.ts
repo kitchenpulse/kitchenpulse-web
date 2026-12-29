@@ -42,6 +42,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/testimonials`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${base}/contact`, lastModified, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/catalogue`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${base}/shipping-policy`, lastModified, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${base}/refund-policy`, lastModified, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${base}/terms`, lastModified, changeFrequency: "yearly", priority: 0.4 },
+    { url: `${base}/privacy`, lastModified, changeFrequency: "yearly", priority: 0.4 },
   ];
 
   const equipment: MetadataRoute.Sitemap = EQUIPMENT_PATHS.map((path) => ({

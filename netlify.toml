@@ -1,0 +1,5 @@
+# Enable the Razorpay online ordering UI in preview mode on PR deploy previews only.
+# Production stays off until NEXT_PUBLIC_ONLINE_ORDERS=1 and Razorpay keys are set in Vercel.
+[context.deploy-preview.environment]
+  NEXT_PUBLIC_ONLINE_ORDERS = "1"
+  NEXT_PUBLIC_ONLINE_ORDERS_PREVIEW = "1"

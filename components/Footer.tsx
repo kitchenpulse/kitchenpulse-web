@@ -134,6 +134,18 @@ const Footer = () => {
               <Link href="/support" className="no-underline hover:text-orange-500">
                 Support / Raise an Issue
               </Link>
+              <Link href="/shipping-policy" className="no-underline hover:text-orange-500">
+                Shipping Policy
+              </Link>
+              <Link href="/refund-policy" className="no-underline hover:text-orange-500">
+                Refund Policy
+              </Link>
+              <Link href="/terms" className="no-underline hover:text-orange-500">
+                Terms
+              </Link>
+              <Link href="/privacy" className="no-underline hover:text-orange-500">
+                Privacy
+              </Link>
             </div>
             <div className="mt-6 text-center">
               <p className={`text-[12px] font-light tracking-[0.05em] ${isShop ? "text-[#5c564e]" : "text-[#8c8680]"}`}>

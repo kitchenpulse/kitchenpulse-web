@@ -54,6 +54,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/shop/**": ["./data/shop/**"],
     "/api/orders": ["./data/shop/**"],
+    "/api/razorpay/**": ["./data/shop/**"],
     "/sitemap.xml": ["./data/shop/**"],
   },
   async redirects() {
