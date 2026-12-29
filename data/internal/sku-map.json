@@ -43,7 +43,7 @@
   ],
   "copiedProducts": 1520,
   "originalProductsKept": 172,
-  "totalProducts": 1692,
+  "totalProducts": 1722,
   "productSkusReplaced": 1661,
   "variantSkusReplaced": 514,
   "slugsChanged": 1486,
@@ -16328,6 +16328,276 @@
       "newSku": "KP-HTL-0246",
       "name": "JVD JVD-899960 Zen Line Tissue Box Tissue Dispenser",
       "variants": []
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f250gl23-glass-top-chest-freezer-192l",
+      "oldSku": null,
+      "newSku": "KP-REF-0374",
+      "name": "Western F250GL23 Glass Top Chest Freezer, 192L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f350gl23-glass-top-chest-freezer-311l",
+      "oldSku": null,
+      "newSku": "KP-REF-0375",
+      "name": "Western F350GL23 Glass Top Chest Freezer, 311L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f450gl23-glass-top-chest-freezer-422l",
+      "oldSku": null,
+      "newSku": "KP-REF-0376",
+      "name": "Western F450GL23 Glass Top Chest Freezer, 422L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f550gl23-glass-top-chest-freezer-536l",
+      "oldSku": null,
+      "newSku": "KP-REF-0377",
+      "name": "Western F550GL23 Glass Top Chest Freezer, 536L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f450gl23-scooping-parlour-glass-top-freezer-422l",
+      "oldSku": null,
+      "newSku": "KP-REF-0378",
+      "name": "Western F450GL23 Scooping Parlour Glass Top Freezer, 422L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-f550gl23-scooping-parlour-glass-top-freezer-536l",
+      "oldSku": null,
+      "newSku": "KP-REF-0379",
+      "name": "Western F550GL23 Scooping Parlour Glass Top Freezer, 536L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-b325h220-combi-cooler-freezer-and-cooler-chest",
+      "oldSku": null,
+      "newSku": "KP-REF-0380",
+      "name": "Western B325H220 Combi Cooler, Freezer and Cooler Chest",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-b425h220-combi-cooler-freezer-and-cooler-chest",
+      "oldSku": null,
+      "newSku": "KP-REF-0381",
+      "name": "Western B425H220 Combi Cooler, Freezer and Cooler Chest",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-b525h220-combi-cooler-freezer-and-cooler-chest",
+      "oldSku": null,
+      "newSku": "KP-REF-0382",
+      "name": "Western B525H220 Combi Cooler, Freezer and Cooler Chest",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-e425gt20-glass-top-eutectic-freezer-354l",
+      "oldSku": null,
+      "newSku": "KP-REF-0383",
+      "name": "Western E425GT20 Glass Top Eutectic Freezer, 354L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-e325h220-hard-top-eutectic-freezer-253l",
+      "oldSku": null,
+      "newSku": "KP-REF-0384",
+      "name": "Western E325H220 Hard Top Eutectic Freezer, 253L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-e425h220-hard-top-eutectic-freezer-351l",
+      "oldSku": null,
+      "newSku": "KP-REF-0385",
+      "name": "Western E425H220 Hard Top Eutectic Freezer, 351L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-e425d220-dual-lid-eutectic-freezer-351l",
+      "oldSku": null,
+      "newSku": "KP-REF-0386",
+      "name": "Western E425D220 Dual Lid Eutectic Freezer, 351L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-e525d320-hatched-door-eutectic-freezer-440l",
+      "oldSku": null,
+      "newSku": "KP-REF-0387",
+      "name": "Western E525D320 Hatched Door Eutectic Freezer, 440L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-g200h120-freezer-on-wheels-117l",
+      "oldSku": null,
+      "newSku": "KP-REF-0388",
+      "name": "Western G200H120 Freezer on Wheels, 117L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-g300h220-freezer-on-wheels-206l",
+      "oldSku": null,
+      "newSku": "KP-REF-0389",
+      "name": "Western G300H220 Freezer on Wheels, 206L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src30hc-gl-countertop-visi-cooler-37l",
+      "oldSku": null,
+      "newSku": "KP-REF-0390",
+      "name": "Western SRC30HC-GL Countertop Visi Cooler, 37L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-cps30hc-gl-countertop-visi-cooler-34-5l",
+      "oldSku": null,
+      "newSku": "KP-REF-0391",
+      "name": "Western CPS30HC-GL Countertop Visi Cooler, 34.5L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src280hc-gl-single-door-visi-cooler-216l",
+      "oldSku": null,
+      "newSku": "KP-REF-0392",
+      "name": "Western SRC280HC-GL Single Door Visi Cooler, 216L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src360hc-gl-single-door-visi-cooler-302l",
+      "oldSku": null,
+      "newSku": "KP-REF-0393",
+      "name": "Western SRC360HC-GL Single Door Visi Cooler, 302L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src501hc-gl-single-door-visi-cooler-405l",
+      "oldSku": null,
+      "newSku": "KP-REF-0394",
+      "name": "Western SRC501HC-GL Single Door Visi Cooler, 405L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src752hc-gl-single-door-visi-cooler-585l",
+      "oldSku": null,
+      "newSku": "KP-REF-0395",
+      "name": "Western SRC752HC-GL Single Door Visi Cooler, 585L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src810hc-gl-double-door-visi-cooler-695l",
+      "oldSku": null,
+      "newSku": "KP-REF-0396",
+      "name": "Western SRC810HC-GL Double Door Visi Cooler, 695L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src950hc-gl-double-door-visi-cooler-807l",
+      "oldSku": null,
+      "newSku": "KP-REF-0397",
+      "name": "Western SRC950HC-GL Double Door Visi Cooler, 807L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-src1050hc-gl-double-door-visi-cooler-908l",
+      "oldSku": null,
+      "newSku": "KP-REF-0398",
+      "name": "Western SRC1050HC-GL Double Door Visi Cooler, 908L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-smr12-gl-supermarket-glass-door-chiller-817l",
+      "oldSku": null,
+      "newSku": "KP-REF-0399",
+      "name": "Western SMR12-GL Supermarket Glass Door Chiller, 817L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-smr18-gl-supermarket-glass-door-chiller-1454l",
+      "oldSku": null,
+      "newSku": "KP-REF-0400",
+      "name": "Western SMR18-GL Supermarket Glass Door Chiller, 1454L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-d070-hard-top-chest-freezer",
+      "oldSku": null,
+      "newSku": "KP-REF-0401",
+      "name": "Western D070 Hard Top Chest Freezer",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-d150h122-hard-top-chest-freezer",
+      "oldSku": null,
+      "newSku": "KP-REF-0402",
+      "name": "Western D150H122 Hard Top Chest Freezer",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSlug": null,
+      "newSlug": "western-d340h222-hard-top-chest-freezer-320l",
+      "oldSku": null,
+      "newSku": "KP-REF-0403",
+      "name": "Western D340H222 Hard Top Chest Freezer, 320L",
+      "variants": [],
+      "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
     }
   ]
 }
