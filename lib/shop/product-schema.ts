@@ -6,7 +6,7 @@ export { shippingRateInr };
 const SITE = "https://kitchenpulse.in";
 
 /**
- * Store terms confirmed by Shubham: no returns; delivery usually takes 2–8 days.
+ * Store terms confirmed by Shubham: no returns; delivery usually takes 3–5 days in metro cities and 5–7 days in other cities.
  * Delivery charge bands are computed by shippingRateInr() in lib/shop/pricing.ts.
  */
 const RETURN_POLICY = {
@@ -23,7 +23,7 @@ const shippingDetails = (customerPrice: number) => ({
   deliveryTime: {
     "@type": "ShippingDeliveryTime",
     handlingTime: { "@type": "QuantitativeValue", minValue: 0, maxValue: 1, unitCode: "DAY" },
-    transitTime: { "@type": "QuantitativeValue", minValue: 2, maxValue: 7, unitCode: "DAY" },
+    transitTime: { "@type": "QuantitativeValue", minValue: 3, maxValue: 7, unitCode: "DAY" },
   },
 });
 

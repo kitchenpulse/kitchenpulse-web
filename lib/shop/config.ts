@@ -24,9 +24,9 @@ export const BUSINESS_DETAILS = {
 export const ORDER_EMAIL_TO = "info@kitchenpulse.in";
 export const SHOP_WHATSAPP_NUMBER = "919082736776";
 export const ORDER_CONFIRM_TEXT =
-  "Our team will call you to confirm the order and logistics cost. Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
+  "Our team will call you to confirm the order and logistics cost. Delivery usually takes 3–5 days in metro cities and 5–7 days in other cities after dispatch confirmation. Express delivery options are available on request. Contact us on WhatsApp at +91 90827 36776 for an express delivery quote.";
 export const ONLINE_ORDER_CONFIRM_TEXT =
-  "Your payment is confirmed. Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
+  "Your payment is confirmed. Delivery usually takes 3–5 days in metro cities and 5–7 days in other cities after dispatch confirmation. Express delivery options are available on request. Contact us on WhatsApp at +91 90827 36776 for an express delivery quote.";
 export const SHOP_PAGE_SIZE = 24;
 
 /**
@@ -52,7 +52,7 @@ export const DELIVERY_CHARGE_BANDS: readonly DeliveryChargeBand[] = [
   { maxExclusive: null, rate: 0.05, minCharge: 0, label: "Above ₹30,000: 5%" },
 ] as const;
 
-export const DELIVERY_NOTE = "Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
+export const DELIVERY_NOTE_SHORT = "3–5 days in metros, 5–7 days elsewhere · Express available";
 export const RETURNS_ALLOWED = false;
 
 /**

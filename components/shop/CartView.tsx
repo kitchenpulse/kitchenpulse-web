@@ -10,7 +10,8 @@ import { inputClass } from "./styles";
 import {
   BULK_CART_COPY,
   DELIVERY_CHARGE_BANDS,
-  DELIVERY_NOTE,
+  DELIVERY_NOTE_SHORT,
+  SHOP_WHATSAPP_NUMBER,
   SHIPS_ON_ORDER_NOTE,
   cartQuoteMessage,
   isOnlineOrdersUiEnabled,
@@ -98,7 +99,8 @@ export default function CartView() {
             </span>
             <span>{onlineOrders ? inr(t.deliveryCharge) : "Confirmed on call"}</span>
           </div>
-          {onlineOrders && <p className="text-xs leading-relaxed text-[#6e6860]">{DELIVERY_NOTE}</p>}
+          {onlineOrders && <p className="text-xs leading-relaxed text-[#6e6860]">{DELIVERY_NOTE_SHORT}. For an express delivery quote, contact us on{" "}
+            <a href={"https://wa.me/" + SHOP_WHATSAPP_NUMBER} target="_blank" rel="noopener noreferrer" className="text-[#0f766e] underline">WhatsApp</a>.</p>}
           <div className="mt-3 flex justify-between border-t border-[#e8e0d4] pt-3 text-base font-semibold">
             <span>Total</span>
             <span>{inr(t.total)}</span>

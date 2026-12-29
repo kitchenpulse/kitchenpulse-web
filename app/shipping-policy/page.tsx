@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PolicyLayout from "@/components/PolicyLayout";
-import { DELIVERY_CHARGE_BANDS, DELIVERY_NOTE } from "@/lib/shop/config";
+import { DELIVERY_CHARGE_BANDS, SHOP_WHATSAPP_NUMBER } from "@/lib/shop/config";
 
 export const metadata: Metadata = {
   title: "Shipping Policy | The Pulse Pantry by Kitchen Pulse",
@@ -32,7 +32,11 @@ export default function ShippingPolicyPage() {
       <h2>2. Dispatch &amp; Delivery Timeline</h2>
       <ul>
         <li>
-          <strong>{DELIVERY_NOTE}</strong> This applies to deliveries across India.
+          <strong>Delivery usually takes 3–5 days in metro cities and 5–7 days in other cities after dispatch confirmation. Express delivery options are available on request.</strong>
+        </li>
+        <li>
+          For an express delivery quote, contact us on{" "}
+          <a href={"https://wa.me/" + SHOP_WHATSAPP_NUMBER} className="text-[#0f766e] underline">WhatsApp</a>.
         </li>
         <li>
           <strong>Ships-on-order &amp; custom fabricated items:</strong> Stainless steel fabricated items, made-to-order

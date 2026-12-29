@@ -9,7 +9,8 @@ import { lineDeliveryCharge } from "@/lib/shop/pricing";
 import type { ShopVariant } from "@/lib/shop/types";
 import { inputClass } from "./styles";
 import {
-  DELIVERY_NOTE,
+  DELIVERY_NOTE_SHORT,
+  SHOP_WHATSAPP_NUMBER,
   SHIPS_ON_ORDER_NOTE,
   isOnlineOrdersUiEnabled,
 } from "@/lib/shop/config";
@@ -64,7 +65,8 @@ export default function AddToCart(props: Props) {
             ? ` · Delivery ${inr(deliveryEst)}`
             : " · Logistics confirmed on call"}
         </p>
-        {onlineOrders && <p className="mt-1 text-sm text-[#4a453f]">{DELIVERY_NOTE}</p>}
+        {onlineOrders && <p className="mt-1 text-sm text-[#4a453f]">{DELIVERY_NOTE_SHORT}. For an express delivery quote, contact us on{" "}
+            <a href={"https://wa.me/" + SHOP_WHATSAPP_NUMBER} target="_blank" rel="noopener noreferrer" className="text-[#0f766e] underline">WhatsApp</a>.</p>}
       </div>
       {props.variants.length > 1 && (
         <label className="block text-xs uppercase tracking-[0.14em] text-[#8c8680]">
