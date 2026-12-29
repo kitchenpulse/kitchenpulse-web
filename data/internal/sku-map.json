@@ -20475,6 +20475,240 @@
       "brand": "Kitchen Pulse",
       "model": "EPO13",
       "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1297",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-proofer-16-tray-epo16",
+      "brand": "Kitchen Pulse",
+      "model": "EPO16",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1298",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-proofer-26-tray-epo26",
+      "brand": "Kitchen Pulse",
+      "model": "EPO26",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0441",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-2-door-refrigerator-32x32x84",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0442",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-4-door-refrigerator-54x32x84",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1299",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rapid-hydraulic-sausage-filler-machine-15-litre",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1300",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-sausage-knotting-tying-machine",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0443",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cold-display-showcase",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0182",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-display-counter-cold-60x27x48",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1301",
+      "oldSlug": null,
+      "newSlug": "antunes-vct-35-vertical-contact-bun-toaster",
+      "brand": "Antunes",
+      "model": "VCT-35",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1302",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-hamburger-bun-warmer-toaster",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1303",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-vertical-bun-toaster-burger-warmer",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0183",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss101",
+      "brand": "FnS",
+      "model": "TRSS101",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0184",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss102",
+      "brand": "FnS",
+      "model": "TRSS102",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0185",
+      "oldSlug": null,
+      "newSlug": "fns-snacks-trolley-trss103",
+      "brand": "FnS",
+      "model": "TRSS103",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-FAB-0186",
+      "oldSlug": null,
+      "newSlug": "venus-cooking-cart-double-cc-8526-1240-x-520-x-870-mm",
+      "brand": "Venus",
+      "model": "CC – 8526",
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1304",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-2-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1305",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-3-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1306",
+      "oldSlug": null,
+      "newSlug": "atlantis-coffee-vending-machine-4-lane",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1307",
+      "oldSlug": null,
+      "newSlug": "atlantis-select-7-beverage-option-tea-and-coffee-vending-machine",
+      "brand": "Atlantis",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-REF-0444",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-cold-bottle-fridge-refrigerator",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1308",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-soyabean-grinder",
+      "brand": "Kitchen Pulse",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1309",
+      "oldSlug": null,
+      "newSlug": "krishna-pulveriser-wet-s-s-gravy-machine-3-hp-2800-rpm-50hz-230-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1310",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-1-5-gravy-machine",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1311",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-gravy-machine-2-hp-2800-rpm-50hz-230-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1312",
+      "oldSlug": null,
+      "newSlug": "krishna-pulverizer-wet-s-s-gravy-machine-5-hp-2800-rpm-50hz-440-v-ac",
+      "brand": "Krishna",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1313",
+      "oldSlug": null,
+      "newSlug": "shri-ganesh-wet-grinder",
+      "brand": "Shri Ganesh",
+      "model": null,
+      "note": "Added 29 Dec 2026 from held catalogue"
     }
   ]
 }
