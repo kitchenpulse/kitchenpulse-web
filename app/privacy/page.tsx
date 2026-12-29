@@ -70,8 +70,13 @@ export default function PrivacyPolicyPage() {
       <p>
         To update or request deletion of non-statutory contact information, or to raise a privacy question, write to{" "}
         <a href="mailto:info@kitchenpulse.in" className="text-[#0f766e] underline">info@kitchenpulse.in</a>.{" "}
-        <em>[TO CONFIRM: designated Grievance Officer name under Indian IT Rules, if applicable]</em>
+
       </p>
+      <p>
+        <strong>Grievance Officer:</strong> Shubham Gupta, Designated Partner,{" "}
+        <a href="mailto:info@kitchenpulse.in" className="text-[#0f766e] underline">info@kitchenpulse.in</a>
+      </p>
+
     </PolicyLayout>
   );
 }

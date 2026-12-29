@@ -70,9 +70,9 @@ export default function TermsPage() {
 
       <h2>5. Warranty &amp; After-Sales Support</h2>
       <p>
-        Branded commercial equipment carries the respective manufacturer&apos;s warranty subject to manufacturer terms
-        and proper commercial installation.{" "}
-        <em>[TO CONFIRM: Kitchen Pulse own-brand equipment warranty duration and service coverage terms]</em>. For
+        Kitchen Pulse own-brand equipment carries a 1-year warranty against manufacturing defects, excluding misuse,
+        wear parts, electrical fluctuation damage and consumables. Third-party brands follow the manufacturer&apos;s
+        warranty. For
         service or issue tracking, use our support portal at{" "}
         <Link href="/support" className="text-[#0f766e] underline">kitchenpulse.in/support</Link>.
       </p>
@@ -87,8 +87,7 @@ export default function TermsPage() {
       <h2>7. Governing Law &amp; Jurisdiction</h2>
       <p>
         These Terms are governed by the laws of India. Any disputes arising out of or relating to orders placed on
-        kitchenpulse.in shall be subject to the exclusive jurisdiction of the courts in Maharashtra, India{" "}
-        <em>[TO CONFIRM: specific city/court jurisdiction, e.g., Panvel / Navi Mumbai / Mumbai]</em>.
+        kitchenpulse.in shall be subject to the exclusive jurisdiction of the courts at Navi Mumbai, Maharashtra.
       </p>
     </PolicyLayout>
   );

@@ -24,9 +24,9 @@ export const BUSINESS_DETAILS = {
 export const ORDER_EMAIL_TO = "info@kitchenpulse.in";
 export const SHOP_WHATSAPP_NUMBER = "919082736776";
 export const ORDER_CONFIRM_TEXT =
-  "Our team will call you to confirm the order and logistics cost.";
+  "Our team will call you to confirm the order and logistics cost. Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
 export const ONLINE_ORDER_CONFIRM_TEXT =
-  "Your payment is confirmed. Orders typically ship within 2 days and our team will share dispatch details shortly.";
+  "Your payment is confirmed. Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
 export const SHOP_PAGE_SIZE = 24;
 
 /**
@@ -52,7 +52,7 @@ export const DELIVERY_CHARGE_BANDS: readonly DeliveryChargeBand[] = [
   { maxExclusive: null, rate: 0.05, minCharge: 0, label: "Above ₹30,000: 5%" },
 ] as const;
 
-export const DELIVERY_ESTIMATE_DAYS = 2;
+export const DELIVERY_NOTE = "Delivery usually takes 2–8 days after dispatch confirmation, depending on location and product.";
 export const RETURNS_ALLOWED = false;
 
 /**

@@ -24,7 +24,7 @@ export default function RefundPolicyPage() {
       <h2>1. No Returns Policy</h2>
       <p>
         All commercial kitchen equipment, refrigeration units, stainless steel fabrication, and supplies sold on The
-        Pulse Pantry are sold on a <strong>no-return basis</strong> once delivered. Because commercial equipment is
+        Pulse Pantry are sold on a <strong>no-return basis</strong>. Because commercial equipment is
         shipped specifically for B2B installation and food-service use, we do not accept returns or exchanges after
         delivery.
       </p>
@@ -35,11 +35,10 @@ export default function RefundPolicyPage() {
           Orders may be cancelled only before dispatch by contacting us immediately at{" "}
           <a href="mailto:info@kitchenpulse.in" className="text-[#0f766e] underline">info@kitchenpulse.in</a> or via{" "}
           <Link href="/support" className="text-[#0f766e] underline">kitchenpulse.in/support</Link>.{" "}
-          <em>[TO CONFIRM: cancellation cutoff window before dispatch and whether any payment gateway fee is deducted]</em>
+          If you cancel before dispatch, you will receive a full refund minus any payment gateway charges.
         </li>
         <li>
-          Once an order has been dispatched, or once fabrication/procurement has started for made-to-order or
-          custom-fabricated items, it cannot be cancelled.
+          Once an order has been dispatched, it cannot be cancelled.
         </li>
       </ul>
 
@@ -60,20 +59,18 @@ export default function RefundPolicyPage() {
         </li>
       </ul>
       <p>
-        <em>
-          [TO CONFIRM: policy for transit-damaged or wrong-item deliveries — e.g., replacement/repair via manufacturer
-          or carrier claim vs. refund]
-        </em>
+        <strong>Transit-damaged or wrong items:</strong> These are handled by repair or replacement through the carrier
+        or manufacturer, not by cash refunds.
       </p>
 
       <h2>4. Refund Processing</h2>
       <ul>
         <li>
-          Approved refunds for online Razorpay payments are credited back to the original payment method (UPI, card, or
+          Approved refunds are initiated within 5–7 working days to the original payment method (UPI, card, or
           bank account).
         </li>
         <li>
-          <em>[TO CONFIRM: refund initiation and bank settlement timeline, e.g., initiated within X business days and credited in 5–7 business days depending on the issuing bank]</em>
+          The timing of the credit to your account depends on the issuing bank.
         </li>
       </ul>
 

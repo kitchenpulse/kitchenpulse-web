@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import PolicyLayout from "@/components/PolicyLayout";
-import { DELIVERY_CHARGE_BANDS, DELIVERY_ESTIMATE_DAYS } from "@/lib/shop/config";
+import { DELIVERY_CHARGE_BANDS, DELIVERY_NOTE } from "@/lib/shop/config";
 
 export const metadata: Metadata = {
   title: "Shipping Policy | The Pulse Pantry by Kitchen Pulse",
@@ -32,16 +32,11 @@ export default function ShippingPolicyPage() {
       <h2>2. Dispatch &amp; Delivery Timeline</h2>
       <ul>
         <li>
-          <strong>Standard in-stock products:</strong> Shipped and delivered within{" "}
-          <strong>{DELIVERY_ESTIMATE_DAYS} days</strong> of order confirmation and payment realization.
+          <strong>{DELIVERY_NOTE}</strong> This applies to deliveries across India.
         </li>
         <li>
           <strong>Ships-on-order &amp; custom fabricated items:</strong> Stainless steel fabricated items, made-to-order
           sizes, and special-order commercial equipment have lead times confirmed on call or WhatsApp before dispatch.
-        </li>
-        <li>
-          Dispatch and transit timelines exclude public holidays and force majeure events.{" "}
-          <em>[TO CONFIRM: whether 2-day delivery applies pan-India or to major metro cities with longer transit for remote PIN codes]</em>
         </li>
       </ul>
 
@@ -58,7 +53,7 @@ export default function ShippingPolicyPage() {
       <p>
         For bulk project orders, full kitchen fit-outs, or quote-only custom fabricated items, freight and logistics
         are quoted separately.{" "}
-        <em>[TO CONFIRM: any special handling/unloading or remote-area surcharge policy for heavy/oversized machinery]</em>
+        Heavy or oversized machinery may need unloading support at site, which the customer arranges unless agreed otherwise.
       </p>
 
       <h2>4. Site Access, Unloading &amp; Inspection</h2>
@@ -69,10 +64,10 @@ export default function ShippingPolicyPage() {
           contracted with Kitchen Pulse LLP.
         </li>
         <li>
-          Please inspect packaging and equipment at the time of delivery. If you notice transit damage or a short
-          delivery, note it on the delivery receipt and raise a ticket on{" "}
-          <Link href="/support" className="text-[#0f766e] underline">kitchenpulse.in/support</Link> with photos{" "}
-          <em>[TO CONFIRM: damage reporting window, e.g., within 24 or 48 hours of delivery]</em>.
+          Please inspect packaging and equipment at the time of delivery. Report visible transit damage within
+          48 hours of delivery, with photos, by raising a ticket on{" "}
+          <Link href="/support" className="text-[#0f766e] underline">kitchenpulse.in/support</Link>. If you notice
+          transit damage or a short delivery, also note it on the delivery receipt.
         </li>
       </ul>
 

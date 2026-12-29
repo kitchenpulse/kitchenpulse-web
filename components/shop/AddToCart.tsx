@@ -9,7 +9,7 @@ import { lineDeliveryCharge } from "@/lib/shop/pricing";
 import type { ShopVariant } from "@/lib/shop/types";
 import { inputClass } from "./styles";
 import {
-  DELIVERY_ESTIMATE_DAYS,
+  DELIVERY_NOTE,
   SHIPS_ON_ORDER_NOTE,
   isOnlineOrdersUiEnabled,
 } from "@/lib/shop/config";
@@ -61,9 +61,10 @@ export default function AddToCart(props: Props) {
         <p className="text-sm text-[#8c8680]">
           {props.gstRate ? `+ ${props.gstRate}% GST · ${inr(withGst(price, props.gstRate))} incl. GST` : "No GST"}
           {onlineOrders
-            ? ` · Delivery ${inr(deliveryEst)} (ships within ${DELIVERY_ESTIMATE_DAYS} days)`
+            ? ` · Delivery ${inr(deliveryEst)}`
             : " · Logistics confirmed on call"}
         </p>
+        {onlineOrders && <p className="mt-1 text-sm text-[#4a453f]">{DELIVERY_NOTE}</p>}
       </div>
       {props.variants.length > 1 && (
         <label className="block text-xs uppercase tracking-[0.14em] text-[#8c8680]">

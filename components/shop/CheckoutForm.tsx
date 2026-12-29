@@ -10,7 +10,7 @@ import { inr } from "@/lib/shop/format";
 import { GSTIN_RE, type Address } from "@/lib/shop/order";
 import {
   BULK_CART_COPY,
-  DELIVERY_ESTIMATE_DAYS,
+  DELIVERY_NOTE,
   INDIAN_STATES,
   SHIPS_ON_ORDER_NOTE,
   STORE_NAME,
@@ -312,10 +312,11 @@ export default function CheckoutForm() {
           </div>
           <div className="mt-1 flex justify-between">
             <span className="text-[#8c8680]">
-              {onlineOrdersUi ? `Delivery (ships in ${DELIVERY_ESTIMATE_DAYS} days)` : "Logistics"}
+              {onlineOrdersUi ? "Delivery" : "Logistics"}
             </span>
             <span>{onlineOrdersUi ? inr(t.deliveryCharge) : "Confirmed on call"}</span>
           </div>
+          {onlineOrdersUi && <p className="text-xs leading-relaxed text-[#6e6860]">{DELIVERY_NOTE}</p>}
           <div className="mt-3 flex justify-between border-t border-[#e8e0d4] pt-3 text-base font-semibold">
             <span>Total</span>
             <span>{inr(t.total)}</span>

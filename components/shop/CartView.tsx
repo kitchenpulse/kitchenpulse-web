@@ -10,7 +10,7 @@ import { inputClass } from "./styles";
 import {
   BULK_CART_COPY,
   DELIVERY_CHARGE_BANDS,
-  DELIVERY_ESTIMATE_DAYS,
+  DELIVERY_NOTE,
   SHIPS_ON_ORDER_NOTE,
   cartQuoteMessage,
   isOnlineOrdersUiEnabled,
@@ -94,10 +94,11 @@ export default function CartView() {
           </div>
           <div className="mt-2 flex justify-between">
             <span className="text-[#8c8680]">
-              {onlineOrders ? `Delivery (ships in ${DELIVERY_ESTIMATE_DAYS} days)` : "Logistics"}
+              {onlineOrders ? "Delivery" : "Logistics"}
             </span>
             <span>{onlineOrders ? inr(t.deliveryCharge) : "Confirmed on call"}</span>
           </div>
+          {onlineOrders && <p className="text-xs leading-relaxed text-[#6e6860]">{DELIVERY_NOTE}</p>}
           <div className="mt-3 flex justify-between border-t border-[#e8e0d4] pt-3 text-base font-semibold">
             <span>Total</span>
             <span>{inr(t.total)}</span>
