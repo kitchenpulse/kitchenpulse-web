@@ -38,6 +38,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 ## Shop (/shop)
 
 - Catalogue data: `data/shop/products.json` and `data/shop/categories.json` (generated; read at runtime by `lib/shop/data.ts`).
+- Internal SKU/slug history lives in `data/internal/sku-map.json` and is not served publicly. Shop SKUs use `KP-<DEPT>-<NNNN>`.
 - Prices are Kitchen Pulse prices **excluding GST** (GST rate per product shown separately). Logistics is not charged online.
 - Cart lives in `localStorage` (`kp_cart_v1`). Checkout posts to `/api/orders`, which re-prices items server-side,
   generates an order ID and emails the order to `info@kitchenpulse.in`.

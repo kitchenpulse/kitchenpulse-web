@@ -59,8 +59,9 @@ export default async function ShopPage({
         />
         <PulsePantrySubline className="mt-3 text-[15px] font-medium tracking-wide text-[#3f3a36]" />
         <p className="mt-4 max-w-2xl text-[#4a453f]">
-          Shop {STORE_PRODUCT_COUNT_LABEL} commercial kitchen equipment. Prices exclude GST. Pay by bank
-          transfer after checkout — our team will call to confirm the order and logistics.
+          Shop {STORE_PRODUCT_COUNT_LABEL} commercial kitchen equipment for restaurants, cloud kitchens, QSRs and cafés.
+          Prices exclude GST. Pay by bank transfer after checkout — our team will call to confirm the order and logistics.
+          Kitchen Pulse also delivers fit-outs and kitchen HVAC across India.
         </p>
         <div className="mt-6">
           <ShopSearch size="hero" />

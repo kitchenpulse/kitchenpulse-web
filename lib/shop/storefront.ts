@@ -104,13 +104,13 @@ export function brandLogoSrc(name: string) {
 }
 
 const POPULAR_SLUGS = [
-  "hoshizaki-hrw-187ms4-upright-chiller-1720l-12-shelves-large-capacity",
-  "robot-coupe-efficient-cutter-mixer-for-professional-use-r2",
-  "vitamix-drink-machine-dm-2-speed-64oz-jar",
-  "unox-bakerlux-convection-oven-6trays-xefr-06eu-elrv",
-  "sirman-eldorado-8-electric-fryer-8-liter-capacity",
-  "spar-sp-25ma-planetary-mixer",
-  "celfrost-b20-glasswasher-30-racks-hr-compact-stainless-steel-design",
+  "hoshizaki-hrw-187ms4-upright-chiller-1720l",
+  "robot-coupe-r2-commercial-food-processor-and-vegetable-cutters",
+  "vitamix-dm-drink-machine-1892ml-1300w",
+  "unox-xefr-06eu-elrv-bakerlux-convection-oven",
+  "sirman-eldorado-8-commercial-fryers-8-liters-8l",
+  "spar-sp-25ma-commercial-planetary-mixers",
+  "celfrost-b20-glasswasher-30-racks-hr-compact-stainless-steel-design-3-3kw-230v",
 ];
 
 export function brandToSlug(brand: string) {

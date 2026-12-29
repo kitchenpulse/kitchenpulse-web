@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import type { ShopCategory, ShopProduct } from "./types";
+import type { ShopCategory, ShopCategoryCopy, ShopProduct } from "./types";
 
 type Store = {
   products: ShopProduct[];
@@ -10,6 +10,7 @@ type Store = {
   children: Map<string, ShopCategory[]>;
   /** category slug -> slugs of itself and all descendants */
   descendants: Map<string, Set<string>>;
+  categoryCopy: Record<string, ShopCategoryCopy>;
 };
 
 let store: Store | null = null;
@@ -22,6 +23,9 @@ function load(): Store {
   );
   const categories: ShopCategory[] = JSON.parse(
     fs.readFileSync(path.join(dir, "categories.json"), "utf8"),
+  );
+  const categoryCopy: Record<string, ShopCategoryCopy> = JSON.parse(
+    fs.readFileSync(path.join(dir, "category-copy.json"), "utf8"),
   );
   const children = new Map<string, ShopCategory[]>();
   for (const c of categories) {
@@ -62,6 +66,7 @@ function load(): Store {
     catBySlug,
     children,
     descendants,
+    categoryCopy,
   };
   return store;
 }
@@ -77,6 +82,15 @@ export function allCategories() {
 }
 export function getCategory(slug: string) {
   return load().catBySlug.get(slug);
+}
+export function getCategoryCopy(slug: string) {
+  return load().categoryCopy[slug];
+}
+export function relatedProducts(product: ShopProduct, limit = 4): ShopProduct[] {
+  return load()
+    .products.filter((p) => p.slug !== product.slug && p.category === product.category)
+    .sort((a, b) => Number(b.images.length > 0) - Number(a.images.length > 0) || Number(b.inStock) - Number(a.inStock))
+    .slice(0, limit);
 }
 export function topCategories() {
   return (load().children.get("") ?? []).filter((c) => c.count > 0);
