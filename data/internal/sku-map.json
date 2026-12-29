@@ -16598,6 +16598,238 @@
       "name": "Western D340H222 Hard Top Chest Freezer, 320L",
       "variants": [],
       "note": "Added 29 Dec 2026 from Western price list 03-12-2026"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0886",
+      "oldSlug": null,
+      "newSlug": "gold-medal-2195-popcorn-topping-dispenser",
+      "brand": "Gold Medal",
+      "model": "2195"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0887",
+      "oldSlug": null,
+      "newSlug": "gold-medal-3030-00-000-the-breeze-cotton-candy-machine",
+      "brand": "Gold Medal",
+      "model": "3030-00-000"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0888",
+      "oldSlug": null,
+      "newSlug": "gold-medal-3017-00-010-econo-floss-cotton-candy-machine",
+      "brand": "Gold Medal",
+      "model": "3017-00-010"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0889",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5025-four-round-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5025"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0890",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5024ex-four-square-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5024EX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0891",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5042ex-removable-grid-round-belgian-waffle-baker",
+      "brand": "Gold Medal",
+      "model": "5042EX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0892",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5020etx-giant-waffle-cone-baker",
+      "brand": "Gold Medal",
+      "model": "5020ETX"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0893",
+      "oldSlug": null,
+      "newSlug": "gold-medal-5055et-non-stick-puff-popper-baker",
+      "brand": "Gold Medal",
+      "model": "5055ET"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0894",
+      "oldSlug": null,
+      "newSlug": "gold-medal-8561-00-000-heated-standard-bun-cabinet",
+      "brand": "Gold Medal",
+      "model": "8561-00-000"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0895",
+      "oldSlug": null,
+      "newSlug": "fimar-mx42-commercial-immersion-blender",
+      "brand": "Fimar",
+      "model": "MX42"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0896",
+      "oldSlug": null,
+      "newSlug": "fimar-cl8n-8-litre-commercial-food-cutter",
+      "brand": "Fimar",
+      "model": "CL8N"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0897",
+      "oldSlug": null,
+      "newSlug": "fimar-pe35nl-cast-iron-electric-contact-grill",
+      "brand": "Fimar",
+      "model": "PE35NL"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0898",
+      "oldSlug": null,
+      "newSlug": "fimar-pe35-cast-iron-electric-ribbed-panini-grill",
+      "brand": "Fimar",
+      "model": "PE35"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0899",
+      "oldSlug": null,
+      "newSlug": "fimar-se2020a-anodized-commercial-bone-bandsaw",
+      "brand": "Fimar",
+      "model": "SE2020A"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0900",
+      "oldSlug": null,
+      "newSlug": "hallde-rg-50-vegetable-preparation-machine",
+      "brand": "Hallde",
+      "model": "RG-50"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0901",
+      "oldSlug": null,
+      "newSlug": "hallde-rg-100-vegetable-preparation-machine",
+      "brand": "Hallde",
+      "model": "RG-100"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0902",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-300-s-low-temperature-holding-cabinet",
+      "brand": "Alto-Shaam",
+      "model": "300-S"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0903",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-500-s-low-temperature-holding-cabinet",
+      "brand": "Alto-Shaam",
+      "model": "500-S"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0904",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-500-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "500-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0905",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-750-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "750-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0906",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-1200-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "1200-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0907",
+      "oldSlug": null,
+      "newSlug": "alto-shaam-1750-th-halo-heat-cook-and-hold-oven",
+      "brand": "Alto-Shaam",
+      "model": "1750-TH"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0908",
+      "oldSlug": null,
+      "newSlug": "unox-evereo-hot-food-preservation-holding-cabinet",
+      "brand": "Unox",
+      "model": "EVEREO"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0909",
+      "oldSlug": null,
+      "newSlug": "unox-speed-x-digital-id-combi-speed-oven",
+      "brand": "Unox",
+      "model": "SPEED-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0910",
+      "oldSlug": null,
+      "newSlug": "unox-speed-pro-high-speed-baking-oven",
+      "brand": "Unox",
+      "model": "SPEED.Pro"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0911",
+      "oldSlug": null,
+      "newSlug": "unox-bakerlux-shop-pro-commercial-convection-oven",
+      "brand": "Unox",
+      "model": "BAKERLUX SHOP.Pro"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0912",
+      "oldSlug": null,
+      "newSlug": "unox-bakertop-x-digital-id-combi-oven",
+      "brand": "Unox",
+      "model": "BAKERTOP-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0913",
+      "oldSlug": null,
+      "newSlug": "unox-cheftop-mind-maps-commercial-combi-oven",
+      "brand": "Unox",
+      "model": "CHEFTOP MIND.Maps"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0914",
+      "oldSlug": null,
+      "newSlug": "unox-cheftop-x-digital-id-combi-oven",
+      "brand": "Unox",
+      "model": "CHEFTOP-X"
     }
   ]
 }
