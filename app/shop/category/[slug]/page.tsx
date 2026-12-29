@@ -119,19 +119,6 @@ export default async function CategoryPage({ params, searchParams }: Props) {
         className="mb-8"
       />
       <ShopListing basePath={`/shop/category/${slug}`} query={query} subcategories={subs} />
-      {copy?.faqs?.length ? (
-        <section className="mt-12 max-w-3xl">
-          <h2 className="mb-4 text-2xl font-bold" style={playfair}>Frequently asked questions</h2>
-          <dl className="space-y-5">
-            {copy.faqs.map((f) => (
-              <div key={f.q}>
-                <dt className="font-semibold text-[#171614]">{f.q}</dt>
-                <dd className="mt-1 text-sm text-[#4a453f]">{f.a}</dd>
-              </div>
-            ))}
-          </dl>
-        </section>
-      ) : null}
     </ShopShell>
   );
 }

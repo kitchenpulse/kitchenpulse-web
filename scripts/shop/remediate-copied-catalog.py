@@ -431,7 +431,7 @@ def build_html(title: str, kind: str, model: str, facts: dict, specs: list[dict]
 def build_faqs(p: dict, title: str, kind: str, facts: dict) -> list[dict]:
     faqs = [
         {
-            "q": f"Who should buy this {kind.lower()}?",
+            "q": "Who is this product for?",
             "a": f"{title} is specified for {BUYERS}. Kitchen Pulse confirms fit against your menu, peak covers and available utilities before dispatch.",
         },
         {
@@ -504,9 +504,10 @@ def category_copy(cat: dict, cats: dict[str, dict]) -> dict:
         cur = cats.get(cur["parent"]) if cur.get("parent") else None
     trail = list(reversed(trail))
     parent = trail[-2] if len(trail) > 1 else "The Pulse Pantry"
+    range_subject = "This Pulse Pantry" if parent == "The Pulse Pantry" else f"This {parent.lower()}"
     intro = (
         f"{name} from Kitchen Pulse covers working equipment and supplies for {BUYERS}. "
-        f"This {parent.lower()} range is specified for Indian commercial sites, with GST invoices and pan-India delivery. "
+        f"{range_subject} range is specified for Indian commercial sites, with GST invoices and pan-India delivery. "
         f"Kitchen Pulse LLP also delivers kitchen fit-outs and HVAC, so the units on this page can be planned with layout, power, gas, water and extract. "
         f"We have completed 90+ projects across 31 cities, including {CITIES}."
     )
