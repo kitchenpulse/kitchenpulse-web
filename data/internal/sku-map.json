@@ -16830,6 +16830,429 @@
       "newSlug": "unox-cheftop-x-digital-id-combi-oven",
       "brand": "Unox",
       "model": "CHEFTOP-X"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0977",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-griddle-18ft-flat",
+      "brand": "Kitchen Pulse",
+      "model": "KP-EG18F",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0978",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-microwave-25l-1550w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MW25",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0979",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-ice-crusher-200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IC200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0980",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-cotton-candy-machine-1000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CC1000",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0981",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-juicer-mixer-grinder-1000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-JMG1000",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-STG-0018",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-insulated-food-transport-barrel",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IFB",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-STG-0019",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-insulated-beverage-barrel-15l-tap",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IBB15T",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0982",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-vegetable-chopper-1hp",
+      "brand": "Kitchen Pulse",
+      "model": "KP-VC50",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0983",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-display-warmer-50l-horizontal",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW50H",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0984",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-display-warmer-75l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW75",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0985",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-food-warmer-display-50l-vertical",
+      "brand": "Kitchen Pulse",
+      "model": "KP-FDW50V",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0986",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mixer-grinder-1500w-2-jars",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG1500-2J",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0987",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mixer-grinder-1000w-3-jars",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG1000-3J",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0988",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-professional-blender-1500w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PB1500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0989",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-personal-blender-500w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-NB500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0990",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-smart-blender-2500w-sound-enclosure",
+      "brand": "Kitchen Pulse",
+      "model": "KP-SB2500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0991",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-commercial-blender-2200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CB2200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0992",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-meat-grinder-850w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MG850",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0993",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-13l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF13",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0994",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-electric-deep-fryer-6l-6l-ms",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DFD12M",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0995",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-single",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6S",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0996",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-electric-deep-fryer-6l-6l-ss",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DFD12S",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0997",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-auto-cut",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6A",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0998",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-8l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF8",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-0999",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-6l-ms",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF6M",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1000",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-deep-fryer-10l",
+      "brand": "Kitchen Pulse",
+      "model": "KP-DF10",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1001",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-double-deck-pizza-oven-16x16",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PO2D16",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1002",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-single-deck-pizza-oven-16x16-2000w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-PO1D16",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1003",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-25",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP25",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1004",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-taiyaki-fish-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-TFW",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1005",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-corn-dog-waffle-maker-6",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CD6",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1006",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-ufo-burger-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-UFO",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1007",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-electric-griddle-half-grooved",
+      "brand": "Kitchen Pulse",
+      "model": "KP-EG30HG",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1008",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-belgian-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BWM",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1009",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-25-lid",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP25L",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1010",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-rotary-belgian-waffle-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-RBW1300",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1011",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-biscuit-waffle-maker-10",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BW10",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1012",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-christmas-tree-waffle-maker-4",
+      "brand": "Kitchen Pulse",
+      "model": "KP-TW4",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1013",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-jumbo-sandwich-griller-2200w",
+      "brand": "Kitchen Pulse",
+      "model": "KP-SG2200",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1014",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-biscuit-waffle-maker-6",
+      "brand": "Kitchen Pulse",
+      "model": "KP-BW6",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1015",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-waffle-cone-maker",
+      "brand": "Kitchen Pulse",
+      "model": "KP-WCM",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1016",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-mini-pancake-maker-9",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MP9",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1017",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-induction-cooktop-3500w-touch",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IC3500T",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1018",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-induction-cooktop-3500w-wok",
+      "brand": "Kitchen Pulse",
+      "model": "KP-IW3500",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1019",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-melter-2-pan",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CM2P",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1020",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-chocolate-melter-3-pan",
+      "brand": "Kitchen Pulse",
+      "model": "KP-CM3P",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
+    },
+    {
+      "oldSku": null,
+      "newSku": "KP-KIT-1021",
+      "oldSlug": null,
+      "newSlug": "kitchen-pulse-momo-steamer-3-tier-28cm",
+      "brand": "Kitchen Pulse",
+      "model": "KP-MS3T28",
+      "note": "Added 29 Dec 2026 as Kitchen Pulse white-label listing"
     }
   ]
 }
