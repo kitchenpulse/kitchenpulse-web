@@ -25,7 +25,11 @@ export type OrderLine = {
   gstRate: number;
   lineTotal: number;
   gst: number;
+  deliveryCharge?: number;
 };
+
+export type PaymentMethod = "razorpay" | "bank_transfer";
+export type PaymentStatus = "pending" | "paid" | "failed" | "bank_transfer";
 
 export type OrderResult = {
   orderId: string;
@@ -34,11 +38,23 @@ export type OrderResult = {
   lines: OrderLine[];
   subtotal: number;
   gst: number;
+  deliveryCharge?: number;
   total: number;
   emailed: boolean;
   emailId?: string;
+  paymentMethod?: PaymentMethod;
+  paymentStatus?: PaymentStatus;
+  razorpayOrderId?: string;
+  razorpayPaymentId?: string;
+  paidAt?: string;
 };
 
 export function addressText(a: Address) {
   return [a.line1, a.line2, `${a.city}, ${a.state} ${a.pincode}`].filter(Boolean).join(", ");
+}
+
+export function makeOrderId() {
+  const d = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(2, 10).replace(/-/g, "");
+  const r = Math.random().toString(36).slice(2, 6).toUpperCase();
+  return `KP-${d}-${r}`;
 }
