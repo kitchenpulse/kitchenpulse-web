@@ -47,7 +47,7 @@ export function BrandLogo({
   return (
     <Image
       src={src}
-      alt={alt ?? name}
+      alt={alt ?? (name === "Western" ? "Western Refrigeration" : name)}
       width={304}
       height={80}
       sizes="(max-width: 640px) 160px, 240px"

@@ -80,6 +80,7 @@ export const SHOP_TOP_BRANDS = [
   "Voltas",
   "Polair Opus",
   "Radax",
+  "Western",
 ] as const;
 
 /** Official brand marks for the storefront strip and brand pages. See public/brands/SOURCES.md. */
@@ -97,6 +98,7 @@ export const SHOP_BRAND_LOGOS: Record<(typeof SHOP_TOP_BRANDS)[number], string> 
   Voltas: "/brands/voltas.png",
   "Polair Opus": "/brands/polair-opus.png",
   Radax: "/brands/radax.png",
+  Western: "/brands/western.png",
 };
 
 export function brandLogoSrc(name: string) {
