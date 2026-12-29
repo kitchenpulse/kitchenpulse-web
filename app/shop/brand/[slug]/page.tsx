@@ -8,7 +8,7 @@ import type { ShopQuery } from "@/lib/shop/data";
 import { brandLogoSrc, getBrandBySlug } from "@/lib/shop/storefront";
 import { isRetiredBrand } from "@/lib/shop/retired-redirects";
 import { playfair } from "@/components/shop/styles";
-import { STORE_NAME, listingQuoteMessage } from "@/lib/shop/config";
+import { listingQuoteMessage } from "@/lib/shop/config";
 import BulkDiscountCallout from "@/components/shop/BulkDiscountCallout";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<ShopQuery> };
@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const b = getBrandBySlug(slug);
   if (!b) return {};
   return {
-    title: `${b.name} — The Pulse Pantry`,
-    description: `Shop ${b.count} ${b.name} products online from ${STORE_NAME} by Kitchen Pulse. GST invoice and pan-India delivery.`,
+    title: `${b.name} commercial kitchen equipment`,
+    description: `Shop ${b.count} ${b.name} products from Kitchen Pulse for restaurants, cloud kitchens, QSRs and cafés. GST invoice and pan-India delivery.`,
     alternates: { canonical: `/shop/brand/${b.slug}` },
   };
 }
@@ -54,6 +54,10 @@ export default async function BrandPage({ params, searchParams }: Props) {
           {b.name}
         </h1>
       )}
+      <p className="mb-3 max-w-3xl text-sm leading-relaxed text-[#4a453f]">
+        {b.name} equipment and supplies from Kitchen Pulse for restaurants, cloud kitchens, QSRs, cafés and hotel kitchens.
+        Prices exclude GST. We can include these products in a pan-India fit-out, with HVAC and stainless fabrication planned on the same job.
+      </p>
       <p className="mb-4 text-sm text-[#6e6860]">{b.count.toLocaleString("en-IN")} products · Prices exclude GST</p>
       <BulkDiscountCallout
         message={listingQuoteMessage(b.name)}

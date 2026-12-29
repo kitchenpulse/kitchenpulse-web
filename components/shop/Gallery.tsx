@@ -25,9 +25,9 @@ export default function Gallery({ images, alt }: { images: string[]; alt: string
               type="button"
               onClick={() => setI(k)}
               className={`relative aspect-square overflow-hidden rounded-sm bg-white ${k === i ? "ring-2 ring-orange-500" : "opacity-80 hover:opacity-100"}`}
-              aria-label={`Image ${k + 1}`}
+              aria-label={`${alt}, photo ${k + 1}`}
             >
-              <ShopImage src={src} alt="" sizes="120px" loading="lazy" className="object-contain p-1" />
+              <ShopImage src={src} alt={`${alt}, photo ${k + 1}`} sizes="120px" loading="lazy" className="object-contain p-1" />
             </button>
           ))}
         </div>

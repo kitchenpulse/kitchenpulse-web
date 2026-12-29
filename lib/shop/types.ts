@@ -8,6 +8,8 @@ export type ShopVariant = {
   image: string | null;
 };
 
+export type ShopFaq = { q: string; a: string };
+
 export type ShopProduct = {
   slug: string;
   name: string;
@@ -30,6 +32,18 @@ export type ShopProduct = {
   descriptionHtml: string;
   specs: { name: string; value: string }[];
   variants: ShopVariant[];
+  faqs?: ShopFaq[];
+  seoTitle?: string;
+  seoDescription?: string;
+  imageAlt?: string;
+};
+
+export type ShopCategoryCopy = {
+  title: string;
+  description: string;
+  h1: string;
+  intro: string;
+  faqs: ShopFaq[];
 };
 
 export type ShopCategory = {

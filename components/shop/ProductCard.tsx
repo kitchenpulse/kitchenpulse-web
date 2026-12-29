@@ -21,7 +21,7 @@ export default function ProductCard({ p, priority = false }: { p: ShopProduct; p
           {img ? (
             <ShopImage
               src={img}
-              alt={p.name}
+              alt={p.imageAlt || p.name}
               sizes={CARD_SIZES}
               priority={priority}
               loading={priority ? undefined : "lazy"}
