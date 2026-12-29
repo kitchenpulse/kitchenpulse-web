@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
+    // Vercel image optimization returns 402 (payment required); serve the
+    // existing static files directly from the CDN.
+    unoptimized: true,
     // Serve AVIF where the browser supports it, otherwise WebP.
     formats: ["image/avif", "image/webp"],
     // Cache optimized images for 31 days (sources are not content-hashed).
