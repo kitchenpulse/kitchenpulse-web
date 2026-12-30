@@ -224,12 +224,6 @@ export default async function ProductPage({ params }: Props) {
         )}
         <section className="mt-12 max-w-4xl rounded-sm border border-[#e8e0d4] bg-[#fbfaf6] p-5">
           <h2 className="text-xl font-bold" style={playfair}>Plan this with the rest of the kitchen</h2>
-          <p className="mt-2 text-sm leading-relaxed text-[#4a453f]">
-            Kitchen Pulse supplies this product with pan-India delivery and can include it in a commercial kitchen fit-out.
-            {needsHvacLink(p.category)
-              ? " Hot-line and cold-room equipment often needs matching extract, make-up air or refrigeration load, which our HVAC team can size with the layout."
-              : ""}
-          </p>
           <p className="mt-3 text-sm">
             {category ? (
               <>
