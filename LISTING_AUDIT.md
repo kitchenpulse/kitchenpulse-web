@@ -1,0 +1,632 @@
+# Pulse Pantry listing cleanup audit
+
+Branch `feat/listing-cleanup`, from `origin/main` at c2817ef (after PR #53). Catalogue: 2,260 products.
+
+## Before
+
+- Products with no images: 573
+- Names cut at 110 characters: 20; other cut-off, split or duplicated names: about 75 more (unclosed parentheses, phrases ending in "with", "and", "x", repeated spec suffixes).
+- Templated boilerplate short copy / description ("is supplied by Kitchen Pulse for restaurants...", "is listed by Kitchen Pulse LLP for commercial buyers..."): 1,509
+- Products with an MRP about 8–12% above the selling price: 72
+- Pizza ovens also listed under Bakery & Dough Equipment (secondary category): 37
+- Lead time contradictions: 1 (KP-KIT-0543)
+
+## Fixed
+
+- Titles rewritten: 95 (86 by script from the pre-rewrite names in git history, plus 9 more cut-off names fixed by hand).
+- Boilerplate descriptions rewritten: 1,509. New copy uses the cleaned name, the product's own specification values and the current delivery wording. No specs were added.
+- MRPs removed (set to null): 72 products, plus 36 variant MRPs. Rule: MRP between 1.08x and 1.12x the selling price. For those products every variant MRP was cleared too (KP-KIT-0543 variants were 1.10x, 1.26x and 1.25x of their price, all from the same supplier MRP column).
+- Categories: 37 pizza ovens had the secondary category Bakery & Dough Equipment removed. Their primary category was already Pizza Ovens. No category URLs changed, so no redirects were needed.
+- Lead time: KP-KIT-0543 now shows one value, "25 to 30 days after order receiving" (the supplier copy says "the lead time is 25 to 30 days after receiving the order"; the "30–35 days" half was dropped).
+
+## KP-KIT-0543
+
+- Title: Kitchen Pulse NE431 Neapolitan Wood & Gas Fired Dome Style Pizza Oven with Trolley
+- Category: Pizza Ovens (primary). Removed secondary Bakery & Dough Equipment.
+- MRP ₹1,15,063 removed, and variant MRPs removed.
+- Image: still none. The only photos of this oven on the box are the excluded reseller listing photos. A web search found the same photos on another reseller (Velan Store) and no manufacturer or factory page for NE431.
+
+## Images added
+
+- KP-REF-0056 (celfrost-fkg-400-single-door-upright-showcase-cooler): HoReCa 24x7 import image folder horeca247-src/final-images/cellfrost-showcase-cooler-fkg-400 (Celfrost FKG 400)
+- KP-KIT-0201 (celfrost-cb-606-commercial-blenders-cb-606): https://www.middlebycelfrost.com/product-detail/cb-606 (official Middleby Celfrost)
+- KP-REF-0104 (celfrost-mb-40-minibars-and-compact-fridges-40-ltrs): https://www.middlebycelfrost.com/product-detail/mb-40-pro (official Middleby Celfrost)
+- KP-REF-0108 (celfrost-mf-51-mini-fridge-hard-door-50-ltrs-black-compressor): https://www.middlebycelfrost.com/product-detail/mf-51 (official Middleby Celfrost)
+- KP-REF-0107 (celfrost-mf-51-minibars-and-compact-fridges-50-ltrs): https://www.middlebycelfrost.com/product-detail/mf-51g (official Middleby Celfrost)
+- KP-KIT-0486 (midd-kitchen-q39-cs-and-cs-q-31): https://www.middlebycelfrost.com/product-detail/cs-q31 (official Middleby Celfrost)
+
+## Still imageless (567)
+
+Not filled, because no permitted source was found:
+- 498 have only the reseller listing photos stored on the box, which are excluded by the no-reseller-photos rule.
+- 69 have no local source image at all (mostly Celfrost / Midd Kitchen models, plus a few others).
+- The import folders from today (Kitchen Rama, HoReCa 24x7, BlendArt, Western) only matched one imageless product by model: Celfrost FKG 400, which was added.
+- The official Middleby Celfrost site lists 169 products; only 5 matched imageless models and were added. Mukunda Foods' official site has no WarmX page, and its Wokie page shows the automatic Wokie, not the manual one.
+
+By brand: Kitchen Pulse 182, Celfrost 45, JVD 30, Trufrost&Butler 29, Pradeep 23, Easton 16, Berjaya 14, Berto's 14, Sinmag 14, Midd=Kitchen 13, Delonghi 9, Stellar 9, Scotsman 8, Flavour Blaster 7, Nespresso 7, Nilkamal 7, Alfa Forni 6, Animo 6, Cambro 6, EKA 6, Abrazo 5, La Carimali 5, Excalibur 5, 100% Chef 4, Astoria 4, Casadio 4, Eureka 4, Nemox 4, Thrill international 4, Washmatic 4, A Series 3, Crem 3, Roller Grill 3, Stella 3, Alto-Shaam 2, Robot Coupe 2, Breville 2, Chef’s Choice 2, DIHR 2, Elektra 2, Ezycook 2, Fiamma 2, Fiorenzato 2, Hobart 2, Hoshizaki 2, JTC 2, KitchenAid 2, La Cimbali 2, La Marzocco 2, Mukunda Foods 2, PizzaMaster 2, Anfim 1, Berkel 1, Butler 1, Cornell 1, DLAB Scientific 1, Dometic 1, Frontier 1, Gemilai 1, Hatco 1, Hey Cafe 1, Kuvings 1, Lava 1, Menumaster 1, Northmace 1, Avon 1, Pitco 1, Rocket Espresso 1, Stronghold 1, Sammic 1, Sanremo 1, Santos 1, Sirman 1, Thermomix 1, Toastmaster 1, UGOLINI 1, Valera 1, VINGCARD 1
+
+- KP-KIT-0003 | 100% Chef | REBEGVP | 100% Chef REBEGVP Girovap Pro2, 230V
+- KP-KIT-0004 | 100% Chef | REDMGPTC | 100% Chef REDMGPTC Teflon-coated slimmer iron 230 V Dosa Maker and Griddle Plates
+- KP-KIT-0299 | 100% Chef | FK001 | 100% Chef FK001 Foam Kit Deluxe by
+- KP-REF-0001 | 100% Chef | RCICMIC | 100% Chef RCICMIC Ice Chef: The Next Generation Ice Machine, 750KW
+- KP-KIT-0034 | A Series | None | A Series 64mm commercial Grinders, 1.6 kg (some variants available in 1.2 kg or 0.8 kg)
+- KP-KIT-0222 | A Series | GRIND ON DEMAND | A Series GRIND DEMAND Grind On Demand Coffee Grinder 64mm Flat Burr, 350W
+- KP-KIT-0223 | A Series | MINI ED | A Series MINI ED Black Coffee Grinder 64mm On-Demand Espresso Grinder, 350W
+- KP-KIT-0035 | Abrazo | APO-1/40 | Abrazo APO-1/40 AP-1/40 Electric Pizza Oven Single Deck 40 16, 230V
+- KP-KIT-0036 | Abrazo | APO-1/50 | Abrazo APO-1/50 AP-1/50 Electric Pizza Oven Single Deck 50 24, 230V - 400V
+- KP-KIT-0037 | Abrazo | APO-2/40 | Abrazo APO-2/40 Electric Pizza Oven 2 Deck 16 x 14 x 2 Inch
+- KP-KIT-0038 | Abrazo | APO-2/50 | Abrazo APO-2/50 Electric Pizza Oven 2 Deck 50 24 x 20 x 4.5 Inch
+- KP-KIT-0039 | Abrazo | APO-4XL | Abrazo APO-4XL commercial Pizza Ovens
+- KP-KIT-0108 | Alfa Forni | Classico Line - 4 Pizza | Alfa Forni Classico Line - 4 Pizza Classico Hybrid Gas & Wood Fired Pizza Oven, 4KG
+- KP-KIT-0109 | Alfa Forni | Moderno Line - 5 Pizza | Alfa Forni Moderno Line - 5 Pizza Moderno Hybrid Gas & Wood Fired Pizza Oven, 5 Pizzases
+- KP-KIT-0110 | Alfa Forni | Moderno Line - 2 Pizza | Alfa Forni Moderno Line - 2 Pizza Moderno Hybrid Gas & Wood Fired Pizza Oven, 2 Pizzases
+- KP-KIT-0111 | Alfa Forni | Moderno Line - 3 Pizza | Alfa Forni Moderno Line - 3 Pizza Moderno Hybrid Gas & Wood Fired Pizza Oven, 3 Pizzases
+- KP-KIT-0112 | Alfa Forni | Moderno Line - Nano - 1 Pizza | Alfa Forni Moderno Line - Nano - 1 Pizza Moderno Nano Hybrid Gas & Wood Fired Pizza
+- KP-KIT-0113 | Alfa Forni | Moderno Line - Portable | Alfa Forni Moderno Line - Portable Moderno Portable Hybrid Gas & Wood Fired Pizza, 1 Pizza
+- KP-KIT-0115 | Alto-Shaam | 750-S | Alto-Shaam 750-S Halo Heat Low Temp Holding Cabinet
+- KP-KIT-0117 | Alto-Shaam | 1000-BQ2-96 | Alto-Shaam BQ2-96 Alto Shaam Halo Heat Mobile Banquet Cart 1000, Up to 96 plated meals, 1500W
+- KP-KIT-0118 | Anfim | ACG11 | Anfim ACG11 Luna On-Demand Espresso Coffee Grinder with 65 mm
+- KP-KIT-0119 | Animo | MWR-10N | Animo MWR-10N Beverage Heater and Milk Boiler 10 Liter Stainless, 10 Liters, 3200W
+- KP-KIT-0120 | Animo | CB1X5R IN | Animo CB1X5R IN Commercial Filter Coffee Brewer, Approx. 30 L / 240 Cups, 3,125W
+- KP-KIT-0121 | Animo | CB-10 | Animo ComBi Line CB 10 Flow-Through Coffee Machine with 10L Capacity for Commercial Use
+- KP-KIT-0122 | Animo | CB-2x5 | Animo CB-2x5 ComBi Line Bulk Coffee Brewer, 30 Liters, 30 Liter Per Hours, 3175W
+- KP-KIT-0123 | Animo | WKT10NVA | Animo Water Boiler WKT10nVA 10L Stainless Steel Hot Water Dispenser for Cafés
+- KP-KIT-0124 | Animo | WKT-D 5N HA | Animo D 5N WKT- HA Tabletop Water Boiler, 5L, 3200W
+- KP-KIT-0127 | Astoria | AB200 2GR | Astoria AB200 2 Group Espresso Coffee Machine for Commercial Coffee, 9.5L, 4000–5200 W
+- KP-KIT-0128 | Astoria | Pilot 3 Gr | Astoria Pilot 3 Gr Plus for You Multi Boiler Commercial Espresso Machine
+- KP-KIT-0130 | Astoria | Storm 3 Gr | Astoria Storm 3 Gr Storm Multi Boiler Commercial Espresso Machine
+- KP-KIT-0131 | Astoria | Tanya 1-Gr | Astoria 1-Gr Tanya Coffee Machine One Group, 2.2KW
+- KP-STG-0016 | Avon | 07455 | Avon 07455 Pedal Dust Bin 50L for Commercial Hotel & Restaurant Waste
+- KP-KIT-0136 | Berjaya | BJY-E3KW-1PRM | Berjaya BJY-E3KW-1PRM 1 Deck 1 Tray Electric Baking Oven with Digital Temperature Control
+- KP-KIT-0137 | Berjaya | BJY-1B+12PF-G | Berjaya BJY-1B 1 Deck Gas Baking Oven with 12 Pan
+- KP-KIT-0138 | Berjaya | 1DPF-16 | Berjaya 1DPF-16 16-Tray Proofer with Humidifier, Stainless Steel Body, Single
+- KP-KIT-0139 | Berjaya | BJY-2B-8PF-E | Berjaya BJY-2B-8PF-E 2 Deck Electric Baking Oven with 8 Pan, 100–500 Kg
+- KP-KIT-0140 | Berjaya | BJY-2B+8PF-G | Berjaya BJY-2B 2 Deck Gas Baking Oven with 8 Pan
+- KP-KIT-0141 | Berjaya | BJY-ERW13 | Berjaya Electric Rice Warmer BJY-ERW13 Commercial Rice Warmer for Restaurants
+- KP-KIT-0142 | Berjaya | BJY-BM20N | Berjaya BM20N Planetary Mixer 20L with Safety Netting BJY, 5KG, 1100W
+- KP-KIT-0143 | Berjaya | BJY-BM10N | Berjaya BM10N Planetary Mixer 10L with Safety Netting BJY, 10 Litres, 10L, 2000W
+- KP-KIT-0144 | Berjaya | 1DPF | Berjaya 1DPF Proofer 16 Tray, 16 Trays
+- KP-KIT-0145 | Berjaya | 2DPF | Berjaya 2DPF Proofer 32 Tray, 32 Trays
+- KP-KIT-0146 | Berjaya | REBMSPM28 | Berjaya REBMSPM28 Spiral Mixer 28L 2-Speed with Digital Control
+- KP-KIT-0147 | Berjaya | BJY-SM30M | Berjaya SM30M Spiral Mixer, 30L
+- KP-REF-0003 | Berjaya | BS2DUC/Z | Berjaya BS2DUC/Z 2 Door Upright Chiller, Approximately 1000 – 1200 Litres, 1200L, 522W
+- KP-REF-0004 | Berjaya | BS2DC4/Z | Berjaya BS2DC4/Z 4 Feet Counter Chiller, 262L, Approximately 250 – 300 Litres, 530W
+- KP-KIT-0167 | Berkel | BV 400/20 | Berkel BV 400/20 Countertop Vacuum Packaging Machine, 20 m³/h, 0.8KW
+- KP-KIT-0169 | Berto's | SE9BR12/I+RM | Bertos SE9BR12/I 120 L ELECTRIC TILTING BRATT PANS MOTORIZED TILTING, 15KW
+- KP-KIT-0170 | Berto's | SE9P2M/IND | Bertos SE9P2M/IND 2-ZONE INDUCTION TOP ON CABINET, 10000W
+- KP-KIT-0171 | Berto's | SG9F6MPSP | Bertos SG9F6MPSP 6-BURNERS POWERED GAS COOKER WITH CABINET, 15 kW
+- KP-KIT-0172 | Berto's | SA/E60S-BF | Bertos E60S-BF ELECTRIC SALAMANDER-GRILL THE HEIGHT OF WHICH CAN BE, 4.5KW
+- KP-KIT-0173 | Berto's | SG9FL8M-2/CPD | Bertos SG9FL8M-2/CPD GAS GRIDDLE ON CABINET, 7 kW
+- KP-KIT-0174 | Berto's | SE9TP4M/IND | Bertos SE9TP4M/IND INDUCTION RADIANT HOTPLATE ON CABINET, 108KG, 28000W
+- KP-KIT-0175 | Berto's | SE9CG80M | Bertos SE9CG80M STANDING ELECTRIC GRILL, 10.8KW
+- KP-REF-0005 | Berto's | BC10T | Bertos BC10T BLAST CHILLER 10 TRAYS -40 +80°C, 2140W
+- KP-REF-0006 | Berto's | BC5T-GV | Berto's BC5T-GV Blast Chiller, 5 Trays, -40 to +80°C, with Steam Generator
+- KP-REF-0007 | Berto's | CAB 700-M | Bertos CAB 700-M Commercial Meat Thawing Cabinet Refrigerated Cabinet For Meat, 465L, 180W
+- KP-REF-0008 | Berto's | CAB-700-F | Bertos CAB-700-F Fish File Refrigerator Refrigerated Cabinet For Meat Storage, 297L, 180W
+- KP-REF-0009 | Berto's | CAB700TN | Bertos CAB700TN Refrigerated Cabinet For Meat Storage, 465L, 250W
+- KP-REF-0010 | Berto's | COU174BTP | Bertos COU174BTP REFRIGERATED COUNTER 1740 18-22°C P WORKTOP, 0.57KW
+- KP-REF-0011 | Berto's | COU174TNP | Bertos COU174TNP Refrigerated Counter 1740, Worktop Version 0+8°C, 0.21KW
+- KP-KIT-0178 | Breville | HYDROPRO-PLUS-CVS750 | Breville CVS750 PolyScience HydroPro Plus Sous Vide Immersion Circulator, 240V
+- KP-KIT-0179 | Breville | BPSP001 | Breville BPSP001 Polyscience Pro Commercial Smoker Machine ( )
+- KP-KIT-0183 | Butler | SM-45T | Butler SM-45T commercial Spiral Mixers, 45 Litres, 45L
+- KP-HTL-0002 | Cambro | UGNPR11F | Cambro UGNPR11F Bakery Trolley UGNPR 1/1 Full, 18 Pans
+- KP-HTL-0003 | Cambro | UGNPR11H | Cambro UGNPR11H Bakery Trolley UGNPR 1/1 Half, 9 Pans
+- KP-HTL-0004 | Cambro | BC340KD | Cambro BC340KD commercial F&B Service Trolleys & Room Service
+- KP-HTL-0005 | Cambro | BC340KDP1 | Cambro BC340KDP1 BC340KDP Bus Cart KD Panel Set
+- KP-STG-0004 | Cambro | CMS4U1 | Cambro CMS4U1 Camshelving Starter 4-Shelf Stationary Unit 18 × 48
+- KP-STG-0005 | Cambro | CPV84SU | Cambro CPV84SU Camshelving Starter 5-Shelf Stationary Unit 18 × 48
+- KP-KIT-0195 | Casadio | ENEA | Casadio ENEA commercial Grinders, 1.1KG, 1100G
+- KP-KIT-0196 | Casadio | NETTUNO-A/1 | Casadio NETTUNO-A/1 Nettuno A/1 Semi-Automatic Espresso Machine, 4.5L, 2.8–3.3 kW
+- KP-KIT-0197 | Casadio | A2 Compact | Casadio A2 Nettuno Compact Group Espresso Machine, 10 Litres, 2.6 kW to 3.4 kW
+- KP-KIT-0198 | Casadio | Nettuno A2 | Casadio A2 Nettuno -Group Espresso Machine, 7 Litres, 110V 1.2 kW to 1.7 kW / 220V 2.6 kW to 3.4 kW
+- KP-KIT-0203 | Celfrost | CB JAR | Celfrost Extra Jars, 2.0 Ltr
+- KP-KIT-0204 | Celfrost | CB JAR Small | Celfrost JAR CB Small, 0.9 Ltr
+- KP-KIT-0208 | Celfrost | E 8 Jar Assly | Celfrost E 8 Jar Assly, 1.5 Ltr
+- KP-REF-0016 | Celfrost | 3F G | Celfrost 3F Refrigerated Prep Tables
+- KP-REF-0023 | Celfrost | BFS 150 | Celfrost BFS 150 Single Solid Door Upright Freezer
+- KP-REF-0024 | Celfrost | BFS 350 E | Celfrost BFS 350 Reach-in & Upright Refrigerators & Freezers
+- KP-REF-0031 | Celfrost | CBF 67 | Celfrost CBF 67 Table Top Banquetting Freezer / Cooler
+- KP-REF-0041 | Celfrost | CSF 35 SS | Celfrost CSF 35 Cake/ Pastry Display Cabinets
+- KP-REF-0042 | Celfrost | CSF 45 SS | Celfrost CSF 45 Cake/ Pastry Display Cabinets
+- KP-REF-0043 | Celfrost | CSFT 45 BLKI | Celfrost CSFT 45 Cake/ Pastry Display Cabinets
+- KP-REF-0052 | Celfrost | FKG 20 C / 21 C | Celfrost FKG 20 C / 21 C
+- KP-REF-0053 | Celfrost | FKG 250 | Celfrost FKG 250 Single Door Upright Showcase Cooler
+- KP-REF-0055 | Celfrost | FKG 350 | Celfrost FKG 350 Single Door Upright Showcase Cooler (Without Top Canopy)
+- KP-REF-0057 | Celfrost | FKG 450 | Celfrost FKG 450 Single Door Upright Showcase Cooler (Without Top Canopy)
+- KP-REF-0058 | Celfrost | FKG 520 | Celfrost FKG 520 Single Door Upright Showcase Cooler
+- KP-REF-0059 | Celfrost | FKG 58 C | Celfrost FKG 58 Countertop Display Cabinet
+- KP-REF-0060 | Celfrost | FKG 720 DD | Celfrost FKG 720 Visi Coolers
+- KP-REF-0061 | Celfrost | FKG 920 DD | Celfrost FKG 920 Visi Coolers
+- KP-REF-0065 | Celfrost | GN 1500 BTME | Celfrost GN 1500 Reach-in & Upright Refrigerators & Freezers, 1300 Ltrs
+- KP-REF-0066 | Celfrost | GN 1500 TNME | Celfrost GN 1500 Reach-in & Upright Refrigerators & Freezers, 1300 Ltrs (GN 1500)
+- KP-REF-0072 | Celfrost | GN 3 CV G | Celfrost GN 3 Refrigerated Prep Tables
+- KP-REF-0080 | Celfrost | GN 700 BTME | Celfrost GN 700 Reach-in & Upright Refrigerators & Freezers, 650 Ltrs
+- KP-REF-0081 | Celfrost | GN 700 TNME | Celfrost GN 700 Reach-in & Upright Refrigerators & Freezers, 650 Ltrs (GN 700)
+- KP-REF-0083 | Celfrost | HTS 1000 | Celfrost HTS 1000 Plug In Multideck Chiller (1000 mm width, base + 4 shelves)
+- KP-REF-0084 | Celfrost | HTS 1200 | Celfrost HTS 1200 Plug In Multideck Chiller (1200 mm width, base + 4 shelves)
+- KP-REF-0085 | Celfrost | HTS 1500 | Celfrost HTS 1500 Plug In Multideck Chiller (1500 mm width, base + 4 shelves)
+- KP-REF-0086 | Celfrost | HTS 510 | Celfrost HTS 510 Plug In Multideck Chiller (495 mm width, base + 3 shelves)
+- KP-REF-0088 | Celfrost | IC 160 S | Celfrost IC 160 Ice Cube Machines
+- KP-REF-0090 | Celfrost | IC 30 BW | Celfrost IC 30 Ice Cube Machines
+- KP-REF-0094 | Celfrost | IC 55 BW | Celfrost IC 55 Ice Cube Machines
+- KP-REF-0101 | Celfrost | IL 450 | Celfrost IL 450 Sliding Lid Flat Glass Top Island Freezer
+- KP-REF-0102 | Celfrost | IL 550 | Celfrost IL 550 Sliding Lid Flat Glass Top Island Freezer
+- KP-REF-0105 | Celfrost | MB 40 PRO G | Celfrost MB 40 Minibars & Compact Fridges, 40 Ltrs (MB 40)
+- KP-REF-0106 | Celfrost | MF 100 | Celfrost MF 100 Mini Fridge, 90 Ltrs (White), Compressor Model
+- KP-REF-0110 | Celfrost | NFG 1500 | Celfrost NFG 1500 Three Door Upright Showcase Freezer
+- KP-REF-0111 | Celfrost | NFG 200 | Celfrost NFG 200 Single Door Upright Showcase Freezer
+- KP-REF-0112 | Celfrost | NFG 400 C | Celfrost NFG 400 Visi Coolers
+- KP-REF-0119 | Celfrost | RHTS 2500 | Celfrost RHTS 2500 Remote Multideck Chiller (2500 mm width, 870 mm depth)
+- KP-REF-0120 | Celfrost | RHTS 3750 | Celfrost RHTS 3750 Remote Multideck Chiller (3500 mm width, 870 mm depth)
+- KP-REF-0133 | Celfrost | VRI 1100 / 1111 BTM | Celfrost VRI 1100 / 1111 BTM, 1000 Ltrs
+- KP-REF-0134 | Celfrost | VRI 1100 / 1111 TNM | Celfrost VRI 1100 / 1111 TNM, 1000 Ltrs
+- KP-REF-0135 | Celfrost | VRI 550 / 555 BTM | Celfrost VRI 550 / 555 BTM, 500 Ltrs
+- KP-REF-0136 | Celfrost | VRI 550 / 555 TNM | Celfrost VRI 550 / 555 TNM, 500 Ltrs
+- KP-REF-0139 | Celfrost | VUC 2101 / 2111 TN | Celfrost VUC 2101 / 2111 TN
+- KP-REF-0140 | Celfrost | VUC 3101 / 3111 TN | Celfrost VUC 3101 / 3111 TN
+- KP-KIT-0215 | Chef’s Choice | 0316G31 | Chef’s Choice 0316G31 2-Stage Electric Knife Sharpener
+- KP-KIT-0216 | Chef’s Choice | 0120G30 | Chef’s Choice 0120G30 3-Stage Electric Knife Sharpener
+- KP-KIT-0227 | Cornell | HHC30S | Cornell Heated Hospital Cart HHC30S Food Service 30-Tray Capacity, Adjustable Temperature
+- KP-KIT-0229 | Crem | EX2-1GR | Crem EX2-1GR EX2 Mini 1GR Commercial Espresso Coffee Machine., 6 Litres, 2800W
+- KP-KIT-0230 | Crem | EX2 2GR | Crem EX2 commercial Coffee Machines, 11.5 Litres
+- KP-KIT-0231 | Crem | EX3 2GR | Crem EX3 commercial Coffee Machines
+- KP-KIT-0245 | DIHR | RX101E+DR24 | DIHR RX101E RX-101E Conveyor Rack Dishwasher with Dryer DR24, 66 (Rack/hr), 4.5KW
+- KP-KIT-0246 | DIHR | RX-164E+DR24 | DIHR RX-164E commercial Conveyor Dishwasher, 150 (Rack/hr)
+- KP-KIT-0252 | DLAB Scientific | RE 100 PRO | DLAB Scientific RE 100 Dlab Rotary Evaporator RE100Pro Set with Vaccum Pump
+- KP-KIT-0235 | Delonghi | DL EC685 | Delonghi EC685 Dedica style Espresso coffee Machine, 1.1LITER, 1300W
+- KP-KIT-0236 | Delonghi | DL EC9555 | Delonghi EC9555 LA Specialista Opera Manual Espresso coffee Machine, 2LITER, 1550W
+- KP-KIT-0237 | Delonghi | DL EC9455 | Delonghi EC9455 LA Specialista Touch Manual Espresso coffee Machine, 2 Liters, 1550W
+- KP-KIT-0238 | Delonghi | DL EPAM960.75.GLM | Delonghi EPAM960.75.GLM Maestosa Fully Automatic Coffee Machine, 3300W
+- KP-KIT-0239 | Delonghi | EC 9255 | Delonghi Magnifica La Specialista ArteEvo Espresso Coffee Machine for Small Café EC 9255
+- KP-KIT-0240 | Delonghi | ECAM220.60.B | Delonghi ECAM220.60.B Magnifica Start Fully Automatic Coffee machine, 1.8LITER, 1250W
+- KP-KIT-0241 | Delonghi | DL EXAM440.55.B | Delonghi EXAM440.55.B Rivelia Fully Automatic Coffee Machine, 1.4LITER
+- KP-KIT-0247 | Delonghi | DL ECAM380.95.TB | Delonghi ECAM380.95.TB commercial Coffee Machines
+- KP-KIT-0276 | Delonghi | DL ECAM450.65.S | Delonghi ECAM450.65.S Eletta Explore Fully Automatic Coffee Machine, 1.8LITER, 1250W
+- KP-REF-0157 | Dometic | ALPHA-A40S | Dometic A40S Hipro Alpha Hotel Minibar 40 Liter Absorption Silent, 33 Liters, 60–70 W
+- KP-KIT-0255 | EKA | twy123 | EKA twy123 423NUP Electric Convection Oven with Indirect Steam, 4 Trays
+- KP-KIT-0256 | EKA | EKF 364 N T UD | EKA EKF 364 N T UD Electric Combi Oven with Touch, 3 Trays
+- KP-KIT-0257 | EKA | MODEL- EKF 364 N UD | EKA EKF 364 N UD Electric Convection Oven with Direct Steam
+- KP-KIT-0258 | EKA | EKF 423 N | EKA EKF 423 N Electric Convection Oven with Manual Control
+- KP-KIT-0259 | EKA | EKF 423 N T UD | EKA EKF 423 N T UD Electric Convection Oven with Touch, 4 Trays
+- KP-KIT-0260 | EKA | MODEL- EKF 423 N | EKA EKF 423 N UD Electric Convection Oven with Direct Steam, 4 Trays
+- KP-HTL-0046 | Easton | ES9083 | Easton ES9083 Bluetooth Docking Station, 10 W
+- KP-HTL-0047 | Easton | ES9087 | Easton ES9087 Bluetooth Docking Station, 2 × AAA batteries for clock memory backup
+- KP-HTL-0048 | Easton | ES5512 | Easton ES5512 Commercial Folding Hair Dryer 1875W for Hotel Bathroom
+- KP-HTL-0049 | Easton | ES5527 | Easton ES5527 Commercial Hair Dryer Wall Mounted 1600W for Hotel
+- KP-HTL-0050 | Easton | ES1026-BT | Easton ES1026-BT Dark Brown Beech Wood Kettle Tray Set ES1026.BT, 0.6 liter, 800W
+- KP-HTL-0051 | Easton | ES4416 | Easton ES4416 Digital Weighing Scale Max 200Kg, Up to 200 kg / 440 lb / 31.4 st, 4 × AAA batteries
+- KP-HTL-0052 | Easton | ES1012 | Easton ES1012 Electric Kettle, 1.0 liter, 220–240 V / 50–60 Hz
+- KP-HTL-0053 | Easton | None | Easton ES1040 Electronic Hotel Safe Box
+- KP-HTL-0054 | Easton | ES2205 | Easton ES2205 Ironing Board
+- KP-HTL-0055 | Easton | ES8065 | Easton ES8065 Pedal Bin, 5 Liters
+- KP-HTL-0056 | Easton | ES7235 | Easton ES7235 Square Tissue Box
+- KP-HTL-0057 | Easton | ES2014 | Easton ES2014 Steam Iron, 2 Meters
+- KP-HTL-0058 | Easton | ES5406 | Easton ES5406 Umbrella Rack
+- KP-HTL-0059 | Easton | ES9003 | Easton ES9003 Wooden Alarm Clock, 1 × AA battery (not included)
+- KP-REF-0159 | Easton | ES7540 | Easton ES7540 Absorption Minibar 40 Liter Silent Hotel Minibar
+- KP-REF-0160 | Easton | ES7535 | Easton ES7535 Compressor Minibar 40 Liter Low-Noise Hotel Mini Fridge
+- KP-KIT-0274 | Elektra | Eklipto E2 | Elektra E2 Eklipto 2 Group Espresso Coffee Machine with Digital, 11L, 3150 W - 3850 W
+- KP-KIT-0275 | Elektra | Eklipto E1 | Elektra E1 Eklipto 1-Group Traditional Espresso Coffee Machine for Commercial, 5.5L, 1850W
+- KP-KIT-0279 | Eureka | ATOM W 65 | Eureka W 65 Atom Commercial Coffee Grinder Flat burr grinder ATOM, 1.2KG, 280W
+- KP-KIT-0280 | Eureka | Firenze 75 | Eureka 75 Firenze On Demand Espresso Coffee Grinder with mm, 3.2 - 3.6 g/s
+- KP-KIT-0281 | Eureka | MOTION 65 | Eureka MOTION 65 Berkel by On-Demand Coffee Grinder, 1.2KG, 320W
+- KP-KIT-0282 | Eureka | MOTION 75 | Eureka MOTION 75 Berkel by On-Demand Coffee Grinder, 350W, 1370 Rpms
+- KP-KIT-0284 | Excalibur | REDE10TP | Excalibur REDE10TP 10 Tray Performance Digital Dehydrator, in Stainless Steel
+- KP-KIT-0285 | Excalibur | REDE10TS | Excalibur REDE10TS 10 Tray Select Digital Dehydrator, in Stainless Steel
+- KP-KIT-0286 | Excalibur | 44002200 | Excalibur 44002200 4-Tray Food Dehydrator, Approximately 220 Watts
+- KP-KIT-0287 | Excalibur | REDE6TP | Excalibur REDE6TP 6 Tray Performance Digital Dehydrator, in Stainless Steel, Approx. 600 Watts
+- KP-KIT-0288 | Excalibur | None | Excalibur SS 6-Tray Dehydrator Select with 1 year Warranty, 600W
+- KP-KIT-0289 | Ezycook | EPOSSD | Ezycook EPOSSD 16" Single Stone Deck Electric Pizza Oven, 2.0KW
+- KP-KIT-0290 | Ezycook | PO-408 | Ezycook PO-408 Electric Pizza Oven Double Deck Stone Baking Surface
+- KP-KIT-0291 | Fiamma | CARAVEL-1 | Fiamma CARAVEL-1 1 Group Commercial Espresso Coffee Machine, 5 Litres, 1.95KW
+- KP-KIT-0292 | Fiamma | CARAVEL-2 | Fiamma CARAVEL-2 Caravel 2 Commercial Espresso Coffee Machine, 11 Litres, 3.7KW
+- KP-KIT-0293 | Fiorenzato | F64EVOPRO | Fiorenzato F64EVOPRO F64 Evo Pro On Demand Coffee Grinder, 1500G, 450W
+- KP-KIT-0294 | Fiorenzato | F64EVOSENSE | Fiorenzato F64EVOSENSE F64 Evo Sense Coffee Grinder, 450W
+- KP-KIT-0295 | Flavour Blaster | FBAP001 | Flavour Blaster FBAP001 Cocktail Aromas Accessories
+- KP-KIT-0296 | Flavour Blaster | CA001-2 | Flavour Blaster CA001-2 Cocktail Aromas for Smoke Bubble Machine 2 Each
+- KP-KIT-0297 | Flavour Blaster | FBCK003 | Flavour Blaster FBCK003 Cocktail Kit PRO 2.5
+- KP-KIT-0298 | Flavour Blaster | FBCK004 | Flavour Blaster FBCK004 Cocktail Kit PRO 2.5
+- KP-KIT-0466 | Flavour Blaster | M57MT001-2 | Flavour Blaster M57MT001-2 Mag 57 Magnetic Tank for Smoke Bubble Machine
+- KP-KIT-0467 | Flavour Blaster | M57MT001 | Flavour Blaster M57MT001 Mag 57 Magnetic Tank x1 for Smoke Bubble
+- KP-KIT-0540 | Flavour Blaster | MBN001 | Flavour Blaster MBN001 Multi Bubble Nozzle for Pro Smoke Gun
+- KP-STG-0006 | Frontier | FLBNROL90 | Frontier FLBNROL90 commercial Waste & Recycling Systems, 90 Liters
+- KP-KIT-0307 | Gemilai | CRM3145 | Gemilai CRM3145 CRM 3145 Single Group Commercial Espresso Machine, 2.5L, 2650 Watts
+- KP-KIT-0324 | Hatco | TQ10 | Hatco TQ10 TQ-10 Toast-Qwik Commercial Conveyor Toaster, Up to approx. 300 slices per hour
+- KP-KIT-0333 | Hey Cafe | None | Hey Cafe commercial Grinders, 1.5KG
+- KP-KIT-0336 | Hobart | 4812 | Hobart 4812 Commercial Meat Mincer, 1/8" Plate, 1/2 HP, Stainless Steel
+- KP-KIT-0337 | Hobart | C800d | Hobart C800d Rack Conveyor Dishwasher, 200 (Rack/hr), 380 / 50 - 60 / 3N
+- KP-REF-0226 | Hoshizaki | RTDW137MS4-33 | Hoshizaki RTDW137MS4-33 Undercounter Refrigerator, 350L
+- KP-REF-0227 | Hoshizaki | RTDW187MS4-333 | Hoshizaki RTDW187MS4-333 Undercounter Refrigerator, 461L
+- KP-KIT-0361 | JTC | 767A | JTC 767A commercial Commercial Blenders, 1.5L
+- KP-KIT-0364 | JTC | TM788A | JTC TM788A commercial Commercial Blenders, 2000ML
+- KP-HTL-0006 | JVD | 301102 | JVD 301102 Courtesy Tissue Box
+- KP-HTL-0008 | JVD | JVD-903204-ATL | JVD JVD-903204-ATL Dock Station Anti Theft Device with Adjustable Lasso
+- KP-HTL-0060 | JVD | 8662153-BRZ-VDE | JVD 8662153-BRZ-VDE Glitze 1.0L Double-Wall Electric Kettle 1360W Bronze finish
+- KP-HTL-0082 | JVD | JVDRRI | JVD Brugges Rectangle Recycle Inner Bin Light Grey with Green Recycle Logo JVDRRI
+- KP-HTL-0083 | JVD | JVDBRR | JVD JVDBRR Brugges Rectangle Recycle Metal Bin 14L Black BRR
+- KP-HTL-0084 | JVD | JVDRBI | JVD JVDRBI Brugges Recycle Bin Inner Liner Dark Grey RBI
+- KP-HTL-0087 | JVD | JVDCLM | JVD JVDCLM Celestial Lighted Mirror 200mm with 3X Magnification CLM
+- KP-HTL-0093 | JVD | JVDCHD | JVD JVDCHD Comfy Humidifier and Dehumidifier 3.5L Black CHD, 70W
+- KP-HTL-0096 | JVD | 301103 | JVD 301103 Courtesy Drip Bowl
+- KP-HTL-0112 | JVD | JVDEWAS | JVD Eton White Anti-Slip PVC Bath Mat 700 x 400mm JVDEWAS
+- KP-HTL-0117 | JVD | JVDPSDRS | JVD JVDPSDRS Fortress Plus Swing Door Room Safe for 15 Inch Laptop
+- KP-HTL-0126 | JVD | JVDHBC | JVD JVDHBC Housekeeping Buddy Cart with Telescopic Handle HBC
+- KP-HTL-0138 | JVD | JVDKRB | JVD JVDKRB Kanda Recycle Bin Inner Liner Dark Grey KRB
+- KP-HTL-0139 | JVD | JVDKRBG | JVD JVDKRBG Kanda Recycle Bin Inner Liner Light Grey KRBG
+- KP-HTL-0140 | JVD | JVDKRR | JVD JVDKRR Kanda Round Recycle Metal Bin 10L Black KRR
+- KP-HTL-0149 | JVD | JVDLRD | JVD JVDLRD Lincoln Round Double Layer Metal Dustbin 10L Matt
+- KP-HTL-0150 | JVD | JVDLPB | JVD JVDLPB Lotus Pedal Bin 3L Matt Black LPB
+- KP-HTL-0151 | JVD | JVDLPBS | JVD JVDLPBS Lotus Pedal Bin 3L Stainless Steel Matt Chrome
+- KP-HTL-0152 | JVD | JVDLPB | JVD JVDLPB Lotus Pedal Bin 5L Matt Black LPB
+- KP-HTL-0153 | JVD | JVDLPBS | JVD JVDLPBS Lotus Pedal Bin 5L Stainless Steel Matt Chrome
+- KP-HTL-0154 | JVD | 8662167-NB-VDE | JVD 8662167-NB-VDE Lume Kettle Double-wall, 0.8L
+- KP-HTL-0175 | JVD | JVDPSL | JVD JVDPSL Prolog Safe Logger Unit with PC Data Cable
+- KP-HTL-0205 | JVD | JVDYKD | JVD JVDYKD York Rectangle Double-Layer Metal Dustbin 7.6L Matt Black
+- KP-HTL-0211 | JVD | 8882234 | JVD 8882234 Kettle Descaler Sachets Per box of 50 sachets
+- KP-HTL-0222 | JVD | JVD-8661779-VDE | JVD Misty Garment Steamer Foldable JVD-8661779-VDE
+- KP-HTL-0226 | JVD | JVD-8661697 | JVD JVD-8661697 Palette Amenity Tray with 5 Compartments Black -8661697
+- KP-HTL-0227 | JVD | JVD-8662268-VDE | JVD JVD-8662268-VDE Pixie Corseto Beverage Capsule Coffee Machine Black -8662268-VDE
+- KP-HTL-0246 | JVD | JVD-899960 | JVD JVD-899960 Zen Line Tissue Box Tissue Dispenser
+- KP-REF-0266 | JVD | JVDTAG | JVD JVDTAG TA PRO25 3 Ply Glass Door Minibar 25L
+- KP-STG-0017 | JVD | 8882236 | JVD 8882236 Peerless Iron Cleaner 150g Bottle for Steam Irons
+- KP-FAB-0030 | Kitchen Pulse | CGCW2C | Kitchen Pulse CGCW2C Commercial Garbage Counter with 2 Chutes 3 Side
+- KP-FAB-0031 | Kitchen Pulse | CSSDIS | Kitchen Pulse CSSDIS Commercial Stainless Steel Drop-In Sink 500 × 432
+- KP-FAB-0064 | Kitchen Pulse | H2TSST | Kitchen Pulse H2TSST commercial Trolleys
+- KP-FAB-0078 | Kitchen Pulse | MGBSS | Kitchen Pulse MGBSS Mobile Garbage Bin Stainless Steel
+- KP-FAB-0083 | Kitchen Pulse | PTC2US1OS | Kitchen Pulse PTC2US1OS Pickup Table Commercial with 2 Under Shelves & Single Overhead Shelf (1200 × 600 × 850 mm)
+- KP-FAB-0088 | Kitchen Pulse | PRSSC4 | Kitchen Pulse PRSSC4 Pot Rack Stainless Steel Commercial
+- KP-FAB-0107 | Kitchen Pulse | SNK181834 | Kitchen Pulse SNK181834 SS Sink 18 x 18 x 34 +
+- KP-FAB-0110 | Kitchen Pulse | SSWT4x1.6F | Kitchen Pulse SS Working Table 4 x 1.6 Feet with 2 Undershelves SSWT4x1.6F
+- KP-FAB-0114 | Kitchen Pulse | SRSSC5 | Kitchen Pulse SRSSC5 Storage Rack Stainless Steel Commercial
+- KP-FAB-0121 | Kitchen Pulse | TSUC12 | Kitchen Pulse TSUC12 Two Sink Unit Commercial
+- KP-FAB-0128 | Kitchen Pulse | WMSSSC | Kitchen Pulse WMSSSC Wall Mounted Shelf Stainless Steel Commercial (1200 × 300 mm)
+- KP-FUR-0001 | Kitchen Pulse | EPHT02 | Kitchen Pulse EPHT02 Electric Patio Heater 3000W, 220V Standing Heater for Outdoor Dining
+- KP-FUR-0003 | Kitchen Pulse | GMPT03 | Kitchen Pulse GMPT03 Gas Mushroom Patio Heater 2210 mm tall
+- KP-FUR-0004 | Kitchen Pulse | GPPH22 | Kitchen Pulse GPPH22 commercial Outdoor & Terrace Furniture
+- KP-HTL-0001 | Kitchen Pulse | HSTACBHST | Kitchen Pulse HSTACBHST Brown Housekeeping Service Trolley
+- KP-HTL-0043 | Kitchen Pulse | HSHSDBMW | Kitchen Pulse HSHSDBMW Double Bucket Mop Wringer Trolley 46 Litre with Heavy Duty Frame for Commercial Cleaning
+- KP-HTL-0044 | Kitchen Pulse | HSTCDHL | Kitchen Pulse HSTCDHL Housekeeping Linen Trolley with Blue Bag
+- KP-HTL-0045 | Kitchen Pulse | V8 | Kitchen Pulse V8 Dyson Cord-Free Stick Vacuum Cleaner with Digital Motor, 0.54L, 115AW
+- KP-HTL-0061 | Kitchen Pulse | HSTCHCC | Kitchen Pulse HSTCHCC Hotel Chair Cart with Carpeted Support and Two
+- KP-HTL-0062 | Kitchen Pulse | HSTCHLT | Kitchen Pulse HSTCHLT Hotel Liquor Trolley with Three Tier Shelves and Gold Finish for Bar Service
+- KP-HTL-0063 | Kitchen Pulse | HSTCHLCP | Kitchen Pulse HSTCHLCP Hotel Luggage Cart 4 Wheels Platform Type with Gold Finish and Red Carpet Base
+- KP-HTL-0065 | Kitchen Pulse | HSTCHNSM | Kitchen Pulse HSTCHNSM Hotel Newspaper Stand with Multiple Rods and Storage
+- KP-HTL-0066 | Kitchen Pulse | HSTCHSC3 | Kitchen Pulse HSTCHSC3 commercial F&B Service Trolleys & Room Service, 120KG
+- KP-HTL-0212 | Kitchen Pulse | 1600-2 | Kitchen Pulse 1600-2 Kitchen Apron Durable & Stylish Kitchen Apron
+- KP-HTL-0214 | Kitchen Pulse | 1600-4 | Kitchen Pulse 1600-4 Kitchen Apron Comfortable & Durable Cooking Apron
+- KP-HTL-0217 | Kitchen Pulse | HSTCLSHTC | Kitchen Pulse HSTCLSHTC L Shape Hotel Luggage Cart with Gold Finish
+- KP-HTL-0220 | Kitchen Pulse | HSTACMHL | Kitchen Pulse HSTACMHL Maharaja Hotel Luggage Cart with Gold Finish and Red Carpet Platform
+- KP-HTL-0221 | Kitchen Pulse | HSTACSSHK | Kitchen Pulse HSTACSSHK Mild Steel Housekeeping Cart & Wringer Trolley, 50L
+- KP-HTL-0223 | Kitchen Pulse | None | Kitchen Pulse Modern Conference Podium Lectern with Stainless Steel Frame
+- KP-HTL-0224 | Kitchen Pulse | WD-5B | Kitchen Pulse WD-5B Upright Scrubber Drier Mopper Machine
+- KP-HTL-0228 | Kitchen Pulse | HSTACPHT | Kitchen Pulse HSTACPHT Plastic Housekeeping Trolley, 50KG
+- KP-HTL-0230 | Kitchen Pulse | HSOPQMS | Kitchen Pulse HSOPQMS Queue Manager Set with Rope Gold Finish Set
+- KP-HTL-0232 | Kitchen Pulse | HSTACRLT | Kitchen Pulse HSTACRLT Round Linen Trolley with Fabric Bag and Castor, 80–120 kg
+- KP-HTL-0234 | Kitchen Pulse | HSHSSBWT | Kitchen Pulse HSHSSBWT Single Bucket Wringer Trolley 20 Liter with Wet, 20 Litres
+- KP-HTL-0235 | Kitchen Pulse | HSTCSSCR | Kitchen Pulse HSTCSSCR Stainless Steel Clothing Rack with Bottom Storage Platform
+- KP-HTL-0236 | Kitchen Pulse | HSTACSSRLT | Kitchen Pulse HSTACSSRLT Stainless Steel Rectangular Linen Trolley with Canvas Bag, Approx. 250–300 Litres
+- KP-HTL-0237 | Kitchen Pulse | HSTCSSRSC | Kitchen Pulse HSTCSSRSC Stainless Steel Room Service Cart with Hot Case
+- KP-HTL-0238 | Kitchen Pulse | A001 | Kitchen Pulse A001 commercial Uniform & Aprons
+- KP-HTL-0239 | Kitchen Pulse | C001 | Kitchen Pulse C001 UKIYO Utility Apron with Multiple Pockets
+- KP-KIT-0001 | Kitchen Pulse | HPGMCK | Kitchen Pulse HPGMCK 1 HP Gravy Machine, 1HP
+- KP-KIT-0002 | Kitchen Pulse | LTWGM10 | Kitchen Pulse LTWGM10 10 Litre Tilting Wet Grinder Machine, 1OL, 1HP
+- KP-KIT-0005 | Kitchen Pulse | CW-1000ML | Kitchen Pulse CW-1000ML 1000 ML Professional Cream Whipper
+- KP-KIT-0006 | Kitchen Pulse | None | Kitchen Pulse 100Ltr Induction Tilting Bratt Pan 12KW, 100 Ltrs
+- KP-KIT-0007 | Kitchen Pulse | TWGM15 | Kitchen Pulse TWGM15 15 Litre Tilting Wet Grinder Machine, 15L, 1.5HP
+- KP-KIT-0008 | Kitchen Pulse | None | Kitchen Pulse 150 commercial Bratt Pans, 150 Ltrs
+- KP-KIT-0010 | Kitchen Pulse | EKST18 | Kitchen Pulse EKST18 18 Inch Electric Kadai Stand Type 12 Litre, 6000 Watts
+- KP-KIT-0011 | Kitchen Pulse | 18EKT | Kitchen Pulse 18EKT 18 Inch Electric Kadai Table Top 12 Litre, 6000 Watts
+- KP-KIT-0012 | Kitchen Pulse | HPGMCK2 | Kitchen Pulse HPGMCK2 2 HP Gravy Machine, 2HP
+- KP-KIT-0013 | Kitchen Pulse | GMHT2HP | Kitchen Pulse GMHT2HP 2 HP Gravy Machine Hammer Type
+- KP-KIT-0014 | Kitchen Pulse | SSPMC2 | Kitchen Pulse SSPMC2 2 HP Commercial 2-in-1 Stainless Steel Pulverizer Machine, 2HP
+- KP-KIT-0015 | Kitchen Pulse | 20EKST | Kitchen Pulse 20EKST 20 Inch Electric Kadai Stand Type 15 Litre, 6000 Watts
+- KP-KIT-0016 | Kitchen Pulse | 20KTT | Kitchen Pulse 20KTT 20 Inch Electric Kadai Table Top 15 Litre, 6000 Watts
+- KP-KIT-0017 | Kitchen Pulse | TWGM20 | Kitchen Pulse TWGM20 20 Litre Tilting Wet Grinder Machine, 20L, 2HP
+- KP-KIT-0018 | Kitchen Pulse | None | Kitchen Pulse 200L commercial Bratt Pans, 200 Ltrs
+- KP-KIT-0019 | Kitchen Pulse | 22EKST | Kitchen Pulse 22EKST 22 Inch Electric Kadai Stand Type 20 Litre, 6000 Watts
+- KP-KIT-0020 | Kitchen Pulse | RIC01 | Kitchen Pulse RIC01 2200W Round Induction Cooker
+- KP-KIT-0021 | Kitchen Pulse | 26EKST | Kitchen Pulse 26EKST 26 Inch Electric Kadai Stand Type 30 Litre, 6000 Watts
+- KP-KIT-0022 | Kitchen Pulse | HPGM3HP | Kitchen Pulse HPGM3HP 3 HP Gravy Machine
+- KP-KIT-0023 | Kitchen Pulse | HPHTGM3 | Kitchen Pulse HPHTGM3 3 HP Hammer Type Gravy Machine, 3HP
+- KP-KIT-0024 | Kitchen Pulse | SSPMCK3 | Kitchen Pulse SSPMCK3 3 HP Stainless Steel Body 2 in 1, 18 to 20 kg, 3HP
+- KP-KIT-0030 | Kitchen Pulse | 5HPGMC | Kitchen Pulse 5HPGMC 5 HP Gravy Machine
+- KP-KIT-0032 | Kitchen Pulse | HPGMCK7 | Kitchen Pulse HPGMCK7 7 HP Gravy Machine, 7HP
+- KP-KIT-0033 | Kitchen Pulse | TWGMC7 | Kitchen Pulse TWGMC7 7 Litre Tilting Wet Grinder Machine, 7L, 0.5HP
+- KP-KIT-0040 | Kitchen Pulse | FD-10B | Kitchen Pulse FD-10B AJ 10 Tray Food Dehydrator, 10 Trays, 400 Watts
+- KP-KIT-0133 | Kitchen Pulse | BDS6307 | Kitchen Pulse BDS6307 Bakery & Dessert Ambient Display Cabinet 560 x 360 x 330 mm Stainless Steel-Black & Acrylic
+- KP-KIT-0189 | Kitchen Pulse | None | Kitchen Pulse 350 Automatic Can Sealing Machine Pcs/hr Electric Tin Capping, 350 Pcs/hr, 220–700 W
+- KP-KIT-0217 | Kitchen Pulse | CGD521 | Kitchen Pulse CGD521 Chocolate Guitar Cutting Device Single Side with 2
+- KP-KIT-0218 | Kitchen Pulse | 15 NEO | Kitchen Pulse 15 NEO Chocolate Tempering Machine Model 25-30 kg, 80-100 kg with Vibrating Tray, 25-30 kg
+- KP-KIT-0219 | Kitchen Pulse | 30D | Kitchen Pulse 30D Chocolate Tempering Machine with Vibrating Tray 80-100 kg, 80-100 kg with Vibrating Tray
+- KP-KIT-0220 | Kitchen Pulse | Saturno MB-60 2 Groups | Kitchen Pulse MB-60 Cime Saturno Triple Boiler Commercial Espresso Machine, 2 Groups
+- KP-KIT-0221 | Kitchen Pulse | BCA-001 | Kitchen Pulse BCA-001 Cocktail Aromas for Smoke Bubble Machine
+- KP-KIT-0224 | Kitchen Pulse | PCIW09 | Kitchen Pulse PCIW09 Commercial Induction Wok 5000W
+- KP-KIT-0225 | Kitchen Pulse | 811 | Kitchen Pulse 811 Commercial Single Contact Grill Model Ribbed Plates
+- KP-KIT-0234 | Kitchen Pulse | 5F2SLX10 | Kitchen Pulse 5F2SLX10 Deck-Mount Single-Hole Faucet with 10" Swing Nozzle 18"
+- KP-KIT-0253 | Kitchen Pulse | SSDIIOPT | Kitchen Pulse SSDIIOPT Drop-In Induction Operated Table with Control Panel 60, 3.5KW
+- KP-KIT-0264 | Kitchen Pulse | CCE-520 | Kitchen Pulse CCE-520 Electric Candy Floss Commercial Cotton Candy Machine Stainless, 1.3KW
+- KP-KIT-0265 | Kitchen Pulse | EPMECO | Kitchen Pulse EPMECO commercial Pasta, Noodle & Dumpling machines
+- KP-KIT-0266 | Kitchen Pulse | EPB4C | Kitchen Pulse EPB4C commercial Pasta, Noodle & Dumpling machines
+- KP-KIT-0277 | Kitchen Pulse | E1214-WHITE | Kitchen Pulse E1214-WHITE commercial Coffee Machines, 10L
+- KP-KIT-0278 | Kitchen Pulse | ION 64 | Kitchen Pulse ION 64 Espressa mm Commercial Flat Burr Grinder
+- KP-KIT-0283 | Kitchen Pulse | PrintPen | Kitchen Pulse PrintPen Evebot
+- KP-KIT-0300 | Kitchen Pulse | RHLWB | Kitchen Pulse RHLWB Black Retractable Food Heat Lamp Warmer ( ), 250 Watts
+- KP-KIT-0308 | Kitchen Pulse | ELTGDR/89 | Kitchen Pulse ELTGDR/89 commercial Grinders & Mixers
+- KP-KIT-0326 | Kitchen Pulse | BSFJB 16.5x6.8 | Kitchen Pulse BSFJB 16.5x6.8 Heavy Duty Commercial Bread Slicer for Jumbo Bread, 1HP
+- KP-KIT-0360 | Kitchen Pulse | JM-1C | Kitchen Pulse JM-1C Commercial Jam Making Machine, 450W
+- KP-KIT-0366 | Kitchen Pulse | MW001-2510 | Kitchen Pulse MW001-2510 Karma Global Microwave Oven MW001 Stainless Steel, Touch, 25L, 1000W
+- KP-KIT-0368 | Kitchen Pulse | CRCKYN20 | Kitchen Pulse CRCKYN20 Kayser Cream Charger(N2O) Stainless Steel Pack of 50
+- KP-KIT-0369 | Kitchen Pulse | BAR-001 | Kitchen Pulse BAR-001 Alcohol Refractometer
+- KP-KIT-0370 | Kitchen Pulse | BSCM-001 | Kitchen Pulse BSCM-001 Spinkraft Centrifuge Machine, 4 × 750 ml
+- KP-KIT-0380 | Kitchen Pulse | 811E | Kitchen Pulse 811E Basics Jumbo Contact Grill Ribbed Plates 2.2kW, 2200
+- KP-KIT-0386 | Kitchen Pulse | None | Kitchen Pulse 1750W Basics Commercial 4 Square Waffle Maker, 4 Square Waffles Per Batches, 220V / 1750W
+- KP-KIT-0394 | Kitchen Pulse | PB-818B | Kitchen Pulse PB-818B Basics Electric Half Grooved Griddle Plate 818B, 3kW
+- KP-KIT-0395 | Kitchen Pulse | PSPBJ | Kitchen Pulse PSPBJ Basics Extra Jar for Sound Proof Bar Blender
+- KP-KIT-0407 | Kitchen Pulse | PB-SPBB1800W | Kitchen Pulse SPBB1800W Basics Sound Proof Bar Blender, 2000ML
+- KP-KIT-0411 | Kitchen Pulse | BL681 | Kitchen Pulse BL681 Black Chocolate Fountain 3 Tier 55 cm Height, 3 Tiers, 180 W Electrics
+- KP-KIT-0412 | Kitchen Pulse | CH534 | Kitchen Pulse CH534 Chocolate Fountain 5 Tier 60 cm Height, 5 Tiers, 230 W Electrics
+- KP-KIT-0413 | Kitchen Pulse | CH815 | Kitchen Pulse CH815 Chocolate Melting Machine 1 Kg, 1KG, 40 W Electrics
+- KP-KIT-0414 | Kitchen Pulse | CH214 | Kitchen Pulse CH214 Chocolate Melting Machine 2 Kg, 2KG, 80 W Electrics
+- KP-KIT-0415 | Kitchen Pulse | CH183 | Kitchen Pulse Chocolate Stove 2 Pan 205 x 400 x 225 mm CH183
+- KP-KIT-0416 | Kitchen Pulse | CH690 | Kitchen Pulse Chocolate Stove 3 Pan 205 x 560 x 225 mm CH690
+- KP-KIT-0417 | Kitchen Pulse | MT 60 | Kitchen Pulse MT 60 Commercial Noodle Machine Roll 89 x 220, 1.5KW
+- KP-KIT-0418 | Kitchen Pulse | MOD - CI - 353528 | Kitchen Pulse CI - 353528 Concave Wok Induction 3500W-MOD-CI3500W, 3500 W
+- KP-KIT-0420 | Kitchen Pulse | DI527 | Kitchen Pulse Digital Chocolate Melting Machine 350 x 435 x 170 mm DI527
+- KP-KIT-0421 | Kitchen Pulse | CIC04 | Kitchen Pulse CIC04 Drop-In Induction Cooker 3500W
+- KP-KIT-0422 | Kitchen Pulse | EC317 | Kitchen Pulse EC317 Eco Chocolate Fountain 38 cm Height, 3 Tiers, 170 W Electrics
+- KP-KIT-0423 | Kitchen Pulse | EC429 | Kitchen Pulse EC429 Eco Chocolate Fountain 4 Tier 45 cm Height, 4 Tiers, 180 W Electrics
+- KP-KIT-0424 | Kitchen Pulse | 450S | Kitchen Pulse 450S Electric Lift Salamander, 2.8KW
+- KP-KIT-0425 | Kitchen Pulse | 600S | Kitchen Pulse 600S Electric Lift Salamander, 4KW
+- KP-KIT-0426 | Kitchen Pulse | EBO-11 | Kitchen Pulse EBO-11 Electric Pizza Oven Single Deck 1 Tray, 3.2KW
+- KP-KIT-0427 | Kitchen Pulse | EPO-11 | Kitchen Pulse EPO-11 Electric Pizza Oven Single Deck 1 Tray- Stone, 3.2KW
+- KP-KIT-0428 | Kitchen Pulse | EPO6 | Kitchen Pulse EPO6 Electric Proofer 6 Tray, 6 Trays, 1.9KW
+- KP-KIT-0429 | Kitchen Pulse | 935 | Kitchen Pulse 935 Electric Salamander, 2.2KW
+- KP-KIT-0430 | Kitchen Pulse | 936 | Kitchen Pulse 936 Electric Salamander, 2.2KW
+- KP-KIT-0431 | Kitchen Pulse | 938 | Kitchen Pulse 938 Electric Salamander, 2.2KW
+- KP-KIT-0432 | Kitchen Pulse | ES937 | Kitchen Pulse ES937 Electric Salamander 937, 4KW
+- KP-KIT-0433 | Kitchen Pulse | MOD - CI5000F | Kitchen Pulse CI5000F Flat Surface Induction Cooktop 5000W-MOD, 5000 W
+- KP-KIT-0435 | Kitchen Pulse | HO586 | Kitchen Pulse HO586 Hot Chocolate and Cheese Warmer 2 Ltrs, 300 W Electrics
+- KP-KIT-0436 | Kitchen Pulse | SA362 | Kitchen Pulse SA362 Sauce Warmer Double 650 ml x 2, 650 ml x 2, Double, 320 W Electrics
+- KP-KIT-0437 | Kitchen Pulse | SA947 | Kitchen Pulse SA947 Sauce Warmer Triple 650 ml x 3, Triple, 650 ml x 3, 480 W Electrics
+- KP-KIT-0438 | Kitchen Pulse | MD-CSM01 | Kitchen Pulse CSM01 Semi Automatic Can Sealing Machine 335×220×475mm MD, 200W
+- KP-KIT-0439 | Kitchen Pulse | SNM-01 | Kitchen Pulse SNM-01 Small Electric Noodle Machine 200 mm Roller Width
+- KP-KIT-0440 | Kitchen Pulse | SS268 | Kitchen Pulse SS268 SS Chocolate Fountain 4 Tier 60 cm Height, 4 Tiers, 265 W Electrics
+- KP-KIT-0441 | Kitchen Pulse | SS749 | Kitchen Pulse SS749 SS Chocolate Fountain 5 Tier 80 cm Height, 5 Tiers, 310 W Electrics
+- KP-KIT-0442 | Kitchen Pulse | SSFDAW800 | Kitchen Pulse SSFDAW800 SS Fries Dump & Warmer 800W Stainless Steel
+- KP-KIT-0443 | Kitchen Pulse | SRMM | Kitchen Pulse SRMM Square Nigiri Sushi Rice Roll Machine
+- KP-KIT-0444 | Kitchen Pulse | SSCOMECO | Kitchen Pulse SSCOMECO Thin Flat Surface ECO Induction Stove 3500W-MOD, 3500 W
+- KP-KIT-0445 | Kitchen Pulse | None | Kitchen Pulse UHWSB-001 Ultrasonic Homogenizer with Sound Box, 600ML, 600W
+- KP-KIT-0468 | Kitchen Pulse | BMT-001 | Kitchen Pulse BMT-001 Magnetic Tank for Smoke Bubble Machine
+- KP-KIT-0469 | Kitchen Pulse | MCFSM | Kitchen Pulse MCFSM Manual Cup Foil Sealing Machine 350 cups/hr
+- KP-KIT-0470 | Kitchen Pulse | RCS 700 | Kitchen Pulse RCS 700 Manual Round Cup Sealer with Plastic Film 220V,, 200W
+- KP-KIT-0471 | Kitchen Pulse | IC-09 | Kitchen Pulse IC-09 Manual Stainless Steel Ice Crusher
+- KP-KIT-0472 | Kitchen Pulse | PTOSLC-00 | Kitchen Pulse PTOSLC-00 Manual Stainless Steel Spiral Potato Cutter
+- KP-KIT-0481 | Kitchen Pulse | MHPJ001 | Kitchen Pulse MHPJ001 Metal Hand Press Juicer Heavy-Duty Manual Citrus & Fruit Juicer
+- KP-KIT-0541 | Kitchen Pulse | E1 | Kitchen Pulse E1 commercial Coffee Machines, 90 Cups/Hour
+- KP-KIT-0542 | Kitchen Pulse | NWCSS | Kitchen Pulse NWCSS Nachos Warmer Commercial Stainless Steel (405 × 395 × 555 mm)
+- KP-KIT-0543 | Kitchen Pulse | NE431 | Kitchen Pulse NE431 Neapolitan Wood & Gas Fired Dome Style Pizza Oven with Trolley
+- KP-KIT-0584 | Kitchen Pulse | 5PR8D00 | Kitchen Pulse 5PR8D00 Pre-Rinse 8" Deck Mount Pre-Rinse Faucet
+- KP-KIT-0585 | Kitchen Pulse | 5F8DLX12 | Kitchen Pulse 5F8DLX12 Pre-Rinse Deck-Mount Single-Hole Faucet with 10" Swing Nozzle
+- KP-KIT-0586 | Kitchen Pulse | 5F-2SLX05 | Kitchen Pulse 5F-2SLX05 Pre-Rinse Deck-Mount Single-Hole Faucet with 5-1/2" Swivel Gooseneck
+- KP-KIT-0587 | Kitchen Pulse | 5PR-8W00 | Kitchen Pulse 5PR-8W00 commercial Pre Rinse Units
+- KP-KIT-0588 | Kitchen Pulse | B0231 | Kitchen Pulse B0231 Pre Rinse Workboard Faucet Deck Mount, 6 Inch
+- KP-KIT-0589 | Kitchen Pulse | 601 | Kitchen Pulse 601 Food Warmer, 1.5KW
+- KP-KIT-0637 | Kitchen Pulse | RHDMG10L | Kitchen Pulse RHDMG10L Round Heavy Duty Mixer Grinder 10 Ltrs 2HP
+- KP-KIT-0638 | Kitchen Pulse | RHDMG3L | Kitchen Pulse RHDMG3L Round Heavy Duty Mixer Grinder 3 Ltrs 0.5, 3 Litres, 0.5HP
+- KP-KIT-0639 | Kitchen Pulse | RHDMG5L | Kitchen Pulse RHDMG5L Round Heavy Duty Mixer Grinder 5 Ltrs 1.5HP, 5 Liters
+- KP-KIT-0728 | Kitchen Pulse | BSB-001 | Kitchen Pulse BSB-001 Smoke Bubble Liquid for Smoke Bubble Machine
+- KP-KIT-0729 | Kitchen Pulse | BSBM-001 | Kitchen Pulse BSBM-001 Smoke Bubble Machine
+- KP-KIT-0748 | Kitchen Pulse | SHDMG10 | Kitchen Pulse SHDMG10 Square-Heavy Duty Mixer Grinder 10 Ltrs Stainless Steel, 10L, 2HP
+- KP-KIT-0749 | Kitchen Pulse | SHDMG15 | Kitchen Pulse SHDMG15 Square Heavy Duty Mixer Grinder 15 Ltrs Stainless, 3L, 3HP
+- KP-KIT-0750 | Kitchen Pulse | SHDMG5 | Kitchen Pulse SHDMG5 Square-Heavy Duty Mixer Grinder 5 Ltrs Stainless steel, 5L, 1.5HP
+- KP-KIT-0751 | Kitchen Pulse | BDS6309 | Kitchen Pulse BDS6309 Stainless Steel Bread Display Stand with Wooden Interior
+- KP-KIT-0752 | Kitchen Pulse | BDS6314 | Kitchen Pulse BDS6314 Stainless Steel Deep Bakery & Dessert Ambient Display
+- KP-KIT-0753 | Kitchen Pulse | IMSB 24x25x35 | Kitchen Pulse IMSB 24x25x35 Commercial Stainless Steel 6-Tray Idli Steamer Box for Bulk Foodservice
+- KP-KIT-0754 | Kitchen Pulse | IMSB 24x25x39 | Kitchen Pulse IMSB 24x25x39 Commercial Stainless Steel Idli Steamer with 8 Trays, 12 Idlis Per Trays
+- KP-KIT-0755 | Kitchen Pulse | SSIM 24x25x43 | Kitchen Pulse SSIM 24x25x43 Commercial Stainless Steel Idli Steamer with 10 Trays, 12 Idlis Per Trays
+- KP-KIT-0756 | Kitchen Pulse | SSIS 24x25x47 | Kitchen Pulse SSIS 24x25x47 Stainless Steel Commercial Idli Steamer with 12 Trays
+- KP-KIT-0757 | Kitchen Pulse | BDS6311 | Kitchen Pulse BDS6311 Stainless Steel Large Bakery & Dessert Ambient Display
+- KP-KIT-0758 | Kitchen Pulse | BDS6308 | Kitchen Pulse BDS6308 Stainless Steel Square Bakery & Dessert Ambient Display
+- KP-KIT-0759 | Kitchen Pulse | BDS6313 | Kitchen Pulse BDS6313 Stainless Steel Wide Bakery & Dessert Ambient Display
+- KP-KIT-0773 | Kitchen Pulse | F210 | Kitchen Pulse F210 Sweden SDX Thermobox Hot Food Holding and Transport, 1000W
+- KP-KIT-0781 | Kitchen Pulse | SSASP2 | Kitchen Pulse SSASP2 Table Top Still Spirits Air Still Pro 2
+- KP-KIT-0782 | Kitchen Pulse | BTC-001 | Kitchen Pulse BTC-001 Tank Coil for Smoke Bubble Machine
+- KP-KIT-0820 | Kitchen Pulse | 5F1SLX05 | Kitchen Pulse 5F1SLX05 commercial Pre Rinse Units
+- KP-KIT-0822 | Kitchen Pulse | JH500W-20 | Kitchen Pulse JH500W-20 Ultrasonic Infuser, 100 – 1000 ml, 20% – 100%
+- KP-KIT-0823 | Kitchen Pulse | JH800W-28 | Kitchen Pulse JH800W-28 Ultrasonic Infuser, 50 – 300 ml, 20% – 100%
+- KP-KIT-0839 | Kitchen Pulse | DZ-260PD | Kitchen Pulse DZ-260PD Vacuum Sealer and Packer Machine Economic 260 mm, 0.37KW
+- KP-KIT-0871 | Kitchen Pulse | WGM10 | Kitchen Pulse WGM10 Wet Grinder Machine 10 Ltr 1 HP, 10L, 1HP
+- KP-KIT-0872 | Kitchen Pulse | WGM15 | Kitchen Pulse WGM15 Wet Grinder Machine 15 Ltr 1.5 HP, 15L, 1.5HP
+- KP-KIT-0873 | Kitchen Pulse | WGM5 | Kitchen Pulse Wet Grinder Machine 5 Ltr 0.5 HP WGM5
+- KP-KIT-0882 | Kitchen Pulse | BDS6315 | Kitchen Pulse BDS6315 Wooden Bakery & Dessert Ambient Display Cabinet with Acrylic Panels 58 x 47 x 45 cm
+- KP-REF-0012 | Kitchen Pulse | MBICM-1200 | Kitchen Pulse MBICM-1200 Bingsu Ice Cream Machine 1200W
+- KP-REF-0261 | Kitchen Pulse | SI150C | Kitchen Pulse SI150C commercial Ice Shavers & Texturing Machines, 1.8 – 2.2 kg per minute
+- KP-REF-0262 | Kitchen Pulse | SI8B | Kitchen Pulse SI8B Ikenaga Recro Professional Kakigori Shaved Ice Maker, Approximately 0.8 kg per minute
+- KP-REF-0302 | Kitchen Pulse | 738P | Kitchen Pulse 738P Softy Ice Cream Machine Floor Standing Commercial Soft, 2.2KW
+- KP-REF-0303 | Kitchen Pulse | SICS-25 | Kitchen Pulse SICS-25 Softy Ice Cream Machine Floor Standing Commercial Soft, 1.3KW
+- KP-REF-0313 | Kitchen Pulse | SWICMSS-750W | Kitchen Pulse SWICMSS-750W Swirl Ice Cream Machine for Café and Dessert
+- KP-REF-0315 | Kitchen Pulse | 708P | Kitchen Pulse 708P Table Top Softy Ice Cream Machine Commercial Soft
+- KP-STG-0001 | Kitchen Pulse | None | Kitchen Pulse 240 Aristo Litre Square Dustbin with Wheel, 240 Litres
+- KP-STG-0002 | Kitchen Pulse | WMD45G | Kitchen Pulse WMD45G Aristo 45 Litre Square Dustbin, 45 Litres
+- KP-STG-0003 | Kitchen Pulse | None | Kitchen Pulse Aristo 90 Litre Square Dustbin with Wheel, 90 Litres
+- KP-STG-0007 | Kitchen Pulse | GCB-009 | Kitchen Pulse GCB-009 Glass Cleaning Brush
+- KP-STG-0015 | Kitchen Pulse | OVNCNGBRSWODN-48 | Kitchen Pulse OVNCNGBRSWODN-48 Oven Cleaning Brush 48 Inch Wooden Handle with Heavy Duty Bristles
+- KP-KIT-0446 | KitchenAid | 5KPM5 / 5KPM50 | KitchenAid 5KPM5 / 5KPM50 4.8L Heavy Duty Bowl-Lift Stand Mixer 315W Motor
+- KP-KIT-0447 | KitchenAid | 7 Qt. | KitchenAid 7 Qt. Commercial Stainless Steel Planetary Mixer, 7 Litres
+- KP-KIT-0451 | Kuvings | CS700 | Kuvings CS700 Master Chef Commercial Cold Press Juicer, Up to ~40 litres of juice per hour, 200W
+- KP-KIT-0194 | La Carimali | None | La Carimali X010 Commercial Manual Coffee Grinder, 300G, 220 – 240 V / 50 / 60 Hz
+- KP-KIT-0455 | La Carimali | None | La Carimali commercial Coffee Machines, 4 Liters
+- KP-KIT-0456 | La Carimali | None | La Carimali 1GR Cento 1 Group Commercial Espresso Machine, 4 Liters, 1850W
+- KP-KIT-0457 | La Carimali | None | La Carimali 2GR Cento 2 Group Commercial Espresso Machine, 4 Liters, 3150W
+- KP-KIT-0458 | La Carimali | X010-OD | La Carimali X010-OD Grind On Demand Coffee Grinder, 1.2KG
+- KP-KIT-0453 | La Cimbali | Glow 2GR | La Cimbali 2GR La Carimali Glow 2 Group Espresso Coffee Machine, 11L, 3150W
+- KP-KIT-0454 | La Cimbali | LCBM-2GR | La Cimbali LCBM-2GR La Carimali Bubble Double Group Semi Automatic Coffee, 11 Liters, 3465W
+- KP-KIT-0459 | La Marzocco | Linea Classic S | La Marzocco Linea Classic S commercial Coffee Machines
+- KP-KIT-0460 | La Marzocco | LINEAPB | La Marzocco LINEAPB Linea PB Commercial Espresso Machine, 7, 4600
+- KP-KIT-0462 | Lava | LAVAROKGAS | Lava LAVAROKGAS Rock Barbeque Grill Gas Operated Table Top Stainless
+- KP-KIT-0475 | Menumaster | RFS 511 TSWI | Menumaster RFS 511 Microwaves, 34 Ltrs
+- KP-KIT-0484 | Midd=Kitchen | CFDD500A | Midd Kitchen CFDD500A Dough Sheeter Table Top
+- KP-KIT-0485 | Midd=Kitchen | CFJ15 | Midd Kitchen CFJ15 Electric Proofer 15 Tray
+- KP-KIT-0488 | Midd=Kitchen | MK D12E | Midd Kitchen D12E Deck Ovens
+- KP-KIT-0489 | Midd=Kitchen | MK D12G | Midd Kitchen D12G Deck Ovens
+- KP-KIT-0493 | Midd=Kitchen | MK D36E | Midd Kitchen D36E Deck Ovens
+- KP-KIT-0494 | Midd=Kitchen | MK D36G | Midd Kitchen D36G Deck Ovens
+- KP-KIT-0495 | Midd=Kitchen | MK IDC 3500 | Midd Kitchen IDC 3500 Inductions, 3500 W
+- KP-KIT-0496 | Midd=Kitchen | MK IDC 3500D | Midd Kitchen IDC 3500D Inductions, 3500 W
+- KP-KIT-0509 | Midd=Kitchen | MK SM 20 | Midd Kitchen SM 20 Spiral Mixers, 20 Ltr
+- KP-KIT-0510 | Midd=Kitchen | MK SM 40 | Midd Kitchen SM 40 Spiral Mixers, 40 Ltr
+- KP-KIT-0511 | Midd=Kitchen | MKSM07 | Midd Kitchen MKSM07 Bakery Mixer 7 L
+- KP-KIT-0512 | Midd=Kitchen | Panini MK09/MCGS | Midd Kitchen MK09/MCGS Panini
+- KP-KIT-0513 | Midd=Kitchen | Panini MK13 | Midd Kitchen MK13 Panini
+- KP-KIT-0536 | Mukunda Foods | WarmX 2x2 Single Side | Mukunda Foods WarmX Holding Chamber (2x2) Single Side
+- KP-KIT-0538 | Mukunda Foods | Wokie Manual | Mukunda Foods Wokie Manual without Accessories
+- KP-REF-0289 | Nemox | RCICM10 | Nemox RCICM10 Gelato 10K i-Green
+- KP-REF-0290 | Nemox | RCICM4K | Nemox RCICM4K Gelato 4K Touch i-Green
+- KP-REF-0291 | Nemox | RCICM5 | Nemox RCICM5 Gelato 5K Crea SC i-Green
+- KP-REF-0292 | Nemox | RCICM5L | Nemox RCICM5L Gelato Chef 5L Automatic i-Green, 2.5L, 250W
+- KP-KIT-0544 | Nespresso | NECB6 | Nespresso NECB6 Essenza Citiz Black Performance, Design & Capsule Compatibility, 9 - 11 capsules
+- KP-KIT-0545 | Nespresso | NECSL1 | Nespresso NECSL1 Essenza Citiz Silver Compact Espresso Machine with 1, 9 - 11 capsules
+- KP-KIT-0546 | Nespresso | NECWH1 | Nespresso NECWH1 Essenza Citiz White Compact Espresso Machine with 1, 9 - 11 capsules
+- KP-KIT-0547 | Nespresso | NEMIG6 | Nespresso NEMIG6 Essenza Mini intense Grey Espresso Machine, 0.6L Tank
+- KP-KIT-0548 | Nespresso | NEMBK6 | Nespresso NEMBK6 Essenza Mini Plano Black Espresso Machine, 0.6L Tank
+- KP-KIT-0549 | Nespresso | NESCM6 | Nespresso NESCM6 Essenza Mini Silver Espresso Machine, 0.6L Tank
+- KP-KIT-0550 | Nespresso | NLOW1 | Nespresso NLOW1 LATTISSIMA ONE Compact Coffee Machine for Espresso & Lungo, 1L Water Tank
+- KP-STG-0008 | Nilkamal | None | Nilkamal 400 Heavy-Duty Plastic Storage Crate × 300 × 175
+- KP-STG-0009 | Nilkamal | None | Nilkamal Heavy-Duty Plastic Storage Crate (600 × 400 × 320 mm)
+- KP-STG-0010 | Nilkamal | SP1210HW | Nilkamal SP1210HW Plastic Pallet 1200 × 1000 × 130 mm, 3000KG
+- KP-STG-0011 | Nilkamal | RP1210F3RUS3 | Nilkamal RP1210F3RUS3 Plastic Pallet 1200 × 1000 × 150 mm
+- KP-STG-0012 | Nilkamal | RP0707F3RU3 | Nilkamal RP0707F3RU3 Plastic Pallet 750 × 750 × 150 mm
+- KP-STG-0013 | Nilkamal | None | Nilkamal 600 Plastic Storage Crate × 400 × 120 mm
+- KP-STG-0014 | Nilkamal | SP1210MW | Nilkamal SP1210MW Plastic Pallet 1200 × 1000 × 130 mm, 750KG
+- KP-HTL-0225 | Northmace | REGAL | Northmace REGAL commercial In-room Amenities, 1 Litre
+- KP-KIT-0556 | Pitco | 35C+ | Pitco 35C+ Gas Fryer Stainless Steel Commercial Deep Fryer, Approx. 35–40 Liter
+- KP-KIT-0557 | PizzaMaster | PM 822 ED | PizzaMaster PM 822 Pizza Master ED Stone Pizza Oven Double Deck
+- KP-KIT-0558 | PizzaMaster | PM 722 ED | PizzaMaster PM 722 ED Electric Pizza Oven with Stone 2 Deck, 4 Pizzas of 14 Inch Size, 13.4KW
+- KP-KIT-0561 | Pradeep | 111570 | Pradeep 111570 Automatic coffee machine Milk, 2L, 3000W
+- KP-KIT-0562 | Pradeep | 111569 | Pradeep 111569 Automatic coffee vending machine 2 x 5 l, 2 L / 400 Gram, 3000W
+- KP-KIT-0563 | Pradeep | 111550 | Pradeep 111550 Automatic hot water vending machine 10 L, 10 Litres, 3000W
+- KP-KIT-0564 | Pradeep | 111551 | Pradeep 111551 Automatic hot water vending machine 20 L, 20 Litres, 3000W
+- KP-KIT-0565 | Pradeep | 111552 | Pradeep 111552 Automatic hot water vending machine (top model) 10, 10 Litres, 3000W
+- KP-KIT-0566 | Pradeep | 111553 | Pradeep 111553 Automatic hot water vending machine (top model) 20, 20 Litres, 3000W
+- KP-KIT-0567 | Pradeep | 111555 | Pradeep 111555 Automatic pasteurizer (with mesh and stirrer) 5 L, 5L, 3000W
+- KP-KIT-0568 | Pradeep | 111566 | Pradeep Automatic tea and coffee vending machine 2 x 3 l (touch) 4 - 6 Cups (100 ml) 111566
+- KP-KIT-0569 | Pradeep | 111598 | Pradeep 111598 Automatic tea and coffee vending machine Tea 3, Tea 3 L & Coffee - 1.5 L, 3000W
+- KP-KIT-0570 | Pradeep | 111821 | Pradeep 111821 Double Wall Tea Brewing and Milk Boiler Equipment, 5L, 3000W
+- KP-KIT-0571 | Pradeep | 111502-B | Pradeep 111502-B Hot drink maker 1 Lit / 200 Gram, 1 Ltr
+- KP-KIT-0572 | Pradeep | 111502 | Pradeep 111502 Hot drink maker 1 Lit / 200 Gram, 1L
+- KP-KIT-0573 | Pradeep | 111508 | Pradeep 111508 Hot drink maker 2 l 2 Lit /, 2 Litre / 400 Gram, 2800W
+- KP-KIT-0574 | Pradeep | 111500 | Pradeep 111500 Hot drink maker 2 Lit / 400 Gram, 2 Litres, 2800W
+- KP-KIT-0575 | Pradeep | 111597 | Pradeep 111597 Hot drink maker 3.5kw 1 Lit, 1 Litre
+- KP-KIT-0576 | Pradeep | 111561 | Pradeep 111561 Hot drink maker 4 l 5 Lit /, 5 Litre / 1000 Gram, 2900W
+- KP-KIT-0577 | Pradeep | 111534-B | Pradeep 111534-B Hot drink maker Coffee-2 / 250 gm, Tea-3, 1 Litre
+- KP-KIT-0578 | Pradeep | 111534B-2C | Pradeep 111534B-2C Hot Drink Maker Coffee Decoction Machine Coffee, Coffee - 2 Litre / 250 Gram, 3200W
+- KP-KIT-0579 | Pradeep | 111514 | Pradeep 111514 I Brew Insulated Tea Brewer 10L Commercial Karak, 10 Litres, 2.4KW
+- KP-KIT-0580 | Pradeep | 111513 | Pradeep 111513 I Brew Insulated Tea Brewer 5L Karak Chai, 5 Liters, 2.4KW
+- KP-KIT-0581 | Pradeep | 111832 | Pradeep 111832 Insulated pasteurizer 30 L for milk boiling, 30L, 5KW
+- KP-KIT-0582 | Pradeep | 111554 | Pradeep 111554 Steamer 1 Litre Steam Dispenser Machine
+- KP-KIT-0583 | Pradeep | 111819 | Pradeep 111819 Hot drink maker (pasteurizer / milk boiler) 5L, 3000W
+- KP-KIT-0125 | Robot Coupe | 2005W | Robot Coupe Asia Pack of 5 Discs Blade 2005W (CL50 and CL50 Ultra models)
+- KP-KIT-0126 | Robot Coupe | 2023W | Robot Coupe Asia Pack of 7 Discs Blade Set for CL50 & CL50 Ultra 2023W
+- KP-KIT-0628 | Rocket Espresso | RE Doppia 2 Groups | Rocket Espresso RE Doppia 2 Groups Rocket RE Doppia 2 Group Semi-Automatic Espresso Machine
+- KP-KIT-0630 | Roller Grill | CT 540B | Roller Grill Conveyor Toaster CT 540B Adjustable Browning Commercial Toaster
+- KP-KIT-0631 | Roller Grill | DOUBLEPANINI | Roller Grill Double Panini Cast Iron Contact Grill
+- KP-KIT-0633 | Roller Grill | GR-60-E | Roller Grill GR-60-E Electric Gyros Grill GR 60 E, 25KG, 5800W
+- KP-KIT-0642 | Sammic | SMARTVIDE-XL | Sammic SMARTVIDE-XL SmartVide XL Sous Vide Immersion Circulator, Up to 120 Liter (30 gal), 2600W
+- KP-KIT-0643 | Sanremo | ESPRSOMCHN-D8 | Sanremo D8 commercial Coffee Machines, 7 Litres
+- KP-KIT-0650 | Santos | SAN53A | Santos SAN53A Ice Crusher Commercial Machine with Fine and Coarse Ice Selection
+- KP-REF-0294 | Scotsman | MXG M 437 XSafe | Scotsman M 437 Gourmet Ice Cube Machine 170kg MXG XSafe, Up to 170 kg / 24 Hours
+- KP-REF-0295 | Scotsman | MXG 638-L | Scotsman MXG 638-L Ice Cube Machine 370kg Gourmet Ice MXG L, Up to 370 kg / 24 Hours
+- KP-REF-0296 | Scotsman | MXG XL 638 | Scotsman XL 638 Ice Cube Machine 370kg Gourmet Ice MXG, Up to 370 kg / 24 Hours
+- KP-REF-0297 | Scotsman | AC M 177 | Scotsman M 177 AC Self Contained Ice Machine 84Kg Commercial Gourmet, 48KG, 750W
+- KP-REF-0298 | Scotsman | AC M 107 | Scotsman M 107 AC Self Contained Ice Machine 54Kg Commercial Gourmet, 30KG, 600W
+- KP-REF-0299 | Scotsman | NU 100 | Scotsman NU 100 Self Contained Ice Machine 45Kg Commercial Gourmet Ice, 20KG, 600W
+- KP-REF-0300 | Scotsman | NU 220 | Scotsman NU 220 Self Contained Ice Machine 100Kg Commercial Medium & Half Cube Ice Maker
+- KP-REF-0301 | Scotsman | AC M 57 | Scotsman M 57 AC Self Contained Ice Machine 33Kg Compact Commercial, 25KG, 500W
+- KP-KIT-0652 | Sinmag | QM-210 | Sinmag QM-210 Commercial Chocolate Shaving Machine Table Top, 90W
+- KP-KIT-0653 | Sinmag | CT-808T | Sinmag CT-808T commercial Bread & Cake Slicers
+- KP-KIT-0654 | Sinmag | F2B | Sinmag F2B Turntable Rack Oven
+- KP-KIT-0655 | Sinmag | HS-3 | Sinmag HS-3 commercial Bread & Cake Slicers, 3500 Hamburgers Per Hours
+- KP-KIT-0656 | Sinmag | SM-60L | Sinmag SM-60L Planetary Mixer 60 Liter, 45L, 3KW
+- KP-KIT-0657 | Sinmag | SM-80L | Sinmag SM-80L Planetary Mixer 80 Liter, 4.5KW
+- KP-KIT-0658 | Sinmag | 16 FT | Sinmag 16 Proofer Tray, 16 Trays
+- KP-KIT-0659 | Sinmag | 32 FT | Sinmag 32 Proofer Tray, 32 Trays
+- KP-KIT-0661 | Sinmag | SM-300CS | Sinmag SM-300CS commercial Planetary Mixers, 30 Liters
+- KP-KIT-0669 | Sinmag | SM2-10 | Sinmag SM2-10 commercial Spiral Mixers, 10KG, 10 kg dough / 5 kg flour
+- KP-KIT-0672 | Sinmag | SM2-523 | Sinmag SM2-523 Deck Oven
+- KP-KIT-0673 | Sinmag | SM2-60T | Sinmag SM2-60T Spiral Dough Mixer 60T, 37.5KG, 0.75KW
+- KP-KIT-0674 | Sinmag | SM2-80T | Sinmag SM2-80T Spiral Dough Mixer, 80KG, 0.75KW
+- KP-KIT-0675 | Sinmag | ST-4R | Sinmag ST-4R Roll-In Proofer, 4 Racks, 4HP
+- KP-KIT-0694 | Sirman | NORDKAPP | Sirman NORDKAPP Ice Crusher 150W, 2 Ltr, 150 Watts
+- KP-KIT-0764 | Stella | TS-3501 | Stella TS-3501 commercial Inductions
+- KP-KIT-0765 | Stella | TS-3502 | Stella TS-3502 Commercial Induction Work Table Top with Digital Display, 3500W
+- KP-KIT-0766 | Stella | TS-50C01A | Stella TS-50C01A Commercial Induction Stove Touch Panel, 5000W
+- KP-REF-0304 | Stellar | SGIB60 | Stellar SGIB60 SG IB 60 Bullet Shaped Ice Cube Machine, 50 Kg Ice Per Days
+- KP-REF-0305 | Stellar | SGIB90 | Stellar SGIB90 SG IB 90 Bullet Shaped Ice Cube Machine, 85 Kg Ice Per Days, 0.50 KW
+- KP-REF-0306 | Stellar | SGIC100 | Stellar SGIC100 SG IC 100 Dice Shaped Ice Cube Machine, 95 Kg Ice Per Days
+- KP-REF-0307 | Stellar | SG IC 1000 | Stellar SG IC 1000 Dice Shaped Ice Cube Machine (940 kg ice per day)
+- KP-REF-0308 | Stellar | SGIC250 | Stellar SGIC250 SG IC 250 Dice Shaped Ice Cube Machine, 150KG
+- KP-REF-0309 | Stellar | SGIC350 | Stellar SGIC350 SG IC 350 Dice Shaped Ice Cube Machine, 350 Kg Ice Per Days
+- KP-REF-0310 | Stellar | SGIC40 | Stellar SGIC40 SG IC 40 Dice Shaped Ice Cube Machine, 15KG
+- KP-REF-0311 | Stellar | SGIC500 | Stellar SGIC500 SG IC 500 Dice Shaped Ice Cube Machine, 220KG
+- KP-REF-0312 | Stellar | SGIC60 | Stellar SGIC60 SG IC 60 Dice Shaped Ice Cube Machine, 55 Kg Ice Per Days
+- KP-KIT-0641 | Stronghold | CFERSTR-S8X | Stronghold S8X Coffee Roaster CFERSTR
+- KP-KIT-0787 | Thermomix | TM7 | Thermomix TM7 All-in-One Smart Cooking Robot for your Kitchen, 2.2L
+- KP-KIT-0788 | Thrill international | THR-CU.03.0.00 | Thrill International THR-CU.03.0.00 Vortex Cube Glass Sanitizing and Chilling Machine
+- KP-KIT-0789 | Thrill international | THR-SB.03.0.00 | Thrill international THR-SB.03.0.00 commercial Bar Equipments
+- KP-KIT-0790 | Thrill international | THR-TO.01.0.00 | Thrill international THR-TO.01.0.00 commercial Bar Equipments
+- KP-REF-0316 | Thrill international | THR-JE.01.0.00 | Thrill international THR-JE.01.0.00 Thrill Glass Froster Vortex Jet 27x20x8 cm
+- KP-KIT-0801 | Toastmaster | E-XGP-1 | Toastmaster XGP-1 Commercial Waffle Makers
+- KP-KIT-0184 | Trufrost&Butler | Stride | Trufrost & Butler Stride Butler 64mm Burr Coffee Commercial Manual Grinder, 1 Kg Coffee Bean, 420W
+- KP-KIT-0187 | Trufrost&Butler | Yoga | Trufrost & Butler Yoga Butler 74mm Burr On-Demand Coffee Grinder, 850 G Coffee Beans, 550W
+- KP-KIT-0804 | Trufrost&Butler | CEW 0.25 | Trufrost & Butler CEW 0.25 Countertop Electrical Warming Tray Non-Induction, 230W
+- KP-KIT-0805 | Trufrost&Butler | CIW 1.0 | Trufrost & Butler CIW 1.0 Countertop Induction Warming Tray, 1000W
+- KP-KIT-0806 | Trufrost&Butler | DIH 3.5 | Trufrost & Butler DIH 3.5 Drop-In Induction Hob 3500W
+- KP-KIT-0807 | Trufrost&Butler | DIW 3.5 | Trufrost & Butler DIW 3.5 Drop-In Induction Wok 3500W
+- KP-KIT-0808 | Trufrost&Butler | Pasta Pasta | Trufrost & Butler Pasta Pasta Electric Pasta Cooker 430 x 580 x 405, 4KW
+- KP-KIT-0809 | Trufrost&Butler | EPO 2D Premia | Trufrost & Butler EPO 2D EPO-2D Premia Two Deck Mini Electric Pizza Oven, 3KW
+- KP-KIT-0810 | Trufrost&Butler | EPO 36 Black Italia | Trufrost & Butler EPO 36 commercial Pizza Ovens
+- KP-KIT-0811 | Trufrost&Butler | GPO 36 Black Italia | Trufrost & Butler GPO 36 commercial Pizza Ovens
+- KP-KIT-0812 | Trufrost&Butler | Neapolitan Forni Premia | Trufrost & Butler Neapolitan Forni Premia Electric Pizza Stone Oven 500°C stone-620 × 520, 5KW
+- KP-KIT-0813 | Trufrost&Butler | PC 12 Black Italia | Trufrost & Butler PC 12 2 Proofing Cabinet 12 Tray, 12 Trays
+- KP-KIT-0814 | Trufrost&Butler | PC 16 Super Premia | Trufrost & Butler PC 16 Single Door Tall Proofing Cabinet 16 Tray, 16 Trays
+- KP-KIT-0815 | Trufrost&Butler | EPO 1D Premia | Trufrost & Butler EPO 1D Single Deck Mini Electric Pizza Oven EPO-1D Premia, 2KW
+- KP-KIT-0816 | Trufrost&Butler | CIH 3.5 Pro | Trufrost & Butler CIH 3.5 Table Top Induction Cooktop with Temperature Probe, 3500W
+- KP-KIT-0817 | Trufrost&Butler | CIH 5.0 | Trufrost & Butler CIH 5.0 Table Top Induction Hob 5000W
+- KP-KIT-0818 | Trufrost&Butler | CIW 3.5 | Trufrost & Butler CIW 3.5 Table Top Induction Wok 3500W
+- KP-REF-0002 | Trufrost&Butler | BB-100 | Trufrost & Butler BB-100 Back Bar Chiller, 100 Litres
+- KP-REF-0148 | Trufrost&Butler | G 600TN-UC | Trufrost & Butler G 600TN-UC Compact Ventilated Undercounter Refrigerator, 600 Litres
+- KP-REF-0149 | Trufrost&Butler | CTSR-23 Premia | Trufrost & Butler CTSR-23 Premia
+- KP-REF-0150 | Trufrost&Butler | DTF-4 NEU | Trufrost & Butler DTF-4 Ice Cream Display Freezers, 120–150 Litres
+- KP-REF-0176 | Trufrost&Butler | GN 1480 TNM | Trufrost & Butler GN 1480 Trufrost TNM
+- KP-REF-0317 | Trufrost&Butler | IC-18 | Trufrost & Butler Ice Cube Machine IC-18BW 18Kg/24hrs Countertop with Self Contained Bin
+- KP-REF-0320 | Trufrost&Butler | Eiffel Tower | Trufrost & Butler Eiffel Tower Wine Chiller, Upto 54 bottles
+- KP-REF-0321 | Trufrost&Butler | W 100 TZ | Trufrost & Butler W 100 Wine Chiller TZ for Commercial Hospitality Use, Up to 100 Bottles, 200 Watts
+- KP-REF-0322 | Trufrost&Butler | IC-25 Premia | Trufrost & Butler IC-25 Premia 25Kg/Day Commercial Ice Cube Machine with Built-In Storage Bin
+- KP-REF-0323 | Trufrost&Butler | IC-35BW Premia | Trufrost & Butler IC-35BW Premia 35Kg/Day Commercial Ice Cube Machine with 15Kg Built-In Storage Bin
+- KP-REF-0324 | Trufrost&Butler | IC-55BW Premia | Trufrost & Butler IC-55BW Premia 55Kg/Day Commercial Ice Cube Machine with 18Kg Built-In Storage Bin
+- KP-REF-0328 | Trufrost&Butler | G 600BT-UC | Trufrost & Butler G 600BT-UC Ventilated Undercounter Freezer, 600 Litres
+- KP-REF-0327 | UGOLINI | None | UGOLINI 12L Slush Machine Icon 6/2 Easy, 230V/50Hz
+- KP-HTL-0241 | VINGCARD | ALFA-RFID-4G | VINGCARD RFID-4G Alfa Rfid Electronic Card Guest Room Lock 4G
+- KP-HTL-0240 | Valera | SL-5400-TF | Valera SL-5400-TF SL 5400 TF Fold Away Hair Dryer 2000, 2000W
+- KP-KIT-0863 | Washmatic | WM-400TH | Washmatic WM-400TH 400 TH Undercounter Glass / Dishwasher Touch Control, 25 Liters, 25L, 6750W
+- KP-KIT-0864 | Washmatic | 500 ECO | Washmatic 500 ECO Hood Type Dishwasher Pass-Through Hood Type, Top-Lift Hood,, 25L, 7200W
+- KP-KIT-0865 | Washmatic | WMFTH 4000 | Washmatic WMFTH 4000 Flight Type Dishwasher 4-Tank Commercial Dishwashing System, Up to 4,000 Plates/Hour
+- KP-KIT-0866 | Washmatic | WM-904 | Washmatic WM-904 commercial Conveyor Dishwasher, 135/170/210 (Rack/hr)
+
+## Follow-up: descriptions, titles, MRP, images
+
+- Descriptions rewritten again into an e-commerce structure: overview, Key features, Specifications, and an Ideal for line where useful. Delivery wording is not in the description.
+- Banned phrases scanned in short, descriptionHtml and seoDescription: none remain.
+- Titles: names that ended in appended spec fragments were shortened to Brand + Model + product type + at most one differentiator. Slugs unchanged.
+- MRP: every product and variant MRP is null. None of the previous MRPs were an official Kitchen Pulse manufacturer list price.
+- Images: products that had no image now have one. Imageless count is 0.
+- Reseller-sourced image records: `listing-reseller-images.json` (not under public/).
+
+### Representative images
+
+- KP-REF-0060 Celfrost FKG 720: catalogue double-door showcase photo labelled FKG 620 / FKG 820 on the same spec page.
+- KP-KIT-0536 Mukunda WarmX 2x2 single side: photo of WarmX Holding Chamber 2X4X1.
+- KP-KIT-0485 Midd Kitchen CFJ15: Toastmaster FJ-15 15-pan proofer.
+- KP-KIT-0484 Midd Kitchen CFDD500A: Toastmaster FDD-450A table-top dough sheeter.
+- KP-KIT-0203, KP-KIT-0204: jar cropped from the Celfrost CB 606 blender photo.
+- KP-KIT-0208: jar area cropped from the Celfrost E 8 blender photo, enclosure still visible.
