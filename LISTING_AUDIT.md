@@ -612,3 +612,21 @@ By brand: Kitchen Pulse 182, Celfrost 45, JVD 30, Trufrost&Butler 29, Pradeep 23
 - KP-KIT-0864 | Washmatic | 500 ECO | Washmatic 500 ECO Hood Type Dishwasher Pass-Through Hood Type, Top-Lift Hood,, 25L, 7200W
 - KP-KIT-0865 | Washmatic | WMFTH 4000 | Washmatic WMFTH 4000 Flight Type Dishwasher 4-Tank Commercial Dishwashing System, Up to 4,000 Plates/Hour
 - KP-KIT-0866 | Washmatic | WM-904 | Washmatic WM-904 commercial Conveyor Dishwasher, 135/170/210 (Rack/hr)
+
+## Follow-up: descriptions, titles, MRP, images
+
+- Descriptions rewritten again into an e-commerce structure: overview, Key features, Specifications, and an Ideal for line where useful. Delivery wording is not in the description.
+- Banned phrases scanned in short, descriptionHtml and seoDescription: none remain.
+- Titles: names that ended in appended spec fragments were shortened to Brand + Model + product type + at most one differentiator. Slugs unchanged.
+- MRP: every product and variant MRP is null. None of the previous MRPs were an official Kitchen Pulse manufacturer list price.
+- Images: products that had no image now have one. Imageless count is 0.
+- Reseller-sourced image records: `listing-reseller-images.json` (not under public/).
+
+### Representative images
+
+- KP-REF-0060 Celfrost FKG 720: catalogue double-door showcase photo labelled FKG 620 / FKG 820 on the same spec page.
+- KP-KIT-0536 Mukunda WarmX 2x2 single side: photo of WarmX Holding Chamber 2X4X1.
+- KP-KIT-0485 Midd Kitchen CFJ15: Toastmaster FJ-15 15-pan proofer.
+- KP-KIT-0484 Midd Kitchen CFDD500A: Toastmaster FDD-450A table-top dough sheeter.
+- KP-KIT-0203, KP-KIT-0204: jar cropped from the Celfrost CB 606 blender photo.
+- KP-KIT-0208: jar area cropped from the Celfrost E 8 blender photo, enclosure still visible.
